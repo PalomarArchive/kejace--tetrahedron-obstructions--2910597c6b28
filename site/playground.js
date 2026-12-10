@@ -69,26 +69,43 @@ function drawPoly() {
     `<strong>${poly.label}</strong><br>Vertices: ${poly.pts.map(p => `(${p.join(',')})`).join(', ')}<br>${poly.note}`;
 }
 
-function hirotaR(a, b, c) { const s = a + c; return [(a * b) / s, s, (b * c) / s]; }
-function applyR(v, i, j, k) {
-  const out = v.slice();
-  const [a, b, c] = hirotaR(out[i], out[j], out[k]);
-  out[i] = a; out[j] = b; out[k] = c;
-  return out;
+const OBS_CASES = [
+  {
+    label: 'Finite-Field Obstruction',
+    pills: [['Local Uniqueness', true], ['Global Gauge Rigidity', false], ['Tetrahedron Eq.', false]],
+    body: '<strong>Over 𝔽₂ / 𝔽₃ (<code>OP4FiniteFields</code>):</strong> Explicit Lax triples satisfy unique local refactorization on every triple, yet fail to extend to a global gauge-rigid tetrahedron map. Proves local uniqueness alone cannot force the tetrahedron equation without characteristic-zero / algebraic-closure hypotheses.'
+  },
+  {
+    label: 'Two-Sided Counterexample',
+    pills: [['Local Uniqueness', true], ['One-Sided Gauge', false], ['Two-Sided Obstruction', true]],
+    body: '<strong>Two-sided non-rigid family (<code>TGL2Finite/TwoSided</code>, <code>SGaugeN4</code>):</strong> Even when refactorization is locally unique and invertible, coupled left/right gauge symmetries can slip past one-sided rigidity and break higher-simplex compatibility.'
+  },
+  {
+    label: 'Char-0 Birational Rigidity',
+    pills: [['Local Uniqueness', true], ['Vasconcelos + π₁ᵉᵗ(𝔸ⁿ)=1', true], ['Unit-MV Polytopes', true]],
+    body: '<strong>Over algebraically closed char-0 fields (<code>TetrahedronColDirEtale</code>, <code>TetrahedronPolytopes</code>):</strong> Finite formally étale endomorphisms of 𝔸ⁿ are bijective (π₁ᵉᵗ = 1), forcing birational rigidity and restricting Newton polytopes to the 4 <code>d0</code> and 4 <code>b0</code> unit-mixed-volume orbits (e.g. Hirota / Bazhanov–Sergeev electric maps).'
+  }
+];
+
+function highlightLean() {
+  document.querySelectorAll('pre.lean-stmt code').forEach(el => {
+    let s = el.textContent.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    s = s.replace(/\b(theorem|def|abbrev|structure|inductive|namespace|end|where|by|fun|let|in|if|then|else|match|with|∀|∃)\b/g, '<span class="lk">$1</span>');
+    s = s.replace(/\b(MvPolynomial|Fin|Prop|Type|Set|Nat|ℕ|ℝ|ℤ|Field|IsAlgClosed|CharZero|CommRing|IsDomain|Algebra|IsScalarTower|Module|Function|R3)\b/g, '<span class="lt">$1</span>');
+    s = s.replace(/(¬|∧|∨|↔|→|↦|≤|≥|≠)/g, '<span class="ls">$1</span>');
+    el.innerHTML = s;
+  });
 }
 
-function updateTE() {
-  const vals = [0,1,2,3,4,5].map(i => Math.max(1e-6, parseFloat(document.getElementById(`te-${i}`).value) || 1));
-  let lhs = applyR(applyR(applyR(applyR(vals, 2,4,5), 1,3,5), 0,3,4), 0,1,2);
-  let rhs = applyR(applyR(applyR(applyR(vals, 0,1,2), 0,3,4), 1,3,5), 2,4,5);
-  const maxErr = Math.max(...lhs.map((v, i) => Math.abs(v - rhs[i])));
-  document.getElementById('te-out').innerHTML =
-    `LHS = [${lhs.map(x => x.toFixed(4)).join(', ')}]<br>` +
-    `RHS = [${rhs.map(x => x.toFixed(4)).join(', ')}]<br>` +
-    `max |LHS − RHS| = <strong>${maxErr.toExponential(2)}</strong>`;
+function renderObs(idx) {
+  const c = OBS_CASES[idx];
+  document.getElementById('obs-pills').innerHTML = c.pills
+    .map(([name, ok]) => `<span class="pill ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✗'} ${name}</span>`).join('');
+  document.getElementById('obs-body').innerHTML = c.body;
 }
 
 window.addEventListener('DOMContentLoaded', () => {
+  highlightLean();
   const btns = document.getElementById('poly-buttons');
   POLYTOPES.forEach((p, idx) => {
     const b = document.createElement('button');
@@ -111,16 +128,16 @@ window.addEventListener('DOMContentLoaded', () => {
   });
   drawPoly();
 
-  const teDiv = document.getElementById('te-inputs');
-  [1.2, 2.5, 0.8, 1.7, 3.1, 0.9].forEach((v, i) => {
-    const lbl = document.createElement('label');
-    lbl.innerHTML = `x<sub>${i+1}</sub> <input id="te-${i}" type="number" step="0.1" min="0.01" value="${v}">`;
-    teDiv.appendChild(lbl);
-    lbl.querySelector('input').addEventListener('input', updateTE);
+  const obtns = document.getElementById('obs-buttons');
+  OBS_CASES.forEach((c, idx) => {
+    const b = document.createElement('button');
+    b.textContent = c.label;
+    if (idx === 0) b.className = 'active';
+    b.onclick = () => {
+      obtns.querySelectorAll('button').forEach((x, k) => x.classList.toggle('active', k === idx));
+      renderObs(idx);
+    };
+    obtns.appendChild(b);
   });
-  document.getElementById('te-rand').onclick = () => {
-    [0,1,2,3,4,5].forEach(i => { document.getElementById(`te-${i}`).value = (0.3 + Math.random() * 4).toFixed(2); });
-    updateTE();
-  };
-  updateTE();
+  renderObs(0);
 });

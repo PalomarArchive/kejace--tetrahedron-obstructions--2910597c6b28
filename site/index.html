@@ -21,7 +21,10 @@
   .te-inputs input { width: 100%; padding: 0.2rem 0.35rem; font-family: ui-monospace, monospace; font-size: 0.82rem; }
   .badge-ok { display: inline-block; padding: 0.15rem 0.45rem; background: #e6f4ea; color: #137333; border-radius: 4px; font-weight: 600; font-size: 0.8rem; }
   svg.proof-diag { width: 100%; height: auto; display: block; margin: 0.75rem 0; }
-  pre.lean-stmt { background: #f7f5f0; border: 1px solid #ddd7cc; border-radius: 5px; padding: 0.75rem 0.9rem; overflow-x: auto; font-size: 0.82rem; line-height: 1.45; margin: 0.6rem 0 1rem; }
+  pre.lean-stmt { background: #f7f5f0; border: 1px solid #ddd7cc; border-radius: 5px; padding: 0.75rem 0.9rem; overflow-x: auto; font-size: 0.82rem; line-height: 1.48; margin: 0.6rem 0 1rem; color: #1f2937; }
+  .lk { color: #8b2252; font-weight: 600; } .lt { color: #1e4e8c; } .ls { color: #5b21b6; }
+  .pill { font-size: 0.78rem; padding: 0.15rem 0.5rem; border-radius: 999px; font-weight: 600; display: inline-block; margin: 0.15rem 0.25rem 0.15rem 0; }
+  .pill.ok { background: #e6f4ea; color: #137333; } .pill.no { background: #fce8e6; color: #a50e0e; }
 </style>
 <script type="module" src="/web/playground.js"></script>
 </head>
@@ -79,14 +82,10 @@ theorem thm_polytopes_b0 (N : Set R3) (hN : IsLatticePolytope N) :
     <div id="poly-meta" class="viz-meta"></div>
   </div>
   <div class="viz-card">
-    <h3>Live Birational Tetrahedron Equation Check</h3>
-    <p style="font-size:0.86rem;margin:0.2rem 0 0.5rem;">Hirota electric map: <em>R</em>(<em>a,b,c</em>) = (<em>ab</em>/(<em>a+c</em>), <em>a+c</em>, <em>bc</em>/(<em>a+c</em>)).</p>
-    <div class="te-inputs" id="te-inputs"></div>
-    <div class="viz-controls">
-      <button type="button" id="te-rand">Random positive data</button>
-      <span id="te-badge" class="badge-ok">Verified</span>
-    </div>
-    <div id="te-out" class="viz-meta"></div>
+    <h3>Local Uniqueness vs. Gauge Obstructions</h3>
+    <div class="viz-controls" id="obs-buttons"></div>
+    <div id="obs-pills" style="margin:0.4rem 0;"></div>
+    <div id="obs-body" class="viz-meta" style="border-top:1px solid #e6e2da;padding-top:0.5rem;"></div>
   </div>
 </div>
 
@@ -104,5 +103,15 @@ theorem thm_polytopes_b0 (N : Set R3) (hN : IsLatticePolytope N) :
   <line x1="455" y1="129" x2="508" y2="96" stroke="#4a5568" stroke-width="1.5" marker-end="url(#arr)"/>
 </svg>
 </section>
+<section class="footnotes" aria-label="References"><hr>
+<h2>References</h2>
+<ol>
+<li>A. B. Zamolodchikov, <i>Tetrahedron equations and the relativistic S-matrix of straight-strings in 2+1 dimensions</i>, Commun. Math. Phys. <b>79</b> (1981), 489&ndash;505.</li>
+<li>R. M. Kashaev, I. G. Korepanov, and S. M. Sergeev, <i>Functional tetrahedron equation</i>, Theor. Math. Phys. <b>117</b> (1998), 1402&ndash;1413; <a href="https://arxiv.org/abs/solv-int/9801015">solv-int/9801015</a>.</li>
+<li>V. V. Bazhanov and S. M. Sergeev, <i>Zamolodchikov&rsquo;s tetrahedron equation and hidden structure of quantum groups</i>, J. Phys. A <b>39</b> (2006), 3295&ndash;3310; <a href="https://arxiv.org/abs/hep-th/0509181">hep-th/0509181</a>.</li>
+<li>W. V. Vasconcelos, <i>On finitely generated flat modules</i>, Trans. Amer. Math. Soc. <b>138</b> (1969), 505&ndash;512.</li>
+</ol>
+</section>
 </main>
+<footer class="site-bottom"><hr><address>Kristoffer Josefsson &middot; source at <a href="https://github.com/kejace/tetrahedron-obstructions">github.com/kejace/tetrahedron-obstructions</a></address></footer>
 </body></html>
