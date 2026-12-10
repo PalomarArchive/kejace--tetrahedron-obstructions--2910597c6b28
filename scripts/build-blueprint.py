@@ -837,7 +837,7 @@ STMTS = [
                  file="Challenge.lean"),
         ],
         uses=["thm:omega6-iff-fibreIsOrbit"],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"Let $K$ be an algebraically closed field of characteristic zero, "
             r"$n \ge 1$, and $C$ a domain over $K$ that is a finite and formally "
@@ -859,7 +859,7 @@ STMTS = [
                  file="Challenge.lean"),
         ],
         uses=["thm:vasconcelos-rigidity"],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"Let $K$ be an algebraically closed field of characteristic zero "
             r"and $C$ a domain over $K$ that is a finite and formally étale "
@@ -881,7 +881,7 @@ STMTS = [
                  file="Challenge.lean"),
         ],
         uses=[],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"For measurable sets $P, Q, R \subseteq \mathbb{R}^3$, the "
             r"\emph{set-theoretic mixed volume} is "
@@ -903,7 +903,7 @@ STMTS = [
                  file="Challenge.lean"),
         ],
         uses=["def:set-mixed-volume"],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"Given a triple of integer $3\times 3$ matrices $B = (B_0, B_1, B_2)$ "
             r"and a lattice polytope $N \subseteq \mathbb{R}^3$, the "
@@ -927,7 +927,7 @@ STMTS = [
                  file="Challenge.lean"),
         ],
         uses=[],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"The \emph{d0 forward matrix triple} $d0F = (d0F_0, d0F_1, d0F_2)$ "
             r"and \emph{d0 reverse matrix triple} $d0R$ are explicit integer "
@@ -948,7 +948,7 @@ STMTS = [
                  file="Challenge.lean"),
         ],
         uses=[],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"The \emph{b0 forward matrix triple} $b0F$ and \emph{b0 reverse "
             r"matrix triple} $b0R$ are explicit integer $3\times 3$ matrices "
@@ -971,7 +971,7 @@ STMTS = [
                  file="Challenge.lean"),
         ],
         uses=["def:d0-matrices"],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"The four orbit representatives for the d0 locus are lattice "
             r"polytopes in $\mathbb{Z}^3$: "
@@ -999,7 +999,7 @@ STMTS = [
                  file="Challenge.lean"),
         ],
         uses=["def:b0-matrices"],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"The four orbit representatives for the b0 locus are: "
             r"$$b0B_1 = \mathrm{conv}\{e_3, e_2, e_2+e_3, e_1+e_3\},$$"
@@ -1020,7 +1020,7 @@ STMTS = [
         ],
         uses=["def:polytope-characteristic-mv", "def:d0-polytopes",
               "def:d0-matrices"],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"Let $N \subseteq \mathbb{R}^3$ be a lattice polytope of "
             r"affine dimension $\ge 1$. Then "
@@ -1043,7 +1043,7 @@ STMTS = [
         ],
         uses=["def:polytope-characteristic-mv", "def:b0-polytopes",
               "def:b0-matrices"],
-        lean_status="lean_sorry",
+        lean_status="lean_ok",
         body=(
             r"Let $N \subseteq \mathbb{R}^3$ be a lattice polytope of "
             r"affine dimension $\ge 1$. Then "

@@ -2625,7 +2625,7 @@
           "abbr": "Thm",
           "id": "3ab1dfe829dd",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -2633,7 +2633,7 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_mvPolynomial_bijective",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -2678,7 +2678,7 @@
           "abbr": "Thm",
           "id": "c2c24b85de19",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -2686,7 +2686,7 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_affinePlane_bijective",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -2737,7 +2737,7 @@
           "abbr": "Def",
           "id": "99fe52e8959b",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -2745,7 +2745,7 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.setMixedVolume",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -2783,7 +2783,7 @@
           "abbr": "Def",
           "id": "8ecef6e6a204",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -2791,7 +2791,7 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.polytopeCharacteristicMV",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -2835,7 +2835,7 @@
           "abbr": "Def",
           "id": "fd0f1c79fc2d",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -2843,13 +2843,13 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0F",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               },
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0R",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -2886,7 +2886,7 @@
           "abbr": "Def",
           "id": "5de0542b6237",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -2894,13 +2894,13 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0F",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               },
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0R",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -2940,7 +2940,7 @@
           "abbr": "Def",
           "id": "edd19366d54c",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -2948,19 +2948,19 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0T",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               },
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0D2",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               },
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0D3",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -3008,7 +3008,7 @@
           "abbr": "Def",
           "id": "8b34c394ce8a",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -3016,25 +3016,25 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B1",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               },
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B2",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               },
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B3",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               },
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B4",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -3081,7 +3081,7 @@
           "abbr": "Thm",
           "id": "f16926e972f2",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -3089,7 +3089,7 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_d0",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }
@@ -3148,7 +3148,7 @@
           "abbr": "Thm",
           "id": "9d8b30c029d9",
           "enrich": {
-            "lean_status": "lean_sorry",
+            "lean_status": "lean_ok",
             "mathlib_name": null,
             "reviewed": false,
             "maths_verdict": null,
@@ -3156,7 +3156,7 @@
             "lean": [
               {
                 "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_b0",
-                "status": "lean_sorry",
+                "status": "lean_ok",
                 "file": "Challenge.lean",
                 "code": ""
               }

@@ -235,7 +235,7 @@
       "abbr": "Thm",
       "id": "3ab1dfe829dd",
       "enrich": {
-        "lean_status": "lean_sorry",
+        "lean_status": "lean_ok",
         "mathlib_name": null,
         "reviewed": false,
         "maths_verdict": null,
@@ -243,7 +243,7 @@
         "lean": [
           {
             "name": "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_mvPolynomial_bijective",
-            "status": "lean_sorry",
+            "status": "lean_ok",
             "file": "Challenge.lean",
             "code": ""
           }
@@ -288,7 +288,7 @@
       "abbr": "Thm",
       "id": "c2c24b85de19",
       "enrich": {
-        "lean_status": "lean_sorry",
+        "lean_status": "lean_ok",
         "mathlib_name": null,
         "reviewed": false,
         "maths_verdict": null,
@@ -296,7 +296,7 @@
         "lean": [
           {
             "name": "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_affinePlane_bijective",
-            "status": "lean_sorry",
+            "status": "lean_ok",
             "file": "Challenge.lean",
             "code": ""
           }
