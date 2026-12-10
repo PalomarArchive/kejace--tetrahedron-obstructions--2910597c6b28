@@ -1,0 +1,557 @@
+{
+  "title": "Formal Series at ρ = 1",
+  "blocks": [
+    {
+      "t": "stmt",
+      "label": "def:parameters",
+      "labels": [
+        "def:parameters"
+      ],
+      "title": "Nine-parameter formal Lax family",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.linear"
+      ],
+      "uses": [],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "Let $k$ be a field with $(2:k)\\ne 0$, $S=k[[t]]$, $K=\\operatorname{Frac}(S)$, and $X = S^3$. A \\emph{parameter vector} is a tuple $v = (v_0,\\dots,v_8) \\in X^9$. The associated $3\\times 3$ Lax matrix has three diagonal blocks: $$A(v) = \\begin{pmatrix} 1+tv_0 & tv_1 & 0 \\\\ tv_2 & 1+tv_0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix} + \\cdots,$$where the full block structure is specified by the \\emph{linear} map $v \\mapsto \\mathrm{linear}(v)$.",
+      "num": "2.1",
+      "abbr": "Def",
+      "id": "90ea87b96fbc",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.linear",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:linear-part",
+      "labels": [
+        "def:linear-part"
+      ],
+      "title": "Linear parameterization of the Lax matrix",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.inverseLinear"
+      ],
+      "uses": [
+        "def:parameters"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "The \\emph{linear part} of the Lax matrix is the linear map $\\mathrm{linear} : X^9 \\to M_3(K)$ whose image consists of $3\\times 3$ matrices of the form $\\mathrm{first}(v)+\\mathrm{second}(v)+\\mathrm{third}(v)$, where each summand fills a $2\\times 2$ diagonal block. The map has an explicit inverse $\\mathrm{inverseLinear}$.",
+      "num": "2.2",
+      "abbr": "Def",
+      "id": "673fc8be62d0",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.inverseLinear",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "90ea87b96fbc",
+            "title": "Nine-parameter formal Lax family",
+            "label": "def:parameters",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:inverseLinear-linear",
+      "labels": [
+        "thm:inverseLinear-linear"
+      ],
+      "title": "Inversion formula for the linear parameterization",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.inverseLinear_linear"
+      ],
+      "uses": [
+        "def:linear-part"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If $(2:k)\\ne 0$, then for every parameter vector $v \\in X^9$, $$\\mathrm{inverseLinear}(\\mathrm{linear}(v)) = v.$$In particular $\\mathrm{linear}$ is injective.",
+      "num": "2.3",
+      "abbr": "Thm",
+      "id": "5456a6d4beb3",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.inverseLinear_linear",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "673fc8be62d0",
+            "title": "Linear parameterization of the Lax matrix",
+            "label": "def:linear-part",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:step-map",
+      "labels": [
+        "def:step-map"
+      ],
+      "title": "Nonlinear iteration step",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.step"
+      ],
+      "uses": [
+        "def:linear-part"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "Given a parameter vector $q \\in X^9$, the \\emph{step map} $\\mathrm{step}_q : X^9 \\to X^9$ is defined by $$\\mathrm{step}_q(p) = q + t \\cdot \\mathrm{nonlinear}(q, p),$$where $\\mathrm{nonlinear}(q,p)$ is an explicit quadratic expression in $q$ and $p$ derived from the local matrix equation. The analogous \\emph{reverse step} is $\\mathrm{stepRev}_p(q)$.",
+      "num": "2.4",
+      "abbr": "Def",
+      "id": "99a0436dedab",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.step",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "673fc8be62d0",
+            "title": "Linear parameterization of the Lax matrix",
+            "label": "def:linear-part",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:step-raises-prefix",
+      "labels": [
+        "thm:step-raises-prefix"
+      ],
+      "title": "Step map raises the leading-order prefix",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.step_raisesPrefix"
+      ],
+      "uses": [
+        "def:step-map"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "For every $q, p \\in X^9$, if $p$ agrees with $q$ modulo $t^n$, then $\\mathrm{step}_q(p)$ agrees with $q$ modulo $t^{n+1}$. In particular the iteration $p \\mapsto \\mathrm{step}_q(p)$ converges in the $t$-adic topology.",
+      "num": "2.5",
+      "abbr": "Thm",
+      "id": "eaedd69e0a12",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.step_raisesPrefix",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "99a0436dedab",
+            "title": "Nonlinear iteration step",
+            "label": "def:step-map",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:local-lift",
+      "labels": [
+        "def:local-lift"
+      ],
+      "title": "The local lift fixed-point map",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.localLift"
+      ],
+      "uses": [
+        "def:step-map",
+        "thm:step-raises-prefix"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "The \\emph{local lift} $\\mathrm{localLift}(q)$ is the unique fixed point of $\\mathrm{step}_q$ in $X^9$, defined as the $t$-adic limit of the iteration $p_0 = q$, $p_{n+1} = \\mathrm{step}_q(p_n)$. The reverse local lift $\\mathrm{localLiftRev}(p)$ is the unique fixed point of $\\mathrm{stepRev}_p$.",
+      "num": "2.6",
+      "abbr": "Def",
+      "id": "c2ec591649bb",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.localLift",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "99a0436dedab",
+            "title": "Nonlinear iteration step",
+            "label": "def:step-map",
+            "type": "uses"
+          },
+          {
+            "id": "eaedd69e0a12",
+            "title": "Step map raises the leading-order prefix",
+            "label": "thm:step-raises-prefix",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:localLift-fixed",
+      "labels": [
+        "thm:localLift-fixed"
+      ],
+      "title": "Local lift satisfies the fixed-point equation",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.localLift_fixed"
+      ],
+      "uses": [
+        "def:local-lift"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "For every $q \\in X^9$, $$\\mathrm{step}_q(\\mathrm{localLift}(q)) = \\mathrm{localLift}(q).$$Equivalently, $p = \\mathrm{localLift}(q)$ is a solution of the local matrix equation $\\mathrm{nonlinear}(q,p) = p - q$.",
+      "num": "2.7",
+      "abbr": "Thm",
+      "id": "b9fccc00aab9",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.localLift_fixed",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "c2ec591649bb",
+            "title": "The local lift fixed-point map",
+            "label": "def:local-lift",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:localLift-unique",
+      "labels": [
+        "thm:localLift-unique"
+      ],
+      "title": "Uniqueness of the local lift",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.localLift_unique"
+      ],
+      "uses": [
+        "def:local-lift",
+        "thm:localLift-fixed"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If $p \\in X^9$ satisfies $\\mathrm{step}_q(p) = p$, then $p = \\mathrm{localLift}(q)$. The fixed-point solution is unique in $X^9$.",
+      "num": "2.8",
+      "abbr": "Thm",
+      "id": "815bec8c325d",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.localLift_unique",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "c2ec591649bb",
+            "title": "The local lift fixed-point map",
+            "label": "def:local-lift",
+            "type": "uses"
+          },
+          {
+            "id": "b9fccc00aab9",
+            "title": "Local lift satisfies the fixed-point equation",
+            "label": "thm:localLift-fixed",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:det-constraint",
+      "labels": [
+        "thm:det-constraint"
+      ],
+      "title": "Determinant constraint from the local equation",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.FormalRhoOne.det_eq_of_localEquation_eq_diag"
+      ],
+      "uses": [
+        "def:local-lift"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If two $2\\times 2$ matrices $U, V, W, X, Y, Z$ satisfy the local matrix refactorization equation $UVW = XYZ$ and both products have equal diagonal blocks, then $\\det(U)\\det(V)\\det(W) = \\det(X)\\det(Y)\\det(Z)$.",
+      "num": "2.9",
+      "abbr": "Thm",
+      "id": "998b156aa174",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.FormalRhoOne.det_eq_of_localEquation_eq_diag",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/FormalRhoOne/Tetrahedron.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "c2ec591649bb",
+            "title": "The local lift fixed-point map",
+            "label": "def:local-lift",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:tetrahedron-rho-one",
+      "labels": [
+        "thm:tetrahedron-rho-one"
+      ],
+      "title": "Formal series satisfies tetrahedron equation at ρ = 1",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.Tetrahedron.Concrete.tetrahedron_via_refactorization"
+      ],
+      "uses": [
+        "thm:localLift-unique",
+        "def:refactorizes",
+        "thm:foursimplex-of-refactorization"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "The normalized $2\\times 2$ block family $A(a,b,c) = \\begin{pmatrix} 1+ta & tb \\\\ tc & 1+ta \\end{pmatrix}$ over $k[[t]]$ refactorizes at $\\rho = 1$ via the local lift, and consequently satisfies the tetrahedron equation on the paths-regular domain.",
+      "num": "2.10",
+      "abbr": "Thm",
+      "id": "f9671f14266f",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.Tetrahedron.Concrete.tetrahedron_via_refactorization",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/ConcreteRefactorization.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "815bec8c325d",
+            "title": "Uniqueness of the local lift",
+            "label": "thm:localLift-unique",
+            "type": "uses"
+          },
+          {
+            "id": "72607969a8e7",
+            "title": "The refactorization structure",
+            "label": "def:refactorizes",
+            "type": "uses"
+          },
+          {
+            "id": "b75cecac9a56",
+            "title": "4-simplex equation follows from refactorization",
+            "label": "thm:foursimplex-of-refactorization",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    }
+  ],
+  "labels": [
+    "ch:1"
+  ]
+}

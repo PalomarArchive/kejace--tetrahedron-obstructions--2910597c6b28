@@ -1,0 +1,482 @@
+{
+  "title": "Newton Polytopes in ℤ³",
+  "blocks": [
+    {
+      "t": "stmt",
+      "label": "def:set-mixed-volume",
+      "labels": [
+        "def:set-mixed-volume"
+      ],
+      "title": "Set-theoretic mixed volume in ℝ³",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.setMixedVolume"
+      ],
+      "uses": [],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "For measurable sets $P, Q, R \\subseteq \\mathbb{R}^3$, the \\emph{set-theoretic mixed volume} is $$\\mathrm{MV}(P,Q,R) = \\mathrm{vol}(P+Q+R) - \\mathrm{vol}(P+Q) - \\mathrm{vol}(P+R) - \\mathrm{vol}(Q+R) + \\mathrm{vol}(P) + \\mathrm{vol}(Q) + \\mathrm{vol}(R),$$where $+$ denotes the Minkowski sum. For non-empty bodies this coincides with the classical mixed volume $6\\,[\\![P,Q,R]\\!]$.",
+      "num": "6.1",
+      "abbr": "Def",
+      "id": "99fe52e8959b",
+      "enrich": {
+        "lean_status": "lean_sorry",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.setMixedVolume",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          }
+        ],
+        "deps": [],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:polytope-characteristic-mv",
+      "labels": [
+        "def:polytope-characteristic-mv"
+      ],
+      "title": "Polytope characteristic mixed volume",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.polytopeCharacteristicMV"
+      ],
+      "uses": [
+        "def:set-mixed-volume"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "Given a triple of integer $3\\times 3$ matrices $B = (B_0, B_1, B_2)$ and a lattice polytope $N \\subseteq \\mathbb{R}^3$, the \\emph{polytope characteristic mixed volume} is $$\\mathrm{pMV}(B, N) = \\mathrm{MV}(B_0(N),\\, B_1(N),\\, B_2(N)),$$where $B_i(N) = \\{B_i v : v \\in N\\}$ is the image of $N$ under the linear map of $B_i$. The constraint $\\mathrm{pMV}(B,N)=1$ selects \\emph{unit-mixed-volume} polytopes for the gauge orbit.",
+      "num": "6.2",
+      "abbr": "Def",
+      "id": "8ecef6e6a204",
+      "enrich": {
+        "lean_status": "lean_sorry",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.polytopeCharacteristicMV",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "99fe52e8959b",
+            "title": "Set-theoretic mixed volume in ℝ³",
+            "label": "def:set-mixed-volume",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:d0-matrices",
+      "labels": [
+        "def:d0-matrices"
+      ],
+      "title": "The d0 Lax matrix data",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.d0F",
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.d0R"
+      ],
+      "uses": [],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "The \\emph{d0 forward matrix triple} $d0F = (d0F_0, d0F_1, d0F_2)$ and \\emph{d0 reverse matrix triple} $d0R$ are explicit integer $3\\times 3$ matrices encoding the leading-order Newton polytope data of the forward and reverse Lax operators for the d0 gauge locus.",
+      "num": "6.3",
+      "abbr": "Def",
+      "id": "fd0f1c79fc2d",
+      "enrich": {
+        "lean_status": "lean_sorry",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0F",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          },
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0R",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          }
+        ],
+        "deps": [],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:b0-matrices",
+      "labels": [
+        "def:b0-matrices"
+      ],
+      "title": "The b0 Lax matrix data",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.b0F",
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.b0R"
+      ],
+      "uses": [],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "The \\emph{b0 forward matrix triple} $b0F$ and \\emph{b0 reverse matrix triple} $b0R$ are explicit integer $3\\times 3$ matrices encoding the Newton polytope data for the b0 gauge locus. They differ from d0 in the off-diagonal block structure.",
+      "num": "6.4",
+      "abbr": "Def",
+      "id": "5de0542b6237",
+      "enrich": {
+        "lean_status": "lean_sorry",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0F",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          },
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0R",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          }
+        ],
+        "deps": [],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:d0-polytopes",
+      "labels": [
+        "def:d0-polytopes"
+      ],
+      "title": "The four d0 Newton polytope types",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.d0T",
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.d0D2",
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.d0D3"
+      ],
+      "uses": [
+        "def:d0-matrices"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "The four orbit representatives for the d0 locus are lattice polytopes in $\\mathbb{Z}^3$: $$d0T = \\mathrm{conv}\\{e_1,e_2,e_3\\}, \\quad d0T^- = \\mathrm{conv}\\{-e_1,-e_2,-e_3\\},$$$$d0D_2 = \\mathrm{conv}\\{e_3,e_2+e_3,e_1,e_1+e_3\\}, \\quad d0D_3 = \\mathrm{conv}\\{e_2,e_2+e_3,e_1,e_1+e_2\\},$$where $e_1,e_2,e_3$ are the standard basis vectors.",
+      "num": "6.5",
+      "abbr": "Def",
+      "id": "edd19366d54c",
+      "enrich": {
+        "lean_status": "lean_sorry",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0T",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          },
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0D2",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          },
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.d0D3",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "fd0f1c79fc2d",
+            "title": "The d0 Lax matrix data",
+            "label": "def:d0-matrices",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:b0-polytopes",
+      "labels": [
+        "def:b0-polytopes"
+      ],
+      "title": "The four b0 Newton polytope types",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B1",
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B2",
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B3",
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B4"
+      ],
+      "uses": [
+        "def:b0-matrices"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "The four orbit representatives for the b0 locus are: $$b0B_1 = \\mathrm{conv}\\{e_3, e_2, e_2+e_3, e_1+e_3\\},$$$$b0B_2 = \\mathrm{conv}\\{e_2, e_1, e_1+e_3, e_1+e_2\\},$$$$b0B_3 = \\mathrm{conv}\\{e_2+e_3, 2e_2, e_1+e_3\\},$$$$b0B_4 = \\mathrm{conv}\\{2e_2, e_1+e_3, e_1+e_2\\}.$$",
+      "num": "6.6",
+      "abbr": "Def",
+      "id": "8b34c394ce8a",
+      "enrich": {
+        "lean_status": "lean_sorry",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B1",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          },
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B2",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          },
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B3",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          },
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.b0B4",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "5de0542b6237",
+            "title": "The b0 Lax matrix data",
+            "label": "def:b0-matrices",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:polytopes-d0",
+      "labels": [
+        "thm:polytopes-d0"
+      ],
+      "title": "Classification of d0 unit-mixed-volume lattice polytopes",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_d0"
+      ],
+      "uses": [
+        "def:polytope-characteristic-mv",
+        "def:d0-polytopes",
+        "def:d0-matrices"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "Let $N \\subseteq \\mathbb{R}^3$ be a lattice polytope of affine dimension $\\ge 1$. Then $$\\mathrm{pMV}(d0F, N) = 1 \\text{ and } \\mathrm{pMV}(d0R, N) = 1$$if and only if $N$ is a lattice translate of one of the four types $d0T$, $d0T^-$, $d0D_2$, $d0D_3$. These are the \\emph{d0 orbit} Newton polytopes of simultaneous unit mixed volume.",
+      "num": "6.7",
+      "abbr": "Thm",
+      "id": "f16926e972f2",
+      "enrich": {
+        "lean_status": "lean_sorry",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_d0",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "8ecef6e6a204",
+            "title": "Polytope characteristic mixed volume",
+            "label": "def:polytope-characteristic-mv",
+            "type": "uses"
+          },
+          {
+            "id": "edd19366d54c",
+            "title": "The four d0 Newton polytope types",
+            "label": "def:d0-polytopes",
+            "type": "uses"
+          },
+          {
+            "id": "fd0f1c79fc2d",
+            "title": "The d0 Lax matrix data",
+            "label": "def:d0-matrices",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:polytopes-b0",
+      "labels": [
+        "thm:polytopes-b0"
+      ],
+      "title": "Classification of b0 unit-mixed-volume lattice polytopes",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_b0"
+      ],
+      "uses": [
+        "def:polytope-characteristic-mv",
+        "def:b0-polytopes",
+        "def:b0-matrices"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "Let $N \\subseteq \\mathbb{R}^3$ be a lattice polytope of affine dimension $\\ge 1$. Then $$\\mathrm{pMV}(b0F, N) = 1 \\text{ and } \\mathrm{pMV}(b0R, N) = 1$$if and only if $N$ is a lattice translate of one of the four types $b0B_1$, $b0B_2$, $b0B_3$, $b0B_4$. These are the \\emph{b0 orbit} Newton polytopes of simultaneous unit mixed volume.",
+      "num": "6.8",
+      "abbr": "Thm",
+      "id": "9d8b30c029d9",
+      "enrich": {
+        "lean_status": "lean_sorry",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_b0",
+            "status": "lean_sorry",
+            "file": "Challenge.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "8ecef6e6a204",
+            "title": "Polytope characteristic mixed volume",
+            "label": "def:polytope-characteristic-mv",
+            "type": "uses"
+          },
+          {
+            "id": "8b34c394ce8a",
+            "title": "The four b0 Newton polytope types",
+            "label": "def:b0-polytopes",
+            "type": "uses"
+          },
+          {
+            "id": "5de0542b6237",
+            "title": "The b0 Lax matrix data",
+            "label": "def:b0-matrices",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    }
+  ],
+  "labels": [
+    "ch:5"
+  ]
+}

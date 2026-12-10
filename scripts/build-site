@@ -8,7 +8,9 @@ PAPER = ROOT / 'paper' / 'tetrahedron-refactorization.pdf'
 TEXT = {'.html', '.js', '.json', '.css', '.svg', '.txt'}
 ROUTE = re.compile(r'''(?<=["'(`=])/(web|paper)(?=[/"'?#`)])''')
 MARKER = '.paper-site'
-ASSET_ATTR = re.compile(r'''((?:src|href)=")((?!https?:|//)[^"?#]+\.(?:js|mjs|css))(")''')
+# Exclude blueprint/assets/ — their filenames carry content hashes; re-stamping
+# the entry module would cause the browser to load React twice.
+ASSET_ATTR = re.compile(r'''((?:src|href)=")((?!https?:|//)(?![^"]*assets/)[^"?#]+\.(?:js|mjs|css))(")''')
 
 def site_version():
     h = hashlib.sha256()

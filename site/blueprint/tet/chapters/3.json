@@ -1,0 +1,437 @@
+{
+  "title": "Coordinatewise Matrix Rigidity",
+  "blocks": [
+    {
+      "t": "stmt",
+      "label": "def:obeys",
+      "labels": [
+        "def:obeys"
+      ],
+      "title": "The coordinatewise obedience condition",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.Obeys"
+      ],
+      "uses": [],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "Let $X$ be a type, $E$ a field, and $f : X \\to X$ a function. A matrix family $L : X \\to M_3(E)$ \\emph{obeys} $f$ if for every $x \\in X$ the matrices $L(x)$ and $L(f(x))$ satisfy the entry-wise local tetrahedron constraint $L(f(x))_{ij} = g(L(x))_{ij}$ for a fixed ring automorphism $g$, i.e., the local matrix equation holds coordinatewise.",
+      "num": "4.1",
+      "abbr": "Def",
+      "id": "e4180a25789f",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.Obeys",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/CoordinatewiseMatrixRigidity.lean",
+            "code": ""
+          }
+        ],
+        "deps": [],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:nine-entries",
+      "labels": [
+        "thm:nine-entries"
+      ],
+      "title": "Nine-entry constraint from coordinatewise obedience",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.nine"
+      ],
+      "uses": [
+        "def:obeys"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If $L$ obeys $f$, then each of the nine entries of $L(f(x))$ is determined by the corresponding entry of $L(x)$ via the same affine formula. In particular, $L(f^2(x)) = L(x)$ for every $x$: the Lax matrix is 2-periodic along $f$-orbits.",
+      "num": "4.2",
+      "abbr": "Thm",
+      "id": "66d56274edfe",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.nine",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/CoordinatewiseMatrixRigidity.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "e4180a25789f",
+            "title": "The coordinatewise obedience condition",
+            "label": "def:obeys",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:coordinatewise-twice",
+      "labels": [
+        "thm:coordinatewise-twice"
+      ],
+      "title": "Gauge element is involutive for faithful actions",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.twice"
+      ],
+      "uses": [
+        "def:obeys",
+        "thm:nine-entries"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If $f : X \\to X$ is a bijection and $L$ obeys $f$ on all of $X$, then $f$ is involutive: $f \\circ f = \\mathrm{id}_X$.",
+      "num": "4.3",
+      "abbr": "Thm",
+      "id": "62c2d4cf551d",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.twice",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/CoordinatewiseMatrixRigidity.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "e4180a25789f",
+            "title": "The coordinatewise obedience condition",
+            "label": "def:obeys",
+            "type": "uses"
+          },
+          {
+            "id": "66d56274edfe",
+            "title": "Nine-entry constraint from coordinatewise obedience",
+            "label": "thm:nine-entries",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:involutive-of-faithful",
+      "labels": [
+        "thm:involutive-of-faithful"
+      ],
+      "title": "Faithfulness forces involutivity of the gauge bijection",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.involutive_of_faithful"
+      ],
+      "uses": [
+        "thm:coordinatewise-twice"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If $f : X \\xrightarrow{\\sim} X$ is a bijection whose action on matrix entries through $L$ is faithful (i.e.\\ the orbit of a generic $x$ has period $> 1$), then necessarily $f^2 = \\mathrm{id}$. Non-involutive bijections cannot give rise to faithful matrix families.",
+      "num": "4.4",
+      "abbr": "Thm",
+      "id": "8502e6b7b176",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.involutive_of_faithful",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/CoordinatewiseMatrixRigidity.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "62c2d4cf551d",
+            "title": "Gauge element is involutive for faithful actions",
+            "label": "thm:coordinatewise-twice",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:not-faithful",
+      "labels": [
+        "thm:not-faithful"
+      ],
+      "title": "Non-involutive gauge cannot be faithful",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.not_faithful"
+      ],
+      "uses": [
+        "thm:involutive-of-faithful"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If $f : X \\xrightarrow{\\sim} X$ is not involutive, there is no faithful $L : X \\to M_3(E)$ that obeys $f$. Equivalently, any $L$ obeying a non-involutive $f$ must be constant on $f$-orbits (and hence not of gauge type).",
+      "num": "4.5",
+      "abbr": "Thm",
+      "id": "2ae1a45be377",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity.not_faithful",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/CoordinatewiseMatrixRigidity.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "8502e6b7b176",
+            "title": "Faithfulness forces involutivity of the gauge bijection",
+            "label": "thm:involutive-of-faithful",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "def:gauge-rigid",
+      "labels": [
+        "def:gauge-rigid"
+      ],
+      "title": "Gauge rigidity for matrix families",
+      "content_type": "definition",
+      "lean": [
+        "IntegrableSystems.Simplex.GaugeClass2.GaugeRigid"
+      ],
+      "uses": [
+        "def:obeys"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "A family $A : X \\to M_2(K)$ is \\emph{gauge rigid} for a quotient $\\phi : X \\to Y$, a gauge relation $\\mathrm{Rel}$, and a region $S$ of a vertex star, if any two states $x, y$ with the same $\\phi$-value and related by $\\mathrm{Rel}$ have equal $A$-blocks on all slots in $S$. Gauge rigidity is the quantitative form of the statement that $\\mathrm{Rel}$ acts trivially on $S$.",
+      "num": "4.6",
+      "abbr": "Def",
+      "id": "ca098d0d5f8b",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.GaugeClass2.GaugeRigid",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/GaugeClass2/Rigid.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "e4180a25789f",
+            "title": "The coordinatewise obedience condition",
+            "label": "def:obeys",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:tetrahedron-of-gaugeRigid",
+      "labels": [
+        "thm:tetrahedron-of-gaugeRigid"
+      ],
+      "title": "Tetrahedron equation from gauge rigidity",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.GaugeClass2.tetrahedron_of_gaugeRigid"
+      ],
+      "uses": [
+        "def:gauge-rigid",
+        "def:refactorizes"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If a Lax family $A$ is gauge rigid for $\\phi$, $\\mathrm{Rel}$, and a chosen star region $S$, and the gauge lemma $C$ holds on every left endpoint of the tetrahedron diagram while $\\phi$ is $R$-invariant, then the left and right path states agree: $A$ satisfies the tetrahedron equation.",
+      "num": "4.7",
+      "abbr": "Thm",
+      "id": "f7c1d3be28d2",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.GaugeClass2.tetrahedron_of_gaugeRigid",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/GaugeClass2/Rigid.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "ca098d0d5f8b",
+            "title": "Gauge rigidity for matrix families",
+            "label": "def:gauge-rigid",
+            "type": "uses"
+          },
+          {
+            "id": "72607969a8e7",
+            "title": "The refactorization structure",
+            "label": "def:refactorizes",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    },
+    {
+      "t": "stmt",
+      "label": "thm:gaugeRigid-diag",
+      "labels": [
+        "thm:gaugeRigid-diag"
+      ],
+      "title": "Diagonal Lax matrices are gauge rigid",
+      "content_type": "theorem",
+      "lean": [
+        "IntegrableSystems.Simplex.GaugeClass2.gaugeRigid_diag"
+      ],
+      "uses": [
+        "def:gauge-rigid"
+      ],
+      "leanok": false,
+      "mathlibok": false,
+      "sketch": false,
+      "level": null,
+      "ref": null,
+      "body": "If $A(x) \\in M_2(K)$ satisfies $A(x)_{00} \\ne 0$ and $A(x)_{11} \\ne 0$ for all $x$, then $A$ is gauge rigid for the invariant $\\phi(x) = (A(x)_{00}, A(x)_{11})$ (the diagonal pair), the full $\\mathrm{Gauge}_6$ relation, and all six slots. The diagonal determines the block up to gauge.",
+      "num": "4.8",
+      "abbr": "Thm",
+      "id": "6cc2ea4df321",
+      "enrich": {
+        "lean_status": "lean_ok",
+        "mathlib_name": null,
+        "reviewed": false,
+        "maths_verdict": null,
+        "lean_verdict": null,
+        "lean": [
+          {
+            "name": "IntegrableSystems.Simplex.GaugeClass2.gaugeRigid_diag",
+            "status": "lean_ok",
+            "file": "IntegrableSystems/Simplex/GaugeClass2/Rigid.lean",
+            "code": ""
+          }
+        ],
+        "deps": [
+          {
+            "id": "ca098d0d5f8b",
+            "title": "Gauge rigidity for matrix families",
+            "label": "def:gauge-rigid",
+            "type": "uses"
+          }
+        ],
+        "reviews": [],
+        "comments": [],
+        "status": null,
+        "tags": null,
+        "ref": null,
+        "sketch": false
+      }
+    }
+  ],
+  "labels": [
+    "ch:3"
+  ]
+}
