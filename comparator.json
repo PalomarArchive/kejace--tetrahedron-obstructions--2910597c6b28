@@ -3,7 +3,9 @@
   "solution_module": "Solution",
   "theorem_names": [
     "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_mvPolynomial_bijective",
-    "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_affinePlane_bijective"
+    "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_affinePlane_bijective",
+    "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_d0",
+    "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_b0"
   ],
   "definition_names": [],
   "permitted_axioms": [

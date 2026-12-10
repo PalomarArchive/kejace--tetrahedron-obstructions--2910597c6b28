@@ -1,7 +1,8 @@
 import IntegrableSystems.Simplex.TetrahedronColDirEtale
+import IntegrableSystems.Simplex.TetrahedronPolytopes
 
 /-!
-# Comparator solution
+# Comparator solution for Tetrahedron Refactorization
 
-Imports the formal proof of the statements in `Challenge.lean`.
+Imports the formal proofs of the flagship statements in `Challenge.lean`.
 -/
