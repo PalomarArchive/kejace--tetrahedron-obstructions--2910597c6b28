@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Gauge obstructions to the tetrahedron and higher simplex equations</title>
+<link rel="stylesheet" href="/web/site.css">
+<link rel="stylesheet" href="/web/home.css">
+<style>
+  .viz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin: 1.25rem 0; }
+  @media (max-width: 760px) { .viz-grid { grid-template-columns: 1fr; } }
+  .viz-card { border: 1px solid #d8d4cc; border-radius: 6px; padding: 1rem; background: #fcfbf8; }
+  .viz-card h3 { margin: 0 0 0.4rem; font-size: 1.02rem; }
+  .viz-controls { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.6rem 0; align-items: center; }
+  .viz-controls button { padding: 0.28rem 0.65rem; border: 1px solid #bbb4a8; background: #fff; border-radius: 4px; cursor: pointer; font-size: 0.85rem; }
+  .viz-controls button.active { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  .viz-meta { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; color: #333; margin-top: 0.5rem; line-height: 1.45; }
+  canvas.poly-canvas { width: 100%; height: 270px; display: block; border: 1px solid #e6e2da; border-radius: 4px; background: #fff; cursor: grab; }
+  .te-inputs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; margin: 0.5rem 0; }
+  .te-inputs label { font-size: 0.82rem; display: flex; align-items: center; gap: 0.3rem; }
+  .te-inputs input { width: 100%; padding: 0.2rem 0.35rem; font-family: ui-monospace, monospace; font-size: 0.82rem; }
+  .badge-ok { display: inline-block; padding: 0.15rem 0.45rem; background: #e6f4ea; color: #137333; border-radius: 4px; font-weight: 600; font-size: 0.8rem; }
+  svg.proof-diag { width: 100%; height: auto; display: block; margin: 0.75rem 0; }
+</style>
+<script type="module" src="/web/playground.js"></script>
+</head>
+<body class="home">
+<a class="skip-link" href="#content">Skip to content</a>
+<main id="content" class="site-main">
+<h1>Gauge obstructions to the tetrahedron and higher simplex equations</h1>
+<p class="author">Kristoffer Josefsson, 2026 &mdash; <em>local refactorization, rigidity, and birational classification</em></p>
+<p class="links">[ <a href="/paper/tetrahedron-refactorization.pdf">Paper (PDF)</a> | <a href="https://github.com/kejace/tetrahedron-obstructions">Lean source</a> | <a href="https://github.com/kejace/tetrahedron-obstructions/blob/main/Challenge.lean">Comparator</a> | <a href="#playground">Interactive Explorer</a> ]</p>
+<hr>
+
+<h2>Abstract</h2>
+<p>Local refactorization of Lax matrices is the standard algebraic mechanism for constructing solutions to Zamolodchikov&rsquo;s tetrahedron equation and higher <em>N</em>-simplex equations. We show that local uniqueness of refactorization is <strong>not enough</strong> to guarantee global gauge rigidity or birational integrability: explicit finite-field, positive-characteristic, and two-sided counterexamples exhibit genuine gauge obstructions. Over algebraically closed fields of characteristic zero, we establish the exact algebraic, polytopal, and étale-topological mechanisms controlling birational tetrahedron maps &mdash; including a complete classification of the simultaneous unit-mixed-volume Newton polytopes in &Zopf;<sup>3</sup> (four <code>d0</code> and four <code>b0</code> lattice-translate orbits), Vasconcelos endomorphism rigidity, and a self-contained Lean&nbsp;4 proof of &pi;<sub>1</sub><sup>&eacute;t</sup>(&Aopf;<sup><em>n</em></sup>)&nbsp;=&nbsp;1.</p>
+<p>Read the full paper: <a href="/paper/tetrahedron-refactorization.pdf">Gauge obstructions to the tetrahedron and higher simplex equations (PDF)</a>.</p>
+
+<h2>Formalization &amp; Independent Kernel Verification</h2>
+<p>The results are formalized in Lean&nbsp;4 (<code>v4.36.0</code>) with Mathlib (630 modules, zero <code>sorry</code>, strictly standard axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>). Flagship statements in <a href="https://github.com/kejace/tetrahedron-obstructions/blob/main/Challenge.lean"><code>Challenge.lean</code></a> (Mathlib imports only) are verified against <code>Solution.lean</code> by <code>lake comparator</code> across <strong>three independent kernels</strong> (Lean, NanoDa, and <code>con-ron</code>: 54,730 declarations verified).</p>
+<ul class="theorems">
+<li>Étale triviality (&pi;<sub>1</sub><sup>&eacute;t</sup>(&Aopf;<sup><em>n</em></sup>) = 1): <code>IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_mvPolynomial_bijective</code></li>
+<li>Affine plane specialization: <code>IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_affinePlane_bijective</code></li>
+<li>Newton polytope classification (<code>d0</code> locus): <code>IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_d0</code></li>
+<li>Newton polytope classification (<code>b0</code> locus): <code>IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_b0</code></li>
+</ul>
+
+<hr>
+<section id="playground" aria-labelledby="playground-title">
+<h2 id="playground-title">Interactive Explorer: Classified Newton Polytopes &amp; Tetrahedron Refactorization</h2>
+<p>Explore the <strong>8 classified simultaneous unit-mixed-volume lattice polytopes</strong> (drag to rotate in 3D) and test the <strong>Hirota / Bazhanov&ndash;Sergeev birational tetrahedron equation</strong> <em>R</em><sub>123</sub><em>R</em><sub>145</sub><em>R</em><sub>246</sub><em>R</em><sub>356</sub> = <em>R</em><sub>356</sub><em>R</em><sub>246</sub><em>R</em><sub>145</sub><em>R</em><sub>123</sub> live on positive coordinates.</p>
+
+<div class="viz-grid">
+  <div class="viz-card">
+    <h3>3D Classified Newton Polytopes (&Zopf;<sup>3</sup>)</h3>
+    <div class="viz-controls" id="poly-buttons"></div>
+    <canvas id="poly-canvas" class="poly-canvas" width="520" height="320" aria-label="Interactive 3D lattice polytope viewer"></canvas>
+    <div id="poly-meta" class="viz-meta"></div>
+  </div>
+  <div class="viz-card">
+    <h3>Live Birational Tetrahedron Equation Check</h3>
+    <p style="font-size:0.86rem;margin:0.2rem 0 0.5rem;">Hirota electric map: <em>R</em>(<em>a,b,c</em>) = (<em>ab</em>/(<em>a+c</em>), <em>a+c</em>, <em>bc</em>/(<em>a+c</em>)).</p>
+    <div class="te-inputs" id="te-inputs"></div>
+    <div class="viz-controls">
+      <button type="button" id="te-rand">Random positive data</button>
+      <span id="te-badge" class="badge-ok">Verified</span>
+    </div>
+    <div id="te-out" class="viz-meta"></div>
+  </div>
+</div>
+
+<h3>Proof Architecture</h3>
+<svg class="proof-diag" viewBox="0 0 820 175" role="img" aria-label="Tetrahedron paper proof architecture">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#4a5568"/></marker></defs>
+  <rect x="10" y="18" width="180" height="54" rx="6" fill="#eef4fa" stroke="#2b5797"/><text x="100" y="42" text-anchor="middle" font-size="12" font-weight="600" fill="#1a365d">Local Refactorization</text><text x="100" y="59" text-anchor="middle" font-size="10.5" fill="#334">Lax uniqueness &amp; gauge</text>
+  <rect x="10" y="102" width="180" height="54" rx="6" fill="#fdf2f2" stroke="#9b2c2c"/><text x="100" y="126" text-anchor="middle" font-size="12" font-weight="600" fill="#742a2a">Obstructions</text><text x="100" y="143" text-anchor="middle" font-size="10.5" fill="#522">Finite-field &amp; two-sided</text>
+  <rect x="240" y="18" width="215" height="54" rx="6" fill="#eef7f1" stroke="#276749"/><text x="347" y="42" text-anchor="middle" font-size="12" font-weight="600" fill="#22543d">Newton Polytopes (Z³)</text><text x="347" y="59" text-anchor="middle" font-size="10.5" fill="#234">4 d0 + 4 b0 unit-MV orbits</text>
+  <rect x="240" y="102" width="215" height="54" rx="6" fill="#eef7f1" stroke="#276749"/><text x="347" y="126" text-anchor="middle" font-size="12" font-weight="600" fill="#22543d">Vasconcelos &amp; π₁ᵉᵗ(𝔸ⁿ)=1</text><text x="347" y="143" text-anchor="middle" font-size="10.5" fill="#234">Locally nilpotent derivations</text>
+  <rect x="510" y="56" width="295" height="62" rx="6" fill="#1e3a5f" stroke="#1e3a5f"/><text x="657" y="82" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Birational Rigidity &amp; Classification</text><text x="657" y="101" text-anchor="middle" font-size="10.5" fill="#dbeafe">Comparator-verified (Lean + NanoDa + con-ron)</text>
+  <line x1="190" y1="45" x2="238" y2="45" stroke="#4a5568" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="190" y1="129" x2="238" y2="129" stroke="#4a5568" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="455" y1="45" x2="508" y2="78" stroke="#4a5568" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="455" y1="129" x2="508" y2="96" stroke="#4a5568" stroke-width="1.5" marker-end="url(#arr)"/>
+</svg>
+</section>
+</main>
+</body></html>
