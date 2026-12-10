@@ -1,0 +1,134 @@
+% Bazhanov--Sergeev correspondence section, included in tetrahedron-refactorization.tex.
+\section{The Bazhanov--Sergeev correspondence}\label{sec:bs}
+The classical Bazhanov--Sergeev construction~\cite{BS2006} illustrates why
+branch selection matters even when the tetrahedron equation is known to
+hold. Work over $\C$. For nonzero parameters $\ell,m$, put
+\begin{gather*}
+ X=\{(x,y,k):k^2=1-xy\},\qquad
+ M(x,y,k)=\begin{pmatrix}\ell k&y\\-\ell m x&mk\end{pmatrix},\\
+ S_{\ell,m}=\{ma=\ell d,\ \det M=\ell m\}.
+\end{gather*}
+The label-to-block map is injective. The surface $S_{\ell,m}$ is the
+exceptional constant-determinant, proportional-diagonal surface in the
+proof of Theorem~\ref{thm:coldir}. It is invariant under $M\mapsto-M$,
+so it admits no generically unique algebraic local map. The standard local
+formulas instead produce two outputs for generic inputs, related by the
+three-factor gauge element $(-1,-1,-1)$; their middle $k$-coordinates
+have opposite signs. Once a choice of this square root is fixed, all
+remaining entries are rational functions of the inputs (see
+Proposition~\ref{prop:bs-no-section} and~\cite{BSPoisson}).
+
+\subsection{The endpoint signs}
+The next statement permits a fixed pair $(\ell_i,m_i)$ on each of the
+six slots, with the parameters remaining attached to their slots throughout
+both paths (an edge-dependent, or entwining, setting in the sense
+of~\cite{Kassotakis2024}).
+\begin{proposition}[Endpoint group]\label{prop:bs-signs}
+For six blocks in $\prod_{i=0}^5S_{\ell_i,m_i}$ with every $k_i\ne0$,
+the elements of $T_6$ whose images remain in that product form a subgroup
+$\Gamma\cong(\mathbb Z/2)^3$. Choose signs
+$\varepsilon_0,\varepsilon_3,\varepsilon_4\in\{1,-1\}$. The corresponding
+gauge element is
+\[
+ (\varepsilon_0,\varepsilon_0,\varepsilon_0\varepsilon_3,\varepsilon_3;
+   \varepsilon_3,\varepsilon_4,\varepsilon_3\varepsilon_4,
+   \varepsilon_3\varepsilon_4).
+\]
+It acts by $k_i\mapsto\varepsilon_i k_i$ and
+$(x_i,y_i)\mapsto\varepsilon_i'(x_i,y_i)$, where
+\begin{align*}
+ (\varepsilon_i)_{i=0}^5
+  &=(\varepsilon_0,\varepsilon_0\varepsilon_3,
+      \varepsilon_0\varepsilon_4,\varepsilon_3,\varepsilon_4,
+      \varepsilon_3\varepsilon_4),\\
+ (\varepsilon_i')_{i=0}^5
+  &=(\varepsilon_0,\varepsilon_3,
+      \varepsilon_0\varepsilon_3\varepsilon_4,1,
+      \varepsilon_3,\varepsilon_3\varepsilon_4).
+\end{align*}
+Thus an endpoint gauge element is trivial if and only if the endpoint
+$k$-coordinates agree in slots $0,3,4$.
+\end{proposition}
+\begin{proof}
+Substituting Definition~\ref{def:omega6} into $m_ia_i=\ell_id_i$ and
+$\det M_i=\ell_im_i$ (with nonzero diagonals) yields
+$\lambda_0=\lambda_1=\pm1$ (slot~$0$), $\mu_0=\lambda_0\lambda_2$ with
+$\lambda_2^2=1$ (slot~$1$), and $\lambda_3=\mu_0^{-1}$,
+$\mu_1\mu_3=\lambda_3$, $\mu_2=\mu_3=\pm1$ (slots~$3,4,5$); slot~$2$ then holds
+automatically. Setting $\varepsilon_0=\lambda_0$, $\varepsilon_3=\mu_0^{-1}$,
+and $\varepsilon_4=\mu_1^{-1}$ gives the displayed sign lists, coordinatewise
+multiplication, and freeness by Theorem~\ref{prop:gauge}.
+\end{proof}
+
+\subsection{A branch on which the tetrahedron equation holds}
+Let $X^+=\{(x,y,k)\in X:\operatorname{Re}k>0\}$, and for each triple of slot
+parameters let $\mathcal D\subset(X^+)^3$ consist of inputs whose local
+equation has an output in $(X^+)^3$ inside the gauge region of
+Theorem~\ref{thm:gauge3}. Right multiplication preserving $S_{\ell,m}$ forces
+both scalars to equal $\pm1$, and $-1$ negates $k$ out of $X^+$, so the output
+on $\mathcal D$ is unique.
+
+\begin{proposition}[Tetrahedron equation on the branch domain]
+\label{prop:bs-branch}
+If all eight calls of the two tetrahedron paths have inputs in their respective
+domains $\mathcal D$, then the two endpoints agree. The parameters $(\ell_i,m_i)$
+may depend on the slot $i$.
+\end{proposition}
+\begin{proof}
+Every local move preserves the six-factor product (even for slot-dependent
+parameters). Since $\operatorname{Re}k_i>0$, all endpoint blocks lie in
+$\Omega_6$, so Theorem~\ref{prop:gauge} and Proposition~\ref{prop:bs-signs}
+place the endpoint gauge element in $\Gamma$. No sign flip preserves $X^+$, so
+the gauge element is trivial and injectivity of the slot maps identifies the
+labels.
+\end{proof}
+
+\subsection{Why the algebraic branch cannot be rational}
+Already for the normalized parameters $\ell=m=1$, the generic two-valued
+correspondence admits no rational section.
+\begin{proposition}[No rational section; paper proof]\label{prop:bs-no-section}
+For $\ell=m=1$, there is no rational map $R:X^3\dashrightarrow X^3$
+selecting a solution of the local refactorization equation on a nonempty
+Zariski-open subset of $X^3$.
+\end{proposition}
+\begin{proof}
+Write the three input points as $p_a=(x_a,y_a,k_a)$,
+$p_b=(x_b,y_b,k_b)$, $p_c=(x_c,y_c,k_c)\in X$, and an output triple as
+$(p_u,p_v,p_w)$ with $p_v=(x_v,y_v,k_v)$. Setting
+$B(p)=M(p)J=\left(\begin{smallmatrix}y&k\\k&-x\end{smallmatrix}\right)$
+gives $\det B(p)=-1$, and Lemma~\ref{lem:braid} puts the local equation in
+braid form:
+\[
+ T:=A_{23}(B(p_c))A_{12}(B(p_b))A_{23}(B(p_a))
+  =A_{12}(B(p_u))A_{23}(B(p_v))A_{12}(B(p_w)).
+\]
+Direct multiplication of the right-hand side yields $T_{33}=-x_v$ and
+shows that the leading $2\times2$ submatrix of $T$ is
+$B(p_u)\diag(1,y_v)B(p_w)$. Writing
+$\Delta_{12,12}(T):=T_{11}T_{22}-T_{12}T_{21}$ for the leading $2\times2$
+minor of $T$, we obtain
+$\Delta_{12,12}(T)=\det B(p_u)\,y_v\,\det B(p_w)=y_v$, and therefore
+\[
+ k_v^2=1-x_vy_v=\Delta_{12,12}(T)\,T_{33}+1.
+\]
+Hence $k_v^2$ is a regular function on $X^3$. If $k_v$ were rational, it
+would be integral over the coordinate ring of $X^3$ and thus regular, since
+$X^3$ is smooth and normal. Specializing the middle input to
+$p_b=(0,0,1)$ gives $B(p_b)=J$, so direct multiplication yields
+$T_{33}=x_ax_c$ and $\Delta_{12,12}(T)=-y_ay_c$, whence
+\[
+ k_v^2=1-x_ay_ax_cy_c=k_a^2+(1-k_a^2)k_c^2.
+\]
+The function field of the two remaining copies of $X$ is
+$\C(x_a,x_c,k_a,k_c)$, using $y_j=(1-k_j^2)/x_j$.
+Over $\C(x_a,x_c,k_a)$, the displayed polynomial in $k_c$ is nonconstant
+and squarefree: its derivative is $2(1-k_a^2)k_c$, which is coprime to it
+because its constant term is $k_a^2\ne0$. An irreducible factor therefore
+has odd valuation, excluding a rational square and contradicting the
+specialization of a regular function $k_v$.
+\end{proof}
+
+Finally, $S_{\ell,m}J$ is the closure of a generic symplectic leaf of the
+standard Poisson--Lie structure on $\GL_2$, and the selected local branch is
+symplectic~\cite{BS2006,GSZ2021} (see~\cite{BSPoisson} for an expository
+account of the Poisson geometry).
