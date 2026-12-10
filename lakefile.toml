@@ -1,6 +1,6 @@
 name = "tetrahedron-refactorization"
 version = "0.1.0"
-defaultTargets = ["TetrahedronRefactorization"]
+defaultTargets = ["TetrahedronRefactorization", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -12,3 +12,11 @@ name = "TetrahedronRefactorization"
 
 [[lean_lib]]
 name = "IntegrableSystems"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
