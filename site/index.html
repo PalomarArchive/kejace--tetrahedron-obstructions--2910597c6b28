@@ -21,6 +21,7 @@
   .te-inputs input { width: 100%; padding: 0.2rem 0.35rem; font-family: ui-monospace, monospace; font-size: 0.82rem; }
   .badge-ok { display: inline-block; padding: 0.15rem 0.45rem; background: #e6f4ea; color: #137333; border-radius: 4px; font-weight: 600; font-size: 0.8rem; }
   svg.proof-diag { width: 100%; height: auto; display: block; margin: 0.75rem 0; }
+  pre.lean-stmt { background: #f7f5f0; border: 1px solid #ddd7cc; border-radius: 5px; padding: 0.75rem 0.9rem; overflow-x: auto; font-size: 0.82rem; line-height: 1.45; margin: 0.6rem 0 1rem; }
 </style>
 <script type="module" src="/web/playground.js"></script>
 </head>
@@ -44,6 +45,26 @@
 <li>Newton polytope classification (<code>d0</code> locus): <code>IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_d0</code></li>
 <li>Newton polytope classification (<code>b0</code> locus): <code>IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_b0</code></li>
 </ul>
+<pre class="lean-stmt"><code>theorem finite_formallyEtale_mvPolynomial_bijective
+    {K : Type u} [Field K] [CharZero K] [IsAlgClosed K]
+    (n : ℕ) {C : Type v} [CommRing C] [IsDomain C] [Algebra K C]
+    [Algebra (MvPolynomial (Fin n) K) C]
+    [IsScalarTower K (MvPolynomial (Fin n) K) C]
+    [Module.Finite (MvPolynomial (Fin n) K) C]
+    [Algebra.FormallyEtale (MvPolynomial (Fin n) K) C] :
+    Function.Bijective (algebraMap (MvPolynomial (Fin n) K) C)
+
+theorem thm_polytopes_d0 (N : Set R3) (hN : IsLatticePolytope N) :
+    (1 ≤ Module.finrank ℝ (affineSpan ℝ N).direction ∧
+      polytopeCharacteristicMV d0F N = 1 ∧ polytopeCharacteristicMV d0R N = 1) ↔
+      IsLatticeTranslateOf N d0T ∨ IsLatticeTranslateOf N d0MinusT ∨
+        IsLatticeTranslateOf N d0D2 ∨ IsLatticeTranslateOf N d0D3
+
+theorem thm_polytopes_b0 (N : Set R3) (hN : IsLatticePolytope N) :
+    (1 ≤ Module.finrank ℝ (affineSpan ℝ N).direction ∧
+      polytopeCharacteristicMV b0F N = 1 ∧ polytopeCharacteristicMV b0R N = 1) ↔
+      IsLatticeTranslateOf N b0B1 ∨ IsLatticeTranslateOf N b0B2 ∨
+        IsLatticeTranslateOf N b0B3 ∨ IsLatticeTranslateOf N b0B4</code></pre>
 
 <hr>
 <section id="playground" aria-labelledby="playground-title">
