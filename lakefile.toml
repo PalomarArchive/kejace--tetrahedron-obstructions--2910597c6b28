@@ -1,4 +1,4 @@
-name = "tetrahedron-refactorization"
+name = "tetrahedron-obstructions"
 version = "0.1.0"
 defaultTargets = ["TetrahedronRefactorization", "Challenge", "Solution"]
 
