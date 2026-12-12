@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2Finite.TwistedTriangular
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.TwistedTriangular
 
 /-!
 # Triangular families whose local map preserves the diagonal entries
@@ -13,6 +15,8 @@ equations of the local relation have only the trivial solution inside the family
 diagonals are rigid, so the fixed-diagonal theorem is the special case of one diagonal pair.
 No finiteness and no injectivity of labels is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Finite
 

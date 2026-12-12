@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.ExponentThreeGroupCounterexample
-import IntegrableSystems.Simplex.TrackT.InvertibleLax
-import IntegrableSystems.Simplex.TrackT.FixedOffDiagonalLaxFolklore
+module
+
+public import IntegrableSystems.Simplex.TrackT.ExponentThreeGroupCounterexample
+public import IntegrableSystems.Simplex.TrackT.InvertibleLax
+public import IntegrableSystems.Simplex.TrackT.FixedOffDiagonalLaxFolklore
 
 /-!
 # The exponent-three group counterexample has no shared two-by-two matrix realization
@@ -12,6 +14,8 @@ proved fixed-off-diagonal theorem excludes the original local iff, even for
 singular matrices. With invertibility, existence alone forces every entry
 to be constant.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.GroupCounterexampleMatrixObstruction
 

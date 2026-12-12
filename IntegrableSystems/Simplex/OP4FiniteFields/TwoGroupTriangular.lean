@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.OP4FiniteFields.StructuralObstructions
+module
+
+public import IntegrableSystems.Simplex.OP4FiniteFields.StructuralObstructions
 
 /-!
 # General theorems over all 2-group-unit fields (`𝔽₂`, `𝔽₉`, and all Fermat primes `𝔽_p`)
@@ -30,6 +32,8 @@ field-level results for all fields of odd characteristic:
    `y 0 1 * z 0 0 * x 1 1 ≠ y 0 0 * y 1 1 * x 0 1 * z 0 1`, and in particular `M 0 1 ≠ 1` for
    every `M ∈ S`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP4FiniteFields
 

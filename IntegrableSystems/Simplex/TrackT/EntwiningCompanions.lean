@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.EntwiningTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.EntwiningTetrahedron
 
 /-!
 # Total companion relations and an existing group-map instance
@@ -9,6 +11,8 @@ is an arbitrary set, and every companion is a total function satisfying
 the exact graph equivalence. Birational generic existence is not assumed
 to supply such a total function.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.EntwiningCompanions
 

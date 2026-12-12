@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.LocalUniqueness
+module
+
+public import IntegrableSystems.Simplex.LocalUniqueness
 
 /-!
 # Commuting-factor control for the group folklore obligation
@@ -9,6 +11,8 @@ forces the map to be the identity. This settles the commutative-monoid subcase
 of the original folklore predicate, without any product-injectivity assumption.
 The arbitrary noncommutative group and field-valued Lax obligations remain open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.CommutingLocalControl
 

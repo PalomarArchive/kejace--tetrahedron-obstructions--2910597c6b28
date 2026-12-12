@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Finite.DiagonalPreserving
-import IntegrableSystems.Simplex.TGL2Finite.CommonOrientation
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.DiagonalPreserving
+public import IntegrableSystems.Simplex.TGL2Finite.CommonOrientation
 
 /-!
 # The tetrahedron equation for small families with rigid diagonals
@@ -12,6 +14,8 @@ preserves the diagonal entries, or the diagonal pairs are rigid, the map is a te
 map. The twisted triangular families show that the hypothesis on the diagonal entries cannot
 be dropped: over the field with seven elements they have twenty-one matrices.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Finite
 

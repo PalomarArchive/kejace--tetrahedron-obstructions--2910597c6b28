@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
-import IntegrableSystems.Simplex.PairMap
-import Mathlib.Tactic.Linarith
+module
+
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
+public import IntegrableSystems.Simplex.PairMap
+public import Mathlib.Tactic.Linarith
 
 /-!
 # The tropical Hirota tetrahedron map and a tropical Yang–Baxter map
@@ -27,6 +29,8 @@ Here the map is proved a tetrahedron map directly; the transfer from the positiv
 valuation, and the general ordered group, are in `Simplex/TropicalHirotaGeneral.lean`. The
 identification with the combinatorial R of A₁⁽¹⁾ cited by Kakei–Nimmo–Willox is not addressed. Nothing here is a scalar lattice equation or a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TropicalHirota
 

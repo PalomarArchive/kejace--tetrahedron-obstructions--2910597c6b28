@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.EulerPotentialBridge
+module
+
+public import IntegrableSystems.Simplex.TrackT.EulerPotentialBridge
 
 /-!
 # The corrected Euler potential has an explicit branch
@@ -9,6 +11,8 @@ potential branch equations, with the explicit polynomial witness
 hyperdeterminant equation. No square root is chosen, and no lattice reconstruction or
 cube-consistency statement is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.EulerPotentialSolution
 

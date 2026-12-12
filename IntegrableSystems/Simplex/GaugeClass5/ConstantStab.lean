@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass5.Transport
+module
+
+public import IntegrableSystems.Simplex.GaugeClass5.Transport
 
 /-!
 # Constant stabilizers: the admissibility conditions of the S-RIGID case (b)
@@ -27,6 +29,8 @@ These are the kernel versions of the group conditions used to list the admissibl
 (none with both one-sided parts nontrivial for `n = 2, 4`; for `n = 3` only
 `⟨ω I, conjugation by diag(1, ω)⟩`; nine for `n = 5`). They do not exclude those groups.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass5
 

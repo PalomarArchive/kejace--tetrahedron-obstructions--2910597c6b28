@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.QuickOpen.TwoLeafGeneric
+module
+
+public import IntegrableSystems.Simplex.QuickOpen.TwoLeafGeneric
 
 /-!
 # The six-factor product of the two-leaf family is not injective
@@ -41,6 +43,8 @@ holds at generic coordinates (`generically_omega6`).
 Scope: this file does not determine which pairs of different components of `X⁶` share six-factor
 products, other than the pairs above.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.TwoLeaf
 

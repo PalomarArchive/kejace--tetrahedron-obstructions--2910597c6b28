@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.C2EmbeddingObstructions
+module
+
+public import IntegrableSystems.Simplex.TrackT.C2EmbeddingObstructions
 
 /-!
 # The two literal C2 Sergeev maps in the raw shape-A local relation
@@ -8,6 +10,8 @@ and (11), with generator `(1,p/q,k/p,0,q)`. We use those literal maps;
 the intervening unnumbered Step III display has a separate printed `w₁`
 versus `w₂` discrepancy. Only the full local matrix relation is proved here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.C2SergeevLocal
 

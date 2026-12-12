@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.UpperRight
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.UpperRight
 
 /-!
 # Sergeev's cases (α) and (ε) in the generic form of T-GL2-BIR
@@ -13,6 +15,8 @@ output, as in `TGL2Birational.BirationalClaim K 1`, and the local maps are arbit
 * (ε) `[[t, 1 + i t], [1 - i t, t]]`, `i² = -1`: both off-diagonal entries have degree one;
   `LowerLeft.lean` applies.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric2
 

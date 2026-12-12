@@ -1,6 +1,11 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Segments
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Segments
 
 /-! Semantic mixed volumes of the three character images. -/
+
+@[expose] public section
+
 noncomputable section
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 

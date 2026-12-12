@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.ThreeFold.RatFuncJet
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.RatFuncJet
 
 /-!
 # Arbitrary-Degree Class `B₁` Elimination (Equal-Valuation Master Theorem)
@@ -27,6 +29,8 @@ This file establishes (`[K]`):
    exists an explicit rational curve `st` on Class `B₁` directly over `RatFunc K` (with **no
    algebraic closure needed**) on which **both** `GL₂`-TE and `PGL₂`-TE fail!
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1Arb
 

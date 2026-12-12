@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
 
 /-!
 # A named support obstruction: shape A plus its upper-right entry
@@ -9,6 +11,8 @@ matrix entry (4,3), in source indexing, forces the input product `x_c*y_d*z_e`
 to vanish. This excludes its nonzero input chart only; it is not a support
 classification or a decomposition of the full 72-variable incidence ideal.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.APlusUpperRightObstruction
 

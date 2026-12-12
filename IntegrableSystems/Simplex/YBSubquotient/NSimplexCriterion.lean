@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass4.NGlobal.Global
+module
+
+public import IntegrableSystems.Simplex.GaugeClass4.NGlobal.Global
 
 /-!
 # The arbitrary-`N` subquotient criterion for the functional `(N + 1)`-simplex equation
@@ -34,6 +36,8 @@ The mechanism has two mirror forms on the complete graph `K_{N+2}` with vertices
      (`starLast_prod_tact`) recover the star of `Fin.last (N + 1)` via the last step of `leftPath`
      (`paths_eq_of_subquotient_left`, `isNSimplexMap_of_subquotient_left`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.YBSubquotient
 

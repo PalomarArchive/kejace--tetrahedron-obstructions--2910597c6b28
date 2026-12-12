@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxStructure
+module
+
+public import IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxStructure
 
 /-!
 # Necessary support structure for singular fixed-diagonal Lax families
@@ -7,6 +9,8 @@ With first diagonal zero and second diagonal nonzero, global solvability forces 
 off-diagonal product to vanish everywhere or nowhere. On the zero-product branch the
 whole family has one triangular orientation. Product values need not be assumed constant.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SingularLaxSupport
 

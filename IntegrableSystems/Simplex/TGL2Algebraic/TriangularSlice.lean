@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # A two-parameter triangular family with generically unique local solutions (T-GL2-ALG)
@@ -38,6 +40,8 @@ for generic points. For `γ = 1` (first row `(a, 1 - a)`) the third output block
 lower-right entry `1`, the local map is not dominant, and the tetrahedron equation holds in
 exact computer-algebra checks (`scripts/cas/tgl2_algebraic/`); that case is not proved here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic
 

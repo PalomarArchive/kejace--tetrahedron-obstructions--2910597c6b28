@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # Family 3 (the 3-fold cylinder over `bQ` / `X_g`): `a d = d + g c + e c d` (`b` free)
@@ -23,6 +25,8 @@ Main results, for every field `K` and every `g ≠ 0`, `e ≠ 0`:
   and `solveRev` are mutually inverse (via the `B₂` linear system on `Mᵀ`).
 * `local_iff`, `inverse_local_iff`: pointwise two-sided local uniqueness on explicit domains.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.Fam3
 

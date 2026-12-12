@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverses
-import Mathlib.Algebra.Quaternion
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverses
+public import Mathlib.Algebra.Quaternion
 
 /-!
 # A noncommuting rational-quaternion control for the six literal Hirota formulas
@@ -9,6 +11,8 @@ and the third companion and its inverse have distinct exact values. The
 input lies in all three explicit local charts. This checks the source's
 product order without substituting the commutative-field inverse identities.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaQuaternionControl
 

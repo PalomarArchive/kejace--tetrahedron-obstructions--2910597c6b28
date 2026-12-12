@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
 
 /-!
 # Pointwise Hirota third-companion entwining
@@ -8,6 +10,8 @@ This proves the commutative-field instance of Kassotakis, arXiv:2410.06888,
 and the reconstructed ordinary seed chart. Every actual local-call chart
 is derived. No total companion relation on the field is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaThirdCompanionEntwining
 

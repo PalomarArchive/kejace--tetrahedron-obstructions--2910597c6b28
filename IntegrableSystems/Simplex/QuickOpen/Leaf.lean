@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
-import IntegrableSystems.Simplex.TGL2BirCurveFinal.General
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+public import IntegrableSystems.Simplex.TGL2BirCurveFinal.General
 
 /-!
 # The leaf `L_κ = [[κ + b c, b], [c, 1]]`: a birational tetrahedron map
@@ -38,6 +40,8 @@ For the polynomial family `polyBlock κ` on `𝔸²`, over every infinite field:
   generic state (`GaugeClass3.generically_tetrahedron_of_rightRigid_poly`);
 * `leaf_birational_tetrahedron`: all of this in one statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.Leaf
 

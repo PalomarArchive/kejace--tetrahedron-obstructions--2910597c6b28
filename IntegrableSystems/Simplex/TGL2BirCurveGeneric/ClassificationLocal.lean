@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Classification
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Classification
 
 /-!
 # Curve families with fibrewise rational local maps: `deg c ≤ 1` and `deg b ≤ 1`
@@ -22,6 +24,8 @@ Consequence for T-GL2-BIR on label curves. For a birational curve family (local 
 local map rational) with `a ≠ 0` and `d ≠ 0`, both `c` and `b` are constant or of degree one, so
 `c` or `b` is a coordinate of the curve unless both are constant.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric.Classification
 

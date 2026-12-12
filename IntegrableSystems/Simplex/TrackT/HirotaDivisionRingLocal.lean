@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaCompanionCharts
-import Mathlib.Tactic.NoncommRing
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaCompanionCharts
+public import Mathlib.Tactic.NoncommRing
 
 /-!
 # Ordered local Hirota third-companion recovery over a division ring
@@ -10,6 +12,8 @@ DivisionRing formulas and chart predicates are reused. No commutativity
 of the inputs is assumed, and no inverse formula is identified with its
 original map. This file proves only the stated local forward recovery.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLocal
 

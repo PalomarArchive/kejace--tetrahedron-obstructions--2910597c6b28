@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.OP6HigherN.PeelOmega
-import IntegrableSystems.Simplex.YBSubquotient.FourSimplexInstance
+module
+
+public import IntegrableSystems.Simplex.OP6HigherN.PeelOmega
+public import IntegrableSystems.Simplex.YBSubquotient.FourSimplexInstance
 
 /-!
 # Sharpness of the global gauge locus at `N = 4`: codimension-2 threshold and cross-block obstruction
@@ -37,6 +39,8 @@ that `Omega4Sharp` is **not** a product of single-block conditions:
      degeneracy: only `B₀₀ = 0` and `C₂₂ = 0`), yet admitting an explicit non-torus invertible
      4-factor deformation with the exact same 10-factor canonical product (`¬ FibreIsOrbitN 4 s`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN
 

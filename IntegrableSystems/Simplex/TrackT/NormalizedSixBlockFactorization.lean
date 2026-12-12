@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.RefactorizationPrinciple
-import Mathlib.LinearAlgebra.Matrix.Notation
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.RefactorizationPrinciple
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Tactic
 
 /-!
 # Normalized six-block factorization, including a singular middle block
@@ -10,6 +12,8 @@ Blocks have row-major coordinates (a,b,c,d), on planes (12,13,23,14,24,34).
 The proof uses signed minors and row peeling. It never assumes the middle
 determinant δ14 is nonzero and never divides by an arbitrary first entry.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.NormalizedSixBlockFactorization
 

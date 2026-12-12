@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodJets
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodJets
 
 /-!
 # Exact finite jets for the formal-neighborhood candidate
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodJets
 The listed coefficients and residual cofactors are checked by ring proofs.
 No external calculation is used as a proof oracle.
 -/
+
+@[expose] public section
 
 noncomputable section
 

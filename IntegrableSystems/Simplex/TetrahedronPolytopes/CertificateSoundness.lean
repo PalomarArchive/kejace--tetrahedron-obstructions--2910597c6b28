@@ -1,9 +1,14 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.RankDeficiency
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SimplexVolume
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeGeometry
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Monotonicity
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.RankDeficiency
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SimplexVolume
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeGeometry
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Monotonicity
 
 /-! Geometric transport for the finite mixed-volume certificates. -/
+
+@[expose] public section
+
 noncomputable section
 open scoped BigOperators Pointwise
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

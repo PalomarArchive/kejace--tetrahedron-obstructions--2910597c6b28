@@ -1,8 +1,12 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Enumeration
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeGeometry
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Enumeration
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeGeometry
 
 /-! Coordinate-minimum normalization is an actual lattice translation, so the
 finite normalized candidate lists preserve the semantic characteristic volume. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

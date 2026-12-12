@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHRadVariants
+module
+
+public import IntegrableSystems.Classification.CubeTypeHRadVariants
 
 /-!
 # The Cayley hyperdeterminant as an admissible multivalued cube equation (queue Q6)
@@ -21,6 +23,8 @@ Scope: these statements concern the project's forward 4-cube test with the **can
 definitions of `CubeTypeHRadVariants` (not the project's chosen definition). The polynomial is not
 multi-affine. Nothing here is a BHCC result, and no variant is classified.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.Hyperdet
 

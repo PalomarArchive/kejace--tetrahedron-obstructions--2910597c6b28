@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.PlaneFactors
-import IntegrableSystems.Simplex.Tetrahedron
+module
+
+public import IntegrableSystems.Simplex.PlaneFactors
+public import IntegrableSystems.Simplex.Tetrahedron
 
 /-!
 # Concrete six-factor uniqueness for the book's tetrahedron map
@@ -11,6 +13,8 @@ This supplies the previously independent uniqueness premise of the abstract
 refactorization principle. It is a functional tetrahedron statement, not a scalar
 four-dimensional cube equation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.Tetrahedron.Concrete
 

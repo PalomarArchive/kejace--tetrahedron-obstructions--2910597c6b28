@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TrackT.SingularLaxSupport
-import IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
-import IntegrableSystems.Simplex.TrackT.TriangularLaxFolklore
-import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
+module
+
+public import IntegrableSystems.Simplex.TrackT.SingularLaxSupport
+public import IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.TriangularLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
 
 /-!
 # Classification and the literal implication for singular graph families
@@ -10,6 +12,8 @@ The explicit graph premise says that equal lower labels have equal upper labels;
 not require distinct carrier points to have distinct labels. On this family, global local
 existence forces a common triangular orientation or a constant nonzero off-diagonal product.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SingularLaxGraph
 

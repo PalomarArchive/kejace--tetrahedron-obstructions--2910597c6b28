@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.RawABRegularCore
-import IntegrableSystems.Simplex.TrackT.RawAGauge
-import IntegrableSystems.Simplex.TrackT.RawAParametrization
+module
+
+public import IntegrableSystems.Simplex.TrackT.RawABRegularCore
+public import IntegrableSystems.Simplex.TrackT.RawAGauge
+public import IntegrableSystems.Simplex.TrackT.RawAParametrization
 
 /-!
 # Full raw-A gauge fibres on the original A/B denominator chart
@@ -9,6 +11,8 @@ Combine the original block chart with the scalar input torus. This is an
 additional full-correspondence chart, with no `a`, `h`, `E`, or middle
 determinant guard. No containment of all previously studied charts is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RawABRegularFibres
 

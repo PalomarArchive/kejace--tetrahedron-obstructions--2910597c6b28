@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass3.DiagonalAux
-import IntegrableSystems.Simplex.TGL2BirCurveFinal.Main
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.DiagonalAux
+public import IntegrableSystems.Simplex.TGL2BirCurveFinal.Main
 
 /-!
 # Diagonal polynomial curve families are never birational
@@ -26,6 +28,8 @@ nonzero polynomial `D`, an input `pt` with `D(pt) ≠ 0` and a second solution `
   of the three products for a monomial order, Galois theory over `K(x, y, z)` and the
   Nullstellensatz. No bound on the degrees of `a` and `d` is needed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3
 

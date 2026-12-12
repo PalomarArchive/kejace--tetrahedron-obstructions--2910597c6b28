@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.AllOrderCompletion
-import IntegrableSystems.Simplex.TrackT.RationalJetAlgebra
+module
+
+public import IntegrableSystems.Simplex.TrackT.AllOrderCompletion
+public import IntegrableSystems.Simplex.TrackT.RationalJetAlgebra
 
 /-!
 # Formal nonlinear completion with a nonsingular unknown-column Jacobian
@@ -9,6 +11,8 @@ have a unique exact formal completion. Finite-order existence is constructed one
 coefficient at a time. Finite-prefix uniqueness then proves coherence of the chosen
 approximations and justifies the infinite series, without an analytic convergence claim.
 -/
+
+@[expose] public section
 
 noncomputable section
 

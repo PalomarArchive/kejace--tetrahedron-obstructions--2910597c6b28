@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Entwining tetrahedron maps and a source symmetry counterexample
@@ -12,6 +14,8 @@ equation `es3`, fails for a general simultaneous symmetry: an explicit
 bijective symmetry of a tetrahedron map on `ZMod 5` gives unequal paths.
 No invertibility or field structure is built into the general definitions.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.EntwiningTetrahedron
 

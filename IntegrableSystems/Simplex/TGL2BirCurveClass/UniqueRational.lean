@@ -1,9 +1,11 @@
-import IntegrableSystems.Simplex.TGL2BirCurveClass.Spread
-import Mathlib.FieldTheory.PrimitiveElement
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.FieldTheory.RatFunc.Basic
-import Mathlib.FieldTheory.Perfect
-import Mathlib.RingTheory.MvPolynomial.Localization
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.Spread
+public import Mathlib.FieldTheory.PrimitiveElement
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.FieldTheory.RatFunc.Basic
+public import Mathlib.FieldTheory.Perfect
+public import Mathlib.RingTheory.MvPolynomial.Localization
 
 /-!
 # A generically unique solution of a polynomial system over `K[y]` is rational in `y`
@@ -36,6 +38,8 @@ Proof.
 The hypotheses are needed: over `ℝ` the equation `V³ = y³ + 1` has the unique solution
 `∛(y³ + 1)`, which is not rational (`RealCube.lean`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveClass
 

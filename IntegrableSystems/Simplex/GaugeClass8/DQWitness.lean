@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass8.DQGeneric
-import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.DQGeneric
+public import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
 
 /-!
 # The family `dQ` fails the tetrahedron equation for generic `(g, e)`
@@ -24,6 +26,8 @@ slicing (`Generically.slice`) gives:
 The kernel statement leaves the zero set of `c` (a proper closed subset of the parameter plane)
 open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.DQ
 

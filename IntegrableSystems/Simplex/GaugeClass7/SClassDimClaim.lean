@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass7.TriCounterexample
+module
+
+public import IntegrableSystems.Simplex.GaugeClass7.TriCounterexample
 
 /-!
 # S-CLASS-DIM for polynomial families: the statement, and the residual group of `X_g`
@@ -26,6 +28,8 @@ set is trivial: slot `0` moves only by a right diagonal `diag(p₀, p₁)`, and
 `[[a, 0], [c, d]] · diag(α, β)` stays on `X_g` for generic `(t, d)` only if `α = β = 1`
 (`eq_one_of_generically_right`); the slot walk `0, 1, 2, 3, 4` then kills all eight coordinates.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7.Tri
 

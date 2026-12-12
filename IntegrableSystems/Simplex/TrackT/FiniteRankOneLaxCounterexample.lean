@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Tactic
 
 /-!
 # A finite singular counterexample for the literal field-Lax claim
@@ -9,6 +11,8 @@ The carrier is the additive cyclic group of order seven. Two explicit permutatio
 select a unique local solution for a rank-one matrix family over the field of order 29.
 The actual tetrahedron paths are checked on the constant-one exponent state.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FiniteRankOneLaxCounterexample
 

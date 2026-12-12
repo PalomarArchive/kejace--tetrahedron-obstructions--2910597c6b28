@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.QuickOpen.TwoLeafTE
+module
+
+public import IntegrableSystems.Simplex.QuickOpen.TwoLeafTE
 
 /-!
 # The two-leaf family: reduction of the two paths to one leaf, and the generic statements
@@ -42,6 +44,8 @@ Generic statements, over an infinite field, for every choice of leaves:
 
 The `2 ^ 6` sets `{labState σ x}` are the irreducible components of `X⁶`, each a copy of `𝔸¹²`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.TwoLeaf
 

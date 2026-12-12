@@ -1,6 +1,11 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedVolume3
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedVolume3
 
 /-! The genuine three-segment formula, via Lebesgue volumes of parallelepipeds. -/
+
+@[expose] public section
+
 noncomputable section
 open scoped Pointwise
 open MeasureTheory

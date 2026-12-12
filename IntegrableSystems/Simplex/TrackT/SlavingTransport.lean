@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.SlavedFourth
-import IntegrableSystems.Polygon.LayeredFourSimplex
+module
+
+public import IntegrableSystems.Simplex.TrackT.SlavedFourth
+public import IntegrableSystems.Polygon.LayeredFourSimplex
 
 /-!
 # Coordinate transport and the pentagon exclusion for slaving
@@ -14,6 +16,8 @@ on any domain: its fourth output depends only on its first and third inputs.
 This excludes both slaving predicates without any pentagon or regularity premise.
 It does not classify alternative matrix realizations or settle F-ORIGIN.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.Slaving
 

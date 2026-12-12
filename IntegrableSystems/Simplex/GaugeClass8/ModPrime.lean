@@ -1,7 +1,9 @@
-import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-import Mathlib.RingTheory.Polynomial.RationalRoot
-import Mathlib.RingTheory.Int.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.RingTheory.Polynomial.RationalRoot
+public import Mathlib.RingTheory.Int.Basic
+public import Mathlib.Tactic
 
 /-!
 # Coprimality of integer polynomials from a certificate modulo a prime
@@ -24,6 +26,8 @@ integer, so `p ∣ cⁿ`.
 `IntPoly x r` says that `r` is the value at `x` of a polynomial with integer coefficients; the
 tactic `int_poly` proves it for an explicit expression.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8
 

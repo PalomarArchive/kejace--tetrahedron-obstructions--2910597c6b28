@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2BirCurve.StarRecovery
-import IntegrableSystems.Simplex.TrackT.EntwiningInverse
-import IntegrableSystems.Simplex.TrackT.FixedOffDiagonalLaxFolklore
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurve.StarRecovery
+public import IntegrableSystems.Simplex.TrackT.EntwiningInverse
+public import IntegrableSystems.Simplex.TrackT.FixedOffDiagonalLaxFolklore
 
 /-!
 # Curve families: lines and Sergeev's birational one-parameter cases
@@ -28,6 +30,8 @@ No statement here uses generic (Zariski-open) uniqueness: these are not instance
 `TGL2Birational.BirationalClaim K 1`, whose hypotheses hold only outside a hypersurface of
 inputs and outputs.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurve
 

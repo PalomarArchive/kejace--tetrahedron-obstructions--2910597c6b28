@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Subdivision
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CellVolumes
-import Mathlib.Analysis.Convex.Measure
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Subdivision
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CellVolumes
+public import Mathlib.Analysis.Convex.Measure
 
 /-!
 # Volumes of coherent subdivisions
@@ -8,6 +10,8 @@ import Mathlib.Analysis.Convex.Measure
 The indexing type records actual lower support tuples. Its finiteness comes
 from the powersets of the finite supports, not a supplied list of cells.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

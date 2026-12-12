@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.MiwaCube
-import Mathlib.Analysis.Calculus.Deriv.Add
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Pow
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Classification.MiwaCube
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Tactic
 
 /-!
 # The opposite-pair quadratic three-form ansatz for τ-BKP
@@ -12,6 +14,8 @@ Its coboundary is `Δ₄L₁₂₃ - Δ₃L₁₂₄ + Δ₂L₁₃₄ - Δ₁L�
 Lobb–Nijhoff–Quispel, arXiv:0906.5282, (2.11). This finite polynomial ansatz is distinct
 from that source's octahedral KP logarithm/dilogarithm density (2.5), (2.9).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.OppositePairThreeForm
 

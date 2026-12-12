@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.OP3CharP.FrobeniusDegree
-import IntegrableSystems.Simplex.TGL2BirCurveFinal.Main
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+module
+
+public import IntegrableSystems.Simplex.OP3CharP.FrobeniusDegree
+public import IntegrableSystems.Simplex.TGL2BirCurveFinal.Main
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
 
 /-!
 # T-GL2-BIR holds on `𝔸¹` in positive characteristic, while degree-1 and S-RIGID fail
@@ -30,6 +32,8 @@ characteristic `p > 0`:
    and satisfies the tetrahedron equation everywhere, yet is **neither `GenericallyRightRigid` nor
    `GenericallyLeftRigid`**.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP3CharP
 

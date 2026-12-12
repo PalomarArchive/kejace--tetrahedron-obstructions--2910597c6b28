@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
-import IntegrableSystems.Simplex.FourSimplex
+module
+
+public import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
+public import IntegrableSystems.Simplex.FourSimplex
 
 /-!
 # Sharp Rational Boundary Witness in `ShapeA` at `N = 4`
@@ -34,6 +36,8 @@ over every field `K` of characteristic zero (`[Field K] [CharZero K]`):
    `FourSimplex.leftPath localMapRat witnessState ≠ FourSimplex.rightPath localMapRat witnessState`
    (at slot `4`, the second coordinate is `125 / 11` on the left path vs `193 / 19` on the right!).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN.ShapeARationalWitness
 

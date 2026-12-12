@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass2.Rigid
+module
+
+public import IntegrableSystems.Simplex.GaugeClass2.Rigid
 
 /-!
 # One-sided rigidity: the six-factor product is injective and `R` is a tetrahedron map
@@ -32,6 +34,8 @@ and its prediction holds.
 The local iff is assumed for every input, as in `TGL2BirCurve` (the pointwise form of
 birationality); the theorems hold over every field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.SClassDimTest
 

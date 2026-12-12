@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.EulerPotentialSolution
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import IntegrableSystems.Simplex.TrackT.EulerPotentialSolution
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Constructive local converse for the corrected Euler potential
@@ -9,6 +11,8 @@ Euler rotations over an algebraically closed field. The supplied branch variable
 preserved, including when one of the initial sine coordinates vanishes. This is local
 algebraic reconstruction; no coherent choice of signs on a lattice is asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 

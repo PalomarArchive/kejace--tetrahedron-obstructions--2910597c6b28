@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.FormalPolynomialCompletion
-import IntegrableSystems.Simplex.TrackT.BKPScalarTangentCompletion
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalPolynomialCompletion
+public import IntegrableSystems.Simplex.TrackT.BKPScalarTangentCompletion
 
 /-!
 # Exact formal completion of all eight BKP faces
@@ -10,6 +12,8 @@ The five literal rational reconstruction formulas solve all eight original faces
 no redundant face is discarded. Unique completion for every prescribed series is
 characterized by the same sharp singleton-background condition as tangent completion.
 -/
+
+@[expose] public section
 
 noncomputable section
 

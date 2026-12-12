@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SlavedCatalogue
+module
+
+public import IntegrableSystems.Simplex.TrackT.SlavedCatalogue
 
 /-!
 # Solution theory along iterates for slaved and non-slaved 4-simplex maps
@@ -13,6 +15,8 @@ and the theorems below describe the scalar sector of each orbit, not the full or
 
 The closed forms hold on an explicit nonvanishing chart for the scalars alone. They need no regularity of the other coordinates.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SlavedSolutions
 

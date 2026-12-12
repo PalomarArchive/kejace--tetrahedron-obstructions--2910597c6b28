@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Steps
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Steps
 
 /-!
 # Generic star recovery with generically nonzero diagonal entries, and generic inverses
@@ -20,6 +22,8 @@ path of `R` at `s`. Hence: if the step maps of `R` and of `S` are dominant, `S â
 generic state, so does `R`. The genericity hypotheses on triangles are stated on the coordinates
 of a state (`TriGeneric`), so that no dominance of the triple maps themselves is needed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric2
 

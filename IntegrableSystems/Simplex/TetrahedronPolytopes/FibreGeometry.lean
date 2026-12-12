@@ -1,7 +1,11 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.DirectionGeometry
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.DirectionGeometry
 
 /-! The at-most-two-points-per-level argument, separated from the analytic
 parallel-plane exclusion that supplies its plane-triangle hypothesis. -/
+
+@[expose] public section
 
 noncomputable section
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

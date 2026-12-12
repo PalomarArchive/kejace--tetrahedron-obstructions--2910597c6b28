@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.UpperRight
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.UpperRight
 
 /-!
 # General tools for the last cases of generic T-GL2-BIR on label curves
@@ -19,6 +21,8 @@ import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.UpperRight
 * `false_of_const`: a constant family has no generically unique output.
 * `eq_zero_of_generically`: a polynomial that vanishes generically is zero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveFinal
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.RankOneMonomialLaxFolklore
-import IntegrableSystems.Simplex.TrackT.HirotaPositive
+module
+
+public import IntegrableSystems.Simplex.TrackT.RankOneMonomialLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.HirotaPositive
 
 /-!
 # A singular Lax family with a noninjective total local map
@@ -8,6 +10,8 @@ On strictly positive labels, `[[t^2,t],[0,0]]` has exactly the original global l
 for `(x,y,z) ↦ (x⁻¹,x²y,xy)`. Every matrix is singular and the third input is ignored.
 Thus the original one-direction local iff does not imply injectivity of the local map.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RankOneMonomialLaxPositive
 

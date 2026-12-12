@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.TrackT.SelectedDSlaving
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
-import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedDSlaving
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
+public import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 
 /-!
 # The selected D map has no generically faithful rational shape-A generator
@@ -41,6 +43,8 @@ nonempty Zariski-open set of points of `k¹²` to the identity of rational funct
 is in `SelectedDGenericShapeAPointwise.lean`. Other matrix shapes, other embeddings and
 non-rational families are not covered, and F-ORIGIN is not settled.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.SelectedDGenericShapeA
 

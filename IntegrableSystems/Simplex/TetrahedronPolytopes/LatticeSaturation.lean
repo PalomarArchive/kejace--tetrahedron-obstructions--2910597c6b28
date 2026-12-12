@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SmallLatticeSupport
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SmallLatticeSupport
 
 /-!
 # Saturation and primitive differences
@@ -7,6 +9,8 @@ Saturation includes every lattice point of the real convex hull. The
 primitivity theorem below has an explicit no-collinear-triple hypothesis;
 establishing that hypothesis from unit mixed volumes remains a separate step.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

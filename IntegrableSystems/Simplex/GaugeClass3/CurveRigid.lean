@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass3.CurveCore
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.CurveCore
 
 /-!
 # S-RIGID on curves: birational curve families are one-sidedly rigid
@@ -27,6 +29,8 @@ The diagonal case `b = c = 0` is excluded by hypothesis: a diagonal family is ri
 side, so S-RIGID on curves also needs that no diagonal curve family is birational
 (`Diagonal.lean`, separate).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3
 

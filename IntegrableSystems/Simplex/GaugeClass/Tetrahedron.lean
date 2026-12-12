@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass.SixFactor
-import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
-import IntegrableSystems.Simplex.TGL2Finite.DiagonalPreserving
+module
+
+public import IntegrableSystems.Simplex.GaugeClass.SixFactor
+public import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
+public import IntegrableSystems.Simplex.TGL2Finite.DiagonalPreserving
 
 /-!
 # Tetrahedron endpoints differ by a gauge element
@@ -28,6 +30,8 @@ tetrahedron equation.
   `TGL2Finite.tetrahedron_of_diagonal_preserving` is recovered as
   `tetrahedron_of_diagonal_preserving_tri`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass
 

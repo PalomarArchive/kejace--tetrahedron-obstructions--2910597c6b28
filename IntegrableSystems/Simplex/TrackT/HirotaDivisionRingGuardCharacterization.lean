@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingPathChartCriteria
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingThirdEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingPathChartCriteria
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingThirdEntwining
 
 /-!
 # Exact actual-chart domain for ordered Hirota third-companion entwining
@@ -8,6 +10,8 @@ The actual eight en2 charts recover the reconstructed ordinary seed domain
 by the ordered five-call criterion. No commutative polynomial chart or total
 carrier-wide companion relation is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingGuardCharacterization
 

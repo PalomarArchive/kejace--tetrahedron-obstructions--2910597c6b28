@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Generic
-import Mathlib.Algebra.MvPolynomial.Equiv
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Generic
+public import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-!
 # Families of local maps with parameters: one witness for generic parameters
@@ -16,6 +18,8 @@ discrepancy at a generic point of the joint space of parameters and states
 on a product `K^(P ⊕ L)` into one that holds, for every parameter value outside the zero set of a
 nonzero polynomial `c` in the parameters, at a generic point of `K^L`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8
 

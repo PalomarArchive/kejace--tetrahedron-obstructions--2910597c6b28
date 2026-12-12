@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.EulerPotentialConverse
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import IntegrableSystems.Simplex.TrackT.EulerPotentialConverse
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Exact field descent and real inequalities for corrected Euler potentials
@@ -9,6 +11,8 @@ to realizing a prescribed regular signed branch over its original field. Over th
 this becomes four strict positivity conditions and three upper bounds. Zero sine values
 are allowed, and the prescribed branch variable is preserved.
 -/
+
+@[expose] public section
 
 noncomputable section
 

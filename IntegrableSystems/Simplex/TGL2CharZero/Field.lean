@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharZero.LocalMap
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.LocalMap
 
 /-!
 # The field-valued formal Lax family, in characteristic zero
@@ -8,6 +10,8 @@ preserves and reflects the literal local matrix equation, and every block has a
 determinant with constant coefficient one. When `k` has characteristic zero so
 does the fraction field. No tetrahedron conclusion is claimed here.
 -/
+
+@[expose] public section
 
 noncomputable section
 

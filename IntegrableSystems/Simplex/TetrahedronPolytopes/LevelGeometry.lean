@@ -1,8 +1,12 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeSaturation
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeSaturation
 
 /-! An affine functional on a line is either injective or constant. Thus
 the explicit two-level triangle property excludes all collinear triples,
 and saturation then gives primitive differences. -/
+
+@[expose] public section
 
 noncomputable section
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

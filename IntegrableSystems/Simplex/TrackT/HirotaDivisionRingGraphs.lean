@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLocal
-import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLocal
+public import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
 
 /-!
 # Exact first and third Hirota partial graphs over a division ring
@@ -9,6 +11,8 @@ from Kassotakis, arXiv:2410.06888, §4. All maps and triple charts are the exist
 DivisionRing definitions. Ordered inverse formulas remain distinct; no simplex
 or total-map identity is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingGraphs
 

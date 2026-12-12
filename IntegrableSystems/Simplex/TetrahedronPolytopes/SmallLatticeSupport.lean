@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeGeometry
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeGeometry
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # One-dimensional exclusion and the two-level cardinality argument
@@ -8,6 +10,9 @@ The segment exclusion applies to every finite collinear support, including
 supports with interior lattice points. The two-level triangle hypothesis is
 still explicit: its geometric derivation needs the parallel-plane bound.
 -/
+
+@[expose] public section
+
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 
 /-- Every triple of distinct points occupies exactly two functional levels. -/

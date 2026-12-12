@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.FourSimplexKernel
-import IntegrableSystems.Cube.Basic
-import IntegrableSystems.Geometry.SingleSite
+module
+
+public import IntegrableSystems.Simplex.FourSimplexKernel
+public import IntegrableSystems.Cube.Basic
+public import IntegrableSystems.Geometry.SingleSite
 
 /-!
 # Four-simplex maps as fields on the three-faces of a five-cube
@@ -16,6 +18,8 @@ together; arbitrary single-field solvability and scalar vertex BHCC do not follo
 The independent fields here are not Maillet--Nijhoff's compatible vertex-spin
 encodings of facets.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.FourSimplex.Faces
 

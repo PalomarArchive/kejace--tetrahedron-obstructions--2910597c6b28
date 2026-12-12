@@ -1,7 +1,9 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import Mathlib.LinearAlgebra.Pi
-import Mathlib.Tactic
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+public import Mathlib.LinearAlgebra.Pi
+public import Mathlib.Tactic
 
 /-!
 # Multiplicative Boolean waves span the full cube vertex space
@@ -10,6 +12,8 @@ This is the tensor-product interpolation identity behind the all-quadratic BKP
 three-form obstruction. The algebraic spanning identity holds over every commutative
 ring. Nonzero wave values, needed for a regular solution chart, are a separate condition.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.BooleanWaveSpan
 

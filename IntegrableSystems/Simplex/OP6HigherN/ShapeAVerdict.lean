@@ -1,10 +1,12 @@
-import IntegrableSystems.Simplex.SGaugeN4.ZeroPatternClassification
-import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
-import IntegrableSystems.Simplex.OP6HigherN.ShapeAArbitraryDeg
-import IntegrableSystems.Simplex.OP6HigherN.ShapeACocycle
-import IntegrableSystems.Simplex.OP6HigherN.ShapeABaseInertness
-import IntegrableSystems.Simplex.OP6HigherN.ShapeAFibreNoGo
-import IntegrableSystems.Simplex.OP6HigherN.ShapeARationalWitness
+module
+
+public import IntegrableSystems.Simplex.SGaugeN4.ZeroPatternClassification
+public import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
+public import IntegrableSystems.Simplex.OP6HigherN.ShapeAArbitraryDeg
+public import IntegrableSystems.Simplex.OP6HigherN.ShapeACocycle
+public import IntegrableSystems.Simplex.OP6HigherN.ShapeABaseInertness
+public import IntegrableSystems.Simplex.OP6HigherN.ShapeAFibreNoGo
+public import IntegrableSystems.Simplex.OP6HigherN.ShapeARationalWitness
 
 /-!
 # The Shared `ShapeA` Verdict at `N = 4` (Open Problem 6 Capstone)
@@ -71,6 +73,8 @@ This module synthesizes the complete structural verdict on shared two-sided bira
      (`two_distinct_inputs_witness`), and
    - Explicit 4-simplex failure (`witnessState_pathsRegular`, `fourSimplex_fails`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN.ShapeAVerdict
 

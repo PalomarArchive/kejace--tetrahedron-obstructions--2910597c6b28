@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
+public import Mathlib.Tactic
 
 /-!
 # A singular rank-one monomial Lax family
@@ -8,6 +10,8 @@ The matrices `[[t(x)^2,t(x)],[0,0]]` satisfy the original Lax implication over e
 field and arbitrary carrier, without a nonzero or injective label premise. Required
 closure and separation facts are derived from the original global local iff.
 -/
+
+@[expose] public section
 
 noncomputable section
 

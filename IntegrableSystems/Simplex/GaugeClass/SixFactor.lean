@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass.ThreeFactor
-import IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
+module
+
+public import IntegrableSystems.Simplex.GaugeClass.ThreeFactor
+public import IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
 
 /-!
 # Six-factor fibres of the local Yang–Baxter product are orbits of an eight-torus
@@ -33,6 +35,8 @@ Main results:
   is unique (`existsUnique_act6_of_prod6_eq`).
 * `prod6_eq_iff_act6`: on `Omega6`, equal products iff same gauge orbit.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass
 

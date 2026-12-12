@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TGL2BirCurveClass.RealCube
-import IntegrableSystems.Simplex.TGL2BirCurveClass.BirationalForm
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Analysis.Complex.Polynomial.Basic
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.RealCube
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.BirationalForm
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Non-closed fields of characteristic zero: `ℝ` vs `ℚ` vs `ℂ`
@@ -30,6 +32,8 @@ This file establishes the contrast between `ℝ`, `ℚ`, and `ℂ` for birationa
      (take `y = m x z` with `m ≥ 1`, reducing to `(v / (x z))³ = m³ + 1`, which lies strictly
      between `m³` and `(m + 1)³` and has no rational cube root).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP3CharP
 

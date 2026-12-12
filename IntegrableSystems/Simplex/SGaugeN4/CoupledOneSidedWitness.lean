@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.SGaugeN4.CoupledOneSided
+module
+
+public import IntegrableSystems.Simplex.SGaugeN4.CoupledOneSided
 
 /-!
 # Generic 4-simplex discrepancy and one-sided refutation for the coupled `3 × 3` family
@@ -22,6 +24,8 @@ For the coupled affine-linear family `A(c, d) = [[1, 0, 0], [c, d, 0], [0, 0, c 
 * `not_fourSimplexOneSidedClaim_two`: refutes the one-sided algebraic `N = 4` claim on `𝔸²` with
   a genuinely 4-label-coupled polynomial `3 × 3` family.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.SGaugeN4.CoupledOneSided
 

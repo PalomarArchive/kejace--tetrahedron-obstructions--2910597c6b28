@@ -1,8 +1,12 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LevelGeometry
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LevelGeometry
 
 /-! Three distinct first-coordinate levels force a common-zero d0 support
 onto one affine line. This is the coordinate form of the off-plane direction
 argument and does not assume that differences are primitive. -/
+
+@[expose] public section
 
 noncomputable section
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

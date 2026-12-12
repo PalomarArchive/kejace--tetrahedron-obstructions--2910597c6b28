@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.FiniteFieldTangentCriterion
-import IntegrableSystems.Simplex.TrackT.RationalDifferentialTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.FiniteFieldTangentCriterion
+public import IntegrableSystems.Simplex.TrackT.RationalDifferentialTetrahedron
 
 /-!
 # Finite-field rational tangent lifting on the original path chart
@@ -10,6 +12,8 @@ chart retains all three denominators at each of the eight actual calls. Transfer
 commutative rings and dual numbers therefore uses the original unit and background
 charts, including denominators canceled from endpoint fractions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

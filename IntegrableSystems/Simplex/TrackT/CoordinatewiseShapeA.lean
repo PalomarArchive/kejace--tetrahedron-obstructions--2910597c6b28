@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
 
 /-!
 # Shape-A rigidity for a coordinatewise bijection
@@ -7,6 +9,8 @@ We study the literal local equations for `(x,y,z,t) ↦ (f x,f y,f z,f t)`.
 No invertibility assumption is made on the matrix blocks. The coefficient
 field and the label carrier are independent.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.CoordinatewiseShapeA
 

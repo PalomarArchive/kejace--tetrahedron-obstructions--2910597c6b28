@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SelectedCPathChart
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedCPathChart
 
 /-!
 # Explicit intermediate states for the selected C composition
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.TrackT.SelectedCPathChart
 These expressions are algebraic data; their equality to the actual path states
 is proved in `SelectedCFourSimplex`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass2.Sharp
+module
+
+public import IntegrableSystems.Simplex.GaugeClass2.Sharp
 
 /-!
 # Slot-`3` sharpness of `Omega6`
@@ -38,6 +40,8 @@ The anti-automorphism `τ(M)ᵢⱼ = M_{3-j, 3-i}` of `4 × 4` matrices maps the
 the diagonal entries (`prod6_sig`), and maps gauge orbits to gauge orbits (`sig_act6`). So
 `FibreIsOrbit s → FibreIsOrbit (sig s)`, and `(sig s)₃₀₀ = s₃₁₁` reduces this case to the first.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3
 

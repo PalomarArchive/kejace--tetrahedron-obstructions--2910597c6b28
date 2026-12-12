@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
 
 /-!
 # Full `3 × 3` blocks: the local tetrahedron equation is not generically solvable
@@ -19,6 +21,8 @@ inside the `35`-dimensional hyperplanes `M₆₁ = 0` (output side) and `M₁₆
 The dimension statements are computational evidence (`scripts/cas/gauge_four_simplex/`);
 only the two entry identities below are proved here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeFourSimplex
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Birational.Generic
-import IntegrableSystems.Simplex.GaugeFourSimplex.Family
+module
+
+public import IntegrableSystems.Simplex.TGL2Birational.Generic
+public import IntegrableSystems.Simplex.GaugeFourSimplex.Family
 
 /-!
 # The family `[[b + c, b, 0], [c, d, 0], [0, 0, 1]]`: generic uniqueness in both directions
@@ -15,6 +17,8 @@ Both follow from the three-label statements of `TGL2Birational/Generic.lean`, pu
 along a coordinate inclusion (`generically_comap`), and the nonvanishing of the fourth
 determinant.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeFourSimplex
 

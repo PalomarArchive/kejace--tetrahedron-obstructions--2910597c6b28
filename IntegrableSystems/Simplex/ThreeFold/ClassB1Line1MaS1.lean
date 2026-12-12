@@ -1,4 +1,8 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Base
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Base
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1Line1MaS1
 

@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.NSimplex.Relabel
-import IntegrableSystems.Simplex.PairMap
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
+module
+
+public import IntegrableSystems.Simplex.NSimplex.Relabel
+public import IntegrableSystems.Simplex.PairMap
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
 
 /-!
 # The case `N = 2`: the set-theoretic Yang–Baxter equation
@@ -13,6 +15,8 @@ three vertex stars are the pairs `(0,1)`, `(0,2)`, `(1,2)` (`rk2`). The left N-s
 the Yang–Baxter equation `R₁₂ R₁₃ R₂₃ = R₂₃ R₁₃ R₁₂` (`isNSimplexMap_lift2_iff`), with
 `PairMap.onPair` as the supported map.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.NSimplex
 

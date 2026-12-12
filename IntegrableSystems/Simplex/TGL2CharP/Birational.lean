@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2CharP.RatCast
-import IntegrableSystems.Simplex.TGL2Birational.Claim
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.RatCast
+public import IntegrableSystems.Simplex.TGL2Birational.Claim
 
 /-!
 # The birational family `[[b + c, b], [c, d]]` over an arbitrary field
@@ -20,6 +22,8 @@ Here:
   coordinate differs with an accepted inverse of the difference; and likewise for the inverse
   guard at `q₀`. It is checked by kernel evaluation of exact rational arithmetic.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

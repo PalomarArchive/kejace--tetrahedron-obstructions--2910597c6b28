@@ -1,10 +1,12 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Generic
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
-import Mathlib.Algebra.Polynomial.Derivative
-import Mathlib.FieldTheory.RatFunc.Basic
-import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
-import Mathlib.RingTheory.Polynomial.Tower
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Generic
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
+public import Mathlib.Algebra.Polynomial.Derivative
+public import Mathlib.FieldTheory.RatFunc.Basic
+public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
+public import Mathlib.RingTheory.Polynomial.Tower
 
 /-!
 # A rational local map forces the lower-left entry of a curve family to have degree at most one
@@ -38,6 +40,8 @@ a local map can be unique at generic inputs without being rational (over `ℝ` t
 uniqueness hypothesis of `TGL2Birational.BirationalClaim` does not by itself supply the
 rationality hypothesis used here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric.Classification
 

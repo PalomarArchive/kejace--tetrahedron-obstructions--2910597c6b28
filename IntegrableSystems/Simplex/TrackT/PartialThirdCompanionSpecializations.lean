@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.PartialThirdCompanionEntwining
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingThirdEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.PartialThirdCompanionEntwining
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingThirdEntwining
 
 /-!
 # Total and ordered Hirota controls for partial third-companion transport
@@ -9,6 +11,8 @@ setting. The ordered Hirota specialization uses exactly the committed
 division-ring graph, reconstructed seed, guard and chronological charts.
 The pointwise equality is derived through the generic partial theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PartialThirdCompanionSpecializations
 

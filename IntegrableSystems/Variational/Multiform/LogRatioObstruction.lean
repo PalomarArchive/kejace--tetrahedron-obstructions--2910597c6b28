@@ -1,7 +1,9 @@
-import IntegrableSystems.Variational.Multiform.AffineQuadraticObstruction
-import Mathlib.Analysis.Calculus.Deriv.Prod
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+module
+
+public import IntegrableSystems.Variational.Multiform.AffineQuadraticObstruction
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The real monomial-log-ratio density obstruction
@@ -11,6 +13,8 @@ ratios are linear forms in the coordinate logarithms. Their unrestricted first
 variation at even one full-support background determines every action coefficient.
 The result excludes only this log-linear class, not products of logarithms.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.LogRatioObstruction
 

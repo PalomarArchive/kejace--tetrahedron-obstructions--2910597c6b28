@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
-import Mathlib.Algebra.DualNumber
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # The full rational Hirota tangent map on its actual path charts
@@ -8,6 +10,8 @@ The quotient-rule tangent map transports both the background and its variation.
 The proof computes the four-step paths in dual numbers, using only inverse pivots
 whose scalar parts are nonzero. No field structure on the dual numbers is used.
 -/
+
+@[expose] public section
 
 noncomputable section
 

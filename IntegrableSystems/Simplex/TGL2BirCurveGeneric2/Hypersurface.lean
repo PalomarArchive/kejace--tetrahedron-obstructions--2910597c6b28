@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Dominance
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Dominance
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 
 /-!
 # Polynomial images of hypersurfaces lie in hypersurfaces
@@ -16,6 +18,8 @@ dominant map `Γ`, then `Φ` is dominant. `Φ` is an arbitrary function. This is
 inverse of a rational map, which need not be rational, is shown to be dominant
 (`UpperRight.lean`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric2
 

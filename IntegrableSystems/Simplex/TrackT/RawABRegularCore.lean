@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.SelectedABSupplementedUnique
-import IntegrableSystems.Simplex.TrackT.RawACoreParametrization
-import IntegrableSystems.Simplex.TrackT.ABCorePathChart
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedABSupplementedUnique
+public import IntegrableSystems.Simplex.TrackT.RawACoreParametrization
+public import IntegrableSystems.Simplex.TrackT.ABCorePathChart
 
 /-!
 # Raw three-block gauge orbits on the original A/B core chart
@@ -10,6 +12,8 @@ literal denominator are nonzero. No `a`, `h`, `E`, or middle-determinant
 condition is added. Output objects are three four-coordinate blocks;
 separate fifth-coordinate freedoms are not part of this core statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RawABRegularCore
 

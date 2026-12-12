@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SecondCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.SecondCompanionEntwining
 
 /-!
 # Companion transport of nonconstant entwining quadruples
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.TrackT.SecondCompanionEntwining
 Each of the four base maps is explicit. The two transports assume only
 exact total companion relations at the positions actually changed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.CompanionTransport
 

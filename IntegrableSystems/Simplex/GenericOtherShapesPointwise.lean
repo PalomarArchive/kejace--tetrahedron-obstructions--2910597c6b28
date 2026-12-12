@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.GenericOtherShapes
-import IntegrableSystems.Simplex.GenericOtherShapesSelectedD
-import IntegrableSystems.Simplex.CoordinatewiseGenericShapeAPointwise
-import IntegrableSystems.Simplex.SelectedDGenericShapeAPointwise
+module
+
+public import IntegrableSystems.Simplex.GenericOtherShapes
+public import IntegrableSystems.Simplex.GenericOtherShapesSelectedD
+public import IntegrableSystems.Simplex.CoordinatewiseGenericShapeAPointwise
+public import IntegrableSystems.Simplex.SelectedDGenericShapeAPointwise
 
 /-!
 # Other shapes: from points of a Zariski-open set to rational identities
@@ -29,6 +31,8 @@ vanishes at any of the eight labels.
   `SelectedD.exists_domain_point`, `SelectedD.exists_domain_pointC`.
 * Selected D map, shape D: `SelectedD.shapeD_pointwise` restates the existing full-chart result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GenericOtherShapes
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.TriangularGeneric
-import IntegrableSystems.Simplex.TGL2Algebraic.HypersurfaceWitness
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.TriangularGeneric
+public import IntegrableSystems.Simplex.TGL2Algebraic.HypersurfaceWitness
 
 /-!
 # T-GL2-ALG is false for polynomial families on the affine plane and on affine 3-space
@@ -30,6 +32,8 @@ algebraically closed fields of characteristic zero. It says nothing about label 
 dimension one, about positive characteristic, or about the unrestricted all-input statement
 T-GL2 (refuted separately in `TGL2CharZero`) and the finite statement T-GL2-FIN.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic
 

@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedVolume3
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
-import Mathlib.Algebra.Group.Pointwise.Set.BigOperators
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedVolume3
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+public import Mathlib.Algebra.Group.Pointwise.Set.BigOperators
 
 /-!
 # Supporting faces and coherent interior coverage
@@ -12,6 +14,8 @@ separation, and normalization of the vertical coefficient prove interior
 coverage by coherent lower faces after independent nonnegative scaling.
 No subdivision volume formula or mixed-volume monotonicity is asserted here.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

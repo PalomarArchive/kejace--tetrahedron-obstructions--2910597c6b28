@@ -1,6 +1,8 @@
-import Mathlib.Algebra.MvPolynomial.Polynomial
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Order.Filter.Cofinite
+module
+
+public import Mathlib.Algebra.MvPolynomial.Polynomial
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Order.Filter.Cofinite
 
 /-!
 # Polynomial exceptional sets and iterated cofinite quantifiers
@@ -9,6 +11,8 @@ A nonzero multivariate polynomial is nonzero for iterated cofinitely many labels
 This statement concerns the exceptional polynomial only; functions later evaluated
 at those labels need not be rational or continuous.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.IteratedCofinite
 

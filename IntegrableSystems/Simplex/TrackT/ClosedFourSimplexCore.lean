@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.SlavedFourth
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
+module
+
+public import IntegrableSystems.Simplex.TrackT.SlavedFourth
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
 
 /-!
 # Projection of a closed four-simplex subsystem to tetrahedron
@@ -9,6 +11,8 @@ four-simplex update is invisible there, and the other four updates induce the
 four tetrahedron updates when the first three local outputs form a closed core.
 For partial domains every local compatibility statement retains its chart.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ClosedFourSimplexCore
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Variational.Multiform.BKPCompletionCurves
-import Mathlib.Algebra.MvPolynomial.PDeriv
+module
+
+public import IntegrableSystems.Variational.Multiform.BKPCompletionCurves
+public import Mathlib.Algebra.MvPolynomial.PDeriv
 
 /-!
 # Polynomial numerators of the actual BKP completion and logarithmic velocities
@@ -8,6 +10,8 @@ The sixteen scaled vertices have the common pivot denominator X₀. Their formal
 partial derivatives are matched to the already proved actual completion
 derivative; no new tangent interpretation is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

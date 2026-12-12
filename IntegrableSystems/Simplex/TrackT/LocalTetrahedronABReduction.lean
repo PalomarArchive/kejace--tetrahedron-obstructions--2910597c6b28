@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
 
 /-!
 # A smaller arithmetic presentation of the selected A/B core
@@ -7,6 +9,8 @@ The literal maps are those of Chirkov–Konstantinou-Rizos, arXiv:2403.17070,
 §4.2, equations (13) and (16). This module reorganizes their common core without
 adding nonzero coordinate assumptions. It does not assert a simplex identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

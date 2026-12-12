@@ -1,6 +1,8 @@
-import IntegrableSystems.Variational.Multiform.BooleanWaveSpan
-import IntegrableSystems.Variational.Multiform.OppositePairThreeForm
-import Mathlib.LinearAlgebra.BilinearMap
+module
+
+public import IntegrableSystems.Variational.Multiform.BooleanWaveSpan
+public import IntegrableSystems.Variational.Multiform.OppositePairThreeForm
+public import Mathlib.LinearAlgebra.BilinearMap
 
 /-!
 # Every stationary quadratic BKP action is variationally trivial
@@ -11,6 +13,8 @@ parameters from `1` and `2` yields a spanning family of full-support solutions w
 background. Hence stationarity on these solutions forces it to vanish off shell.
 The conclusion is an identically zero action, not a zero density or zero bilinear form.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.QuadraticWaveObstruction
 

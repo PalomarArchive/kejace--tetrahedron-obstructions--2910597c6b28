@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.EntwiningCompanions
+module
+
+public import IntegrableSystems.Simplex.TrackT.EntwiningCompanions
 
 /-!
 # Pointwise third-companion transport with explicit partial charts
@@ -10,6 +12,8 @@ the reconstructed seed is assumed. All eight actual mixed-call charts
 are recovered from the first three companion charts and the seed's
 ordinary eight-call domain; no carrier-wide total graph is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PartialThirdCompanionEntwining
 

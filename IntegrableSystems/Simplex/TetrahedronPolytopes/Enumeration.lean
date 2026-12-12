@@ -1,7 +1,12 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CharMatrices
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CharMatrices
 
 /-! Finite signed-generator enumeration. The geometric theorem that lattice
 supports with unit mixed volumes are covered by this construction is separate. -/
+
+@[expose] public section
+
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 
 set_option maxRecDepth 20000

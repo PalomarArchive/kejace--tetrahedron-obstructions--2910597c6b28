@@ -1,24 +1,26 @@
-import Mathlib.RingTheory.Etale.Kaehler
-import IntegrableSystems.Simplex.TetrahedronColDirVasconcelos
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.FieldTheory.IsAlgClosed.Basic
-import Mathlib.RingTheory.Derivation.Lie
-import Mathlib.RingTheory.Ideal.Quotient.Operations
-import Mathlib.RingTheory.Smooth.Flat
-import Mathlib.RingTheory.Flat.TorsionFree
-import Mathlib.RingTheory.Polynomial.Quotient
-import Mathlib.RingTheory.TensorProduct.Quotient
-import Mathlib.FieldTheory.RatFunc.Valuation
-import Mathlib.RingTheory.Valuation.Discrete.Basic
-import Mathlib.RingTheory.Valuation.AlgebraInstances
-import Mathlib.RingTheory.DedekindDomain.IntegralClosure
-import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
-import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
-import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
-import Mathlib.RingTheory.Finiteness.Quotient
-import Mathlib.RingTheory.Localization.Finiteness
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+module
+
+public import Mathlib.RingTheory.Etale.Kaehler
+public import IntegrableSystems.Simplex.TetrahedronColDirVasconcelos
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.RingTheory.Derivation.Lie
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.RingTheory.Smooth.Flat
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Polynomial.Quotient
+public import Mathlib.RingTheory.TensorProduct.Quotient
+public import Mathlib.FieldTheory.RatFunc.Valuation
+public import Mathlib.RingTheory.Valuation.Discrete.Basic
+public import Mathlib.RingTheory.Valuation.AlgebraInstances
+public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
+public import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
+public import Mathlib.RingTheory.Finiteness.Quotient
+public import Mathlib.RingTheory.Localization.Finiteness
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-!
 # Finite formally étale polynomial domains
@@ -39,6 +41,8 @@ and the slice theorem show that the structure map of every finite formally étal
 polynomial domain is bijective. The resulting algebra equivalence is the canonical
 structure map, and the affine-plane case is exported separately.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronColDirEtale
 

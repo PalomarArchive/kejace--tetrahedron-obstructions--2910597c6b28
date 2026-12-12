@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronTauObligation
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronTauObligation
 
 /-!
 # The displayed selected A/B maps and their exact dependencies (Tracks T5c/T5d)
@@ -12,6 +14,8 @@ output is transported by the scalar 1 × 1 blocks alone. For B, only the fifth
 coordinate of the fourth input is used, and it enters only the third output's
 fifth coordinate. These dependency theorems do not establish a 4-simplex identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

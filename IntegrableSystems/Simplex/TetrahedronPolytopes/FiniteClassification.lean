@@ -1,8 +1,12 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CertificateSoundness
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Candidates
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CertificateSoundness
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Candidates
 
 /-! Exact finite classification, using the proved geometric soundness of
 the segment, rank, two-cell, and unimodular-simplex certificates. -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 

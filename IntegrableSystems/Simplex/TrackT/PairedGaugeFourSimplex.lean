@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.FourSimplex
-import IntegrableSystems.Simplex.RefactorizationPrinciple
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.FourSimplex
+public import IntegrableSystems.Simplex.RefactorizationPrinciple
+public import Mathlib.Tactic
 
 /-!
 # Abstract paired gauge lift from a tetrahedron identity to a 4-simplex identity
@@ -8,6 +10,8 @@ import Mathlib.Tactic
 The finite-word calculation separates the common core map from the two literal
 A/B scalar flows. No property of a concrete rational matrix formula is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PairedGaugeFourSimplex
 

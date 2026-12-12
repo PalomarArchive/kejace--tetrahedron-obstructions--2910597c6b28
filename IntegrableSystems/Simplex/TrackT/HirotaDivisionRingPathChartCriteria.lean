@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLocal
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLocal
 
 /-!
 # Five actual call charts determine the ordered Hirota path domain
@@ -7,6 +9,8 @@ Over a division ring, the four actual left input charts and the first actual
 right input chart force the remaining three right input charts. The proof
 uses ordered denominator identities, without a commutative polynomial chart.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingPathChartCriteria
 

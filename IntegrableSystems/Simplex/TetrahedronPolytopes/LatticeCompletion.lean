@@ -1,9 +1,13 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeSaturation
-import Mathlib.Data.Set.Finite.Powerset
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeSaturation
+public import Mathlib.Data.Set.Finite.Powerset
 
 /-! A finite lattice polytope has finitely many lattice points. Completing a
 support by those points preserves its real hull and its characteristic mixed
 volumes, and supplies the saturation hypothesis of the support reduction. -/
+
+@[expose] public section
 
 noncomputable section
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.D0Data
-import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Data
-import IntegrableSystems.Simplex.TetrahedronPolytopes.D0Exceptions
-import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Exceptions
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.D0Data
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Data
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.D0Exceptions
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Exceptions
 
 /-!
 # Coverage of the finite certificate data
@@ -10,6 +12,9 @@ These theorems check supports and arithmetic certificates. They do not state
 that every polytope with unit semantic mixed volumes belongs to the finite
 list, or that the certificates imply semantic mixed-volume values.
 -/
+
+@[expose] public section
+
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 
 set_option maxRecDepth 10000

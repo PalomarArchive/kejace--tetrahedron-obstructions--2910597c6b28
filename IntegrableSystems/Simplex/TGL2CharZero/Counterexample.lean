@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharZero.JetCertificate
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.JetCertificate
 
 /-!
 # A characteristic-zero invertible shared 2×2 Lax counterexample
@@ -16,6 +18,8 @@ have coefficients `0` and `27` at degree four of the `a`-coordinate of slot 1.
 Hence the map is not a tetrahedron map. The finite jets are transported from
 the kernel-checked product certificates to the full formal-series map.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
 
 /-!
 # The scalar part of the selected B four-simplex equation
@@ -7,6 +9,8 @@ The fifth coordinates form a closed monomial subsystem. Its identity is proved
 on the actual selected-B path chart, without assuming a theorem for the four
 block coordinates. This is one part of the full B obligation, not that obligation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

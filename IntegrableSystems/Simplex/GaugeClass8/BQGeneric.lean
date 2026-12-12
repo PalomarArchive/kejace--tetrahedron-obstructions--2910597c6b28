@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass8.BQFamily
-import IntegrableSystems.Simplex.TGL2BirSurface.Generic
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.BQFamily
+public import IntegrableSystems.Simplex.TGL2BirSurface.Generic
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The family `bQ`: generic uniqueness in both directions and rational dependence
@@ -17,6 +19,8 @@ The guards are nonzero polynomials for every `g ≠ 0`, `e ≠ 0`: their values 
 `((-1/g, -2e/g), (1/2, -g/e), (0, 1/g))` and `((0, e/2), (3e, -g/e), (0, 1/g))` are
 `64 e⁸ / g¹⁴` and `81/128 · e⁵ g⁵` (found by `scripts/cas/gauge_class8/bq_testpt.py`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.BQ
 

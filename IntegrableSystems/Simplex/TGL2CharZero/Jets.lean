@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2CharZero.Field
-import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodJets
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.Field
+public import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodJets
 
 /-!
 # Finite-jet transport for the formal Lax map when six is invertible
@@ -11,6 +13,8 @@ modulo a power of `t`; it contains no division, although the transport uses
 the inverse of six. The general prefix lemmas are imported from
 `TrackT.FormalNeighborhoodJets`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

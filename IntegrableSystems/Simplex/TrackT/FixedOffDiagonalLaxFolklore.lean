@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.FixedOffDiagonalLaxLocal
-import IntegrableSystems.Simplex.TrackT.VaryingDiagonalLaxFolklore
-import IntegrableSystems.Simplex.TrackT.CommutingLocalControl
+module
+
+public import IntegrableSystems.Simplex.TrackT.FixedOffDiagonalLaxLocal
+public import IntegrableSystems.Simplex.TrackT.VaryingDiagonalLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.CommutingLocalControl
 
 /-!
 # The literal Lax implication with both diagonal entries varying
@@ -9,6 +11,8 @@ Both off-diagonal constants are arbitrary. The original global local iff gives a
 map in the diagonal case, carrier collapse for constant matrix labels, or the already
 verified one-varying-diagonal implication after an exact local reflection when needed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FixedOffDiagonalLaxFolklore
 

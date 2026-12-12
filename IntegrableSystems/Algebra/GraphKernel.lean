@@ -1,4 +1,6 @@
-import Mathlib.Data.Matrix.Mul
+module
+
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Natural-number kernels of functions
@@ -9,6 +11,8 @@ each input has exactly one intermediate output. Equality of these deterministic 
 is faithful, including columnwise equality on a specified domain. No reconstruction claim
 for arbitrary weights is made.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.GraphKernel
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
-import Mathlib.Basic.Complex.Basic
-import Mathlib.Data.ZMod.Basic
+module
+
+public import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Data.ZMod.Basic
 
 /-!
 # Kernel-checked upgrades for the Tetrahedron paper
@@ -21,6 +23,8 @@ Formalizes the pure-algebra results from `docs/paper/tetrahedron-refactorization
    `act6_bsSignGauge_bsBlock`, `bsSignGauge_eq_one_iff_k_slots`, `bsSignSubgroupEquiv`,
    `bs_local_unique_on_pos`, `bs_tetrahedron_branch`, `bs_tetrahedron_branch_complex`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronPaperUpgrades
 

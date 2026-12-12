@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass8.BQGeneric
-import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.BQGeneric
+public import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
 
 /-!
 # The family `bQ` fails the tetrahedron equation for generic `(g, e)`
@@ -26,6 +28,8 @@ equation (`GaugeClass7/Tri*.lean`, in its own modules; the two local maps are no
 here). So the exceptional set cannot be empty, and the kernel statement leaves the zero set of
 `c` open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.BQ
 

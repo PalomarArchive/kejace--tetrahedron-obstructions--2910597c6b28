@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
 
 /-!
 # Pointwise Hirota first/inverse-third entwining
@@ -8,6 +10,8 @@ The literal third inverse is retained. Four actual right-call charts and
 the reconstructed ordinary seed chart imply the identity and all eight
 actual local-call charts. No total companion relation is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaCompanionSeven
 

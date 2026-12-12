@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.OP4FiniteFields.StructuralObstructions
+module
+
+public import IntegrableSystems.Simplex.OP4FiniteFields.StructuralObstructions
 
 /-!
 # Kernel-checked refutation certificates for `GL₂(ZMod 3)`
@@ -8,6 +10,8 @@ This file defines the 48 elements of `GL₂(ZMod 3)` using a lightweight 3-const
 checker `RefTree` / `checkTree`, and the compact kernel-checked certificates used by `ZModThree.lean`
 to prove `FiniteInclusionClaim (ZMod 3)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP4FiniteFields
 

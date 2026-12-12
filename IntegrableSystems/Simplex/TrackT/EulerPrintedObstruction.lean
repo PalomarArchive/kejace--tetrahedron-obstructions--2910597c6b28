@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
 
 /-!
 # Track T5b: a necessary correction to the printed Euler potential
@@ -11,6 +13,8 @@ forces `τ₁₃ = τ₂₃` on the stated nonzero chart when that printed formu
 The shifted-face denominator `τ₁₂ τ₂₃` removes this particular obstruction.
 This checks a necessary condition only; it does not prove the corrected potential bridge.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.EulerPrintedObstruction
 

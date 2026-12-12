@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CharMatrices
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CharMatrices
 
 /-!
 # Arithmetic checks for the supplied geometric certificates
@@ -7,6 +9,9 @@ These checks establish finite, integer conditions only. The connection of
 coherent cells, rank certificates, and simplex containments to semantic mixed
 volume requires geometric soundness theorems; it is not built into these checks.
 -/
+
+@[expose] public section
+
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 
 /-- A source-segment determinant witness, including all six source endpoints. -/

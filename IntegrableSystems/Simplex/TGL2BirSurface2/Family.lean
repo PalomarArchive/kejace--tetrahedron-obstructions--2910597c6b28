@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # A surface outside every Borel subgroup whose local map is birational
@@ -42,6 +44,8 @@ Main results, for every field `K`:
 
 The tetrahedron equation is treated in `Witness.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirSurface2
 

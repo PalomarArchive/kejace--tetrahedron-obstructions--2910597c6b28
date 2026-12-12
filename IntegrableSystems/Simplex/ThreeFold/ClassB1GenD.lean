@@ -1,30 +1,34 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD1a1
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD1a2
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD1b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD2
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD3a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD3b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD4
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD5a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD5b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD6a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD6b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD7a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD7b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH1a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH1b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH2a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH2b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH3a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH3b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH4
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH5a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH5b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH6a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH6b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH7a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH7b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH8
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD1a1
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD1a2
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD1b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD2
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD3a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD3b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD4
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD5a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD5b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD6a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD6b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD7a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD7b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH1a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH1b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH2a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH2b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH3a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH3b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH4
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH5a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH5b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH6a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH6b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH7a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH7b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH8
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1GenD
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass2.OmegaProduct
+module
+
+public import IntegrableSystems.Simplex.GaugeClass2.OmegaProduct
 
 /-!
 # Sharpness of `Omega6`
@@ -28,6 +30,8 @@ a refactorization of `P₀₂ P₁₂ P₀₁` into canonical order. Evidence (S
 a point violating one slot-`3` condition has dimension `10`, against `9` for slots `1, 4` and `8`
 in `Omega6`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass2
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.FourSimplexFaces
-import IntegrableSystems.Simplex.FourSimplexHirota
+module
+
+public import IntegrableSystems.Simplex.FourSimplexFaces
+public import IntegrableSystems.Simplex.FourSimplexHirota
 
 /-!
 # The published Hirota map on three-faces of a five-cube
@@ -15,6 +17,8 @@ the uniform alternating facet orientation proved in `FourSimplexFaces`.
 This proves the specified block initial-value problem, not scalar vertex BHCC,
 arbitrary seven-to-one facet solvability, or a global lattice reconstruction.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.FourSimplex.Hirota
 

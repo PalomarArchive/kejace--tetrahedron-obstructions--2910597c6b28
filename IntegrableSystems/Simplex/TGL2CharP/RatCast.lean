@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharP.Basic
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.Basic
 
 /-!
 # Transporting a rational computation to a field of any characteristic
@@ -16,6 +18,8 @@ The second half is family-independent bookkeeping for the two tetrahedron paths:
 `m : X → Y` that intertwines two local maps on the eight inputs of the paths carries paths to
 paths (`onTriple_comp`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

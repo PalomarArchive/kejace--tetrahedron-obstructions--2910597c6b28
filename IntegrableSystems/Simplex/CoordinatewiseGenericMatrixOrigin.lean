@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.CoordinatewiseMatrixCofinite
+module
+
+public import IntegrableSystems.Simplex.CoordinatewiseMatrixCofinite
 
 /-!
 # Generic-chart obstruction for arbitrary shared three-by-three generators
@@ -9,6 +11,8 @@ No rationality or regularity is imposed on the generator. Faithfulness forces th
 coordinatewise bijection to be involutive cofinitely. Noninvolutive translations over
 an infinite field are therefore excluded, including genuinely partial generators.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.CoordinatewiseGenericMatrixOrigin
 

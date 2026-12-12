@@ -1,7 +1,11 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CertificateChecks
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CertificateChecks
 
 /-! Exact source supports and segment certificates transcribed from Astra's
 JSON. No claimed numerical mixed-volume values are imported as definitions. -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 

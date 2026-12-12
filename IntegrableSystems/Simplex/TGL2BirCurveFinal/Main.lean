@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirCurveFinal.Hirota
-import IntegrableSystems.Simplex.TGL2BirCurveClass.BirationalForm
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveFinal.Hirota
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.BirationalForm
 
 /-!
 # T-GL2-BIR holds on the affine line over algebraically closed fields of characteristic zero
@@ -28,6 +30,8 @@ one, and `a ≡ d ≡ 0` is impossible (`TGL2BirCurveClass.not_generically_uniqu
 So T-GL2-BIR holds for label curves `X = 𝔸¹` and polynomial families, in contrast to
 `TGL2Birational.not_birationalClaim_three` for `X = 𝔸³`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveFinal
 

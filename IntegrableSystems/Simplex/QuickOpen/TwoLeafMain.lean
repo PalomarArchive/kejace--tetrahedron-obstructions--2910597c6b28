@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.QuickOpen.TwoLeafSixFactor
+module
+
+public import IntegrableSystems.Simplex.QuickOpen.TwoLeafSixFactor
 
 /-!
 # Irreducibility is needed in Question S-RIGID
@@ -50,6 +52,8 @@ Not formalized: that the two leaves (each the image of `𝔸²` under `labEquiv`
 components of `X` in the sense of algebraic geometry; and which pairs of different components of
 `X⁶` share six-factor products, other than the pairs in item 5.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.TwoLeaf
 

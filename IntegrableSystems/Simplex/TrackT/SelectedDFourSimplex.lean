@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SelectedDSlaving
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedDSlaving
 
 /-!
 # The selected D map satisfies the full four-simplex equation
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.TrackT.SelectedDSlaving
 The hypotheses are exactly the ten actual denominator charts of the published
 map. No raw-factorization uniqueness or unproved local-to-global principle is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SelectedDSlaving
 

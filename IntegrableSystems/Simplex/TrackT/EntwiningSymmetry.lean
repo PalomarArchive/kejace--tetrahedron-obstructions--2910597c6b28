@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.EntwiningTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.EntwiningTetrahedron
 
 /-!
 # The exact symmetry hypothesis split for first-type entwining equations
@@ -8,6 +10,8 @@ equations use simultaneous symmetry alone. The four mixed equations
 require additional hypotheses; they are false in the printed generality,
 as the imported finite counterexamples show.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.EntwiningSymmetry
 

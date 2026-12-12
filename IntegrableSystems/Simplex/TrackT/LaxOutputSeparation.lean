@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # Original local uniqueness separates labels at actual outputs
@@ -7,6 +9,8 @@ import Mathlib.Tactic
 No global injectivity of the matrix label is inferred. Every final path coordinate is an
 actual local output, and equality of matrix labels suffices to separate such coordinates.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.LocalUniqueness
-import IntegrableSystems.Simplex.RefactorizationCounterexample
+module
+
+public import IntegrableSystems.Simplex.LocalUniqueness
+public import IntegrableSystems.Simplex.RefactorizationCounterexample
 
 /-!
 # Track T2: the proposed matrix family does not have global local solutions
@@ -9,6 +11,8 @@ the folklore claim. At parameter one and three input pairs `(1,1)`, its embedded
 has no output over the rationals. This excludes this family from the global existence hypothesis;
 it neither proves nor refutes `FolkloreClaimLax` for arbitrary families.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
 

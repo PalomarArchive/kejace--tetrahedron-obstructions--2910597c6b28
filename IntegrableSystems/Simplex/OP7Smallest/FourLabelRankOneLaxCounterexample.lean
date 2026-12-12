@@ -1,9 +1,11 @@
-import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
-import Mathlib.FieldTheory.Finite.GaloisField
-import Mathlib.Basic.Complex.Basic
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
+public import Mathlib.FieldTheory.Finite.GaloisField
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Tactic
 
 /-!
 # Four-label singular rank-one counterexample to `FolkloreClaimLax` (`|X| = 4`)
@@ -24,6 +26,8 @@ to `|X| = 4` over `𝔽₄ = GaloisField 2 2`, `𝔽₇ = ZMod 7`, and `ℂ` (ch
 Combined with `TopRowRankOneLowerBound`, `|X| = 4` is the exact minimum carrier size for
 top-row rank-one `T-LAX` counterexamples over every field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP7Smallest.FourLabelRankOneLaxCounterexample
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass3.CurveDegree
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.CurveDegree
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
 
 /-!
 # Rigidity of curve families with a coordinate entry
@@ -21,6 +23,8 @@ Curve families `A(t) = [[a, b], [c, d]]` (`curveBlock a b c d`, entries in `K[X]
   `deg a ≤ 1`, `deg d ≤ 1` and not all four Wronskians vanish. Hence the family is right or left
   rigid at every label with invertible block.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3
 

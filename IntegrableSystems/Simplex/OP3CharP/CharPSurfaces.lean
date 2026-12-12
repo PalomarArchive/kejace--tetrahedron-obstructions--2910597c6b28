@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
-import IntegrableSystems.Simplex.TGL2BirCurve.Curves
-import Mathlib.Algebra.CharP.Basic
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+public import IntegrableSystems.Simplex.TGL2BirCurve.Curves
+public import Mathlib.Algebra.CharP.Basic
 
 /-!
 # Positive-characteristic surface phenomena: counterexamples to `thm:coldir(ii)` and the char-0 hyperplane monomial no-go
@@ -41,6 +43,8 @@ In characteristic zero, no monomial surface `a^i c^j d^k = κ` inside `{b = 0}` 
 * `b0_not_rightRigidAt`, `b0_not_leftRigidAt`: rigid on neither side at any point;
 * `b0_isTetrahedronMap`: satisfies the tetrahedron equation at **every** state of `(Kˣ × K)⁶`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP3CharP
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2Finite.TwistedTriangular
-import Mathlib.FieldTheory.Finite.GaloisField
-import Mathlib.GroupTheory.Perm.Cycle.Type
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.TwistedTriangular
+public import Mathlib.FieldTheory.Finite.GaloisField
+public import Mathlib.GroupTheory.Perm.Cycle.Type
 
 /-!
 # T-GL2-FIN is false over every finite field whose order is not `2 ^ k + 1`
@@ -16,6 +18,8 @@ Such a `g` exists exactly when `|K| - 1` is not a power of two. So the claim fai
 fields of order `4`, `7`, `8`, `11`, `13`, `16`, `19`, ...; it is not decided here for the orders
 `2`, `3`, `5`, `9`, `17`, `257`, `65537`, ... of the form `2 ^ k + 1`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Finite
 

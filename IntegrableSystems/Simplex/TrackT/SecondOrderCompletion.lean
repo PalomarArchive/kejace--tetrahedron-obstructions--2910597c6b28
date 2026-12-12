@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.SecondOrderPolynomialExpansion
-import IntegrableSystems.Simplex.TrackT.TangentCompletionCriterion
+module
+
+public import IntegrableSystems.Simplex.TrackT.SecondOrderPolynomialExpansion
+public import IntegrableSystems.Simplex.TrackT.TangentCompletionCriterion
 
 /-!
 # Exact second-order completion and the obstruction beyond tangent solvability
@@ -8,6 +10,8 @@ On an actual Jacobian pivot chart, second-order polynomial completion is an affi
 linear system with the actual quadratic source. Its projected source is an additional
 obstruction even when every first-order prescribed datum completes uniquely.
 -/
+
+@[expose] public section
 
 noncomputable section
 

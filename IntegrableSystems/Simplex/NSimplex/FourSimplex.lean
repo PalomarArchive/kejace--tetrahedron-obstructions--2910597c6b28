@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.NSimplex.Relabel
-import IntegrableSystems.Simplex.FourSimplexRefactorization
-import Mathlib.Data.Fintype.Prod
+module
+
+public import IntegrableSystems.Simplex.NSimplex.Relabel
+public import IntegrableSystems.Simplex.FourSimplexRefactorization
+public import Mathlib.Data.Fintype.Prod
 
 /-!
 # The case `N = 4`: the functional 4-simplex equation
@@ -14,6 +16,8 @@ A–E and E–A (`leftPath_lift4`, `rightPath_lift4`). Hence the general N-simpl
 recovery theorem implies `FourSimplex.Refactorization.fourSimplex_of_refactorization` with
 exactly its hypotheses (`fourSimplex_of_refactorization_of_nSimplex`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.NSimplex
 

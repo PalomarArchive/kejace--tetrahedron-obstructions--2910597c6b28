@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HirotaCompanionCharts
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaCompanionCharts
 
 /-!
 # The commutative Hirota tetrahedron map on actual path domains
@@ -8,6 +10,8 @@ has a common endpoint on the two supported four-step paths. This file records
 every denominator used in that computation and relates it to the actual eight
 local triple charts. It does not assert a total tetrahedron identity at poles.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.SGaugeN4.ZeroPatternClassification
-import IntegrableSystems.Simplex.TGL2Birational.Generic
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import IntegrableSystems.Simplex.SGaugeN4.ZeroPatternClassification
+public import IntegrableSystems.Simplex.TGL2Birational.Generic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Structural analysis and obstructions inside `ShapeA` and `ShapeA'` at `N = 4`
@@ -52,6 +54,8 @@ this file establishes the exact block decomposition and structural obstructions 
      exhibits an explicit rational 2-output witness (`det(V) = 2` decoupled vs `det(V) = -7 / 4`
      coupled) over every field of characteristic zero, demonstrating the 2-to-2 correspondence.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
 

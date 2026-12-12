@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1OrdXT
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1OrdXT
 
 /-!
 # Staged, Depth-1 `OrdX + TJet` Step Engine (`ClassB1Staged`)
@@ -13,6 +15,8 @@ Wraps `ClassB1OrdXT` with:
 4. `b1_step_ord_xt_staged` — depth-1 staged step theorem where every intermediate `JetPair K` is
    immediately replaced by its simplified certificate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1Staged
 

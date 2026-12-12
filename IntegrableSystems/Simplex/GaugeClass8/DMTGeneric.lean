@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass8.DMTFamily
-import IntegrableSystems.Simplex.TGL2BirSurface.Generic
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.DMTFamily
+public import IntegrableSystems.Simplex.TGL2BirSurface.Generic
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The family `dmT`: generic uniqueness in both directions and rational dependence
@@ -25,6 +27,8 @@ are used for each guard (found by `scripts/cas/gauge_class8/testpt_dmt.py` and `
   `-2²⁰ · 3⁸ · 385 / g¹⁴`;
 * `V` at `((1/2, 3/g), (1, 3/g), (3, 2/g))`: value `2916 / g⁵`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.DMT
 

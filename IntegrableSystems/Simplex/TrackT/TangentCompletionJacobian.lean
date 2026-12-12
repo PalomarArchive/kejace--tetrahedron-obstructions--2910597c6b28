@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.DualNumberConsistency
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+
+public import IntegrableSystems.Simplex.TrackT.DualNumberConsistency
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-!
 # Sharp tangent completion on a specified Jacobian pivot chart
@@ -9,6 +11,8 @@ The original finite tangent-completion obligation holds exactly when the remaini
 rows annihilate that candidate for every initial variation. The criterion is the vanishing
 of an explicit residual matrix. No nonlinear existence or implicit-function theorem is used.
 -/
+
+@[expose] public section
 
 noncomputable section
 

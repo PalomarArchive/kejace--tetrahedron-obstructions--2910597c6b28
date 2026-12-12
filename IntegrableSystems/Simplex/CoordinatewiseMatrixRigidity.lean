@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GenericOtherShapes
-import IntegrableSystems.Simplex.TrackT.CoordinatewiseFourSimplex
+module
+
+public import IntegrableSystems.Simplex.GenericOtherShapes
+public import IntegrableSystems.Simplex.TrackT.CoordinatewiseFourSimplex
 
 /-!
 # Full-chart rigidity for arbitrary shared three-by-three generators
@@ -10,6 +12,8 @@ need not have shape A, and has no rationality, continuity or other regularity hy
 The coefficient field and label carrier are independent. The original six-coordinate
 embeddings and all local inputs are retained.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity
 

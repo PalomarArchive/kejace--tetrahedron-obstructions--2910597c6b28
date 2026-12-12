@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.ThreeFold.ProjectiveRigid
-import IntegrableSystems.Simplex.ThreeFold.NonRigid
-import Mathlib.FieldTheory.RatFunc.AsPolynomial
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ProjectiveRigid
+public import IntegrableSystems.Simplex.ThreeFold.NonRigid
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
+public import Mathlib.Tactic
 
 /-!
 # Universal `3 × 3` base factorization and `RatFunc` leading-order valuation (`HasOrdVal`)
@@ -22,6 +24,8 @@ Two foundational tools for eliminating arbitrary-degree birational 3-folds in `G
    existence for every nonzero `F : RatFunc K` (`ratFunc_exists_hasOrdVal`), and exact
    substitution into arbitrary nonzero rational functions (`hasOrdVal_eval_ratFunc`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold
 

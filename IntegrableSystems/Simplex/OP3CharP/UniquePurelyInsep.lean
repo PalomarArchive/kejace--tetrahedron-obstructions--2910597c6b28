@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirCurveClass.LocalSystem
-import Mathlib.FieldTheory.SeparableDegree
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.LocalSystem
+public import Mathlib.FieldTheory.SeparableDegree
 
 /-!
 # Generically unique solutions in characteristic `p` are purely inseparable over `K(y)`
@@ -22,6 +24,8 @@ By `minpoly.natSepDegree_eq_one_iff_pow_mem`, every coordinate `r j ∈ A` satis
 * `exists_frobenius_rational_output`: specialization to the local equation of a polynomial curve
   `curveBlock a b c d` along a one-parameter slice `P : Fin 3 → K[X]`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP3CharP
 

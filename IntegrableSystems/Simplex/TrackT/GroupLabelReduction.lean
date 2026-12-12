@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.GroupLocalCancellation
+module
+
+public import IntegrableSystems.Simplex.TrackT.GroupLocalCancellation
 
 /-!
 # Removing duplicate labels from the group refactorization problem
@@ -7,6 +9,8 @@ The common factor equality relation defines an image carrier. The original local
 map descends to this carrier with injective factors, and tetrahedron consistency
 on the image recovers the original endpoints using actual-output separation.
 -/
+
+@[expose] public section
 
 noncomputable section
 

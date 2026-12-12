@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.OP6HigherN.ShapeAArbitraryDeg
-import IntegrableSystems.Simplex.OP6HigherN.ShapeABaseInertness
-import Mathlib.FieldTheory.RatFunc.Basic
+module
+
+public import IntegrableSystems.Simplex.OP6HigherN.ShapeAArbitraryDeg
+public import IntegrableSystems.Simplex.OP6HigherN.ShapeABaseInertness
+public import Mathlib.FieldTheory.RatFunc.Basic
 
 /-!
 # Complete No-Go and Decoupling Theorems for Positive-Dimensional `B`-Fibre `ShapeA` Classes
@@ -43,6 +45,8 @@ positive-dimensional local `B`-fibre `2 × 2` class inside `ShapeA`:
    `k = -(m + 1)`, and then `(u, v, w, r) ↦ (-u, v, -w, (-1)^m r)` (using evenness of `m (m + 1)`)
    refutes generic uniqueness (`monomial_antidiag_not_generically_unique`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN.ShapeAFibreNoGo
 

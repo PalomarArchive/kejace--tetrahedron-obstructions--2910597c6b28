@@ -1,9 +1,13 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.UnitGeometry
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CandidateReduction
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.UnitGeometry
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CandidateReduction
 
 /-! The complete small-support reduction for the simultaneous unit locus.
 Every geometric input to the two-level and candidate arguments is discharged
 using actual mixed-volume monotonicity and the parallel-plane triangle bound. -/
+
+@[expose] public section
 
 open scoped Pointwise
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

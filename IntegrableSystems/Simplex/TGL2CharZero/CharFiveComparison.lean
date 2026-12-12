@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2CharZero.Scaling
-import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodCounterexample
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.Scaling
+public import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodCounterexample
 
 /-!
 # Comparison with the characteristic-five baseline
@@ -11,6 +13,8 @@ unit witness reduce to the values `0` and `4` of the characteristic-five
 theorem. This is a consistency check; the characteristic-zero result does not
 depend on it.
 -/
+
+@[expose] public section
 
 noncomputable section
 

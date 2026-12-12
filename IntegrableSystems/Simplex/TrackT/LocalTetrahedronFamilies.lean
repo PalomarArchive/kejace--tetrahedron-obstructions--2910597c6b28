@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
 
 /-!
 # Explicit freedom in the four local-tetrahedron correspondences (Track T3)
@@ -8,6 +10,8 @@ Unit rescalings preserve every A/B/C solution. B additionally leaves its fifth
 `w` coordinate entirely free. These are exact algebraic statements, not a
 classification of generic fibres, and no selected map is asserted to be nonunique.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
 

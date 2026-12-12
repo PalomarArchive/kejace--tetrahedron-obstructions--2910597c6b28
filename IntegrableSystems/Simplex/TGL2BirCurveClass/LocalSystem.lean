@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirCurveClass.UniqueRational
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.ClassificationLocal
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.UniqueRational
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.ClassificationLocal
 
 /-!
 # The local equation of a curve family as a polynomial system over a one-parameter slice
@@ -20,6 +22,8 @@ at the input `P(y₀)`.
   for generic `(x, y, z) ∈ K³` holds, for generic values of two of the labels, at all but
   finitely many values of the third.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveClass
 

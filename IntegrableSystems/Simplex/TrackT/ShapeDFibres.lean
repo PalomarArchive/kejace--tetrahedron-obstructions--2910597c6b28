@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
 
 /-!
 # Exact pointwise fibres of shape D
@@ -8,6 +10,8 @@ equation `corr-D`. Each output pivot is either a unit, with the literal
 source quotient, or zero, with explicit compatibility and free remaining
 coordinates. This classifies field-valued points, not prime ideals.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ShapeDFibres
 

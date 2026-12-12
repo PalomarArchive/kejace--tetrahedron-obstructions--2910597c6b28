@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.TangentCompletionJacobian
-import Mathlib.RingTheory.PowerSeries.Basic
+module
+
+public import IntegrableSystems.Simplex.TrackT.TangentCompletionJacobian
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Actual second-order polynomial expansion without characteristic restrictions
@@ -9,6 +11,8 @@ is its actual Jacobian applied to `w`, plus the actual quadratic coefficient at
 `b + ε v`. This is an identity of formal coefficients over any commutative ring;
 it uses no division by two and retains the background and first-order equations.
 -/
+
+@[expose] public section
 
 noncomputable section
 

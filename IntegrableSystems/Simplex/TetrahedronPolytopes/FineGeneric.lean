@@ -1,7 +1,11 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.GenericLifting
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SubdivisionVolume
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.GenericLifting
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SubdivisionVolume
 
 /-! Generic finite heights give actual fine coherent subdivisions. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharZero.Scaling
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.Scaling
 
 /-!
 # The four-edge tetrahedron defect and the diagonal product kernel
@@ -9,6 +11,8 @@ four-edge circuit in this kernel. A tangent kernel alone does not imply a
 nonlinear tetrahedron defect; the endpoint statement uses the existing exact
 full-series prefix certificates.
 -/
+
+@[expose] public section
 
 noncomputable section
 

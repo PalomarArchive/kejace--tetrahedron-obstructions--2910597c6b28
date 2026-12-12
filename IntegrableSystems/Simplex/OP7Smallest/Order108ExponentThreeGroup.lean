@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
-import Mathlib.Algebra.Module.ZMod
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
+public import Mathlib.Algebra.Module.ZMod
+public import Mathlib.Tactic
 
 /-!
 # Symmetric exponent-three group counterexample in `C₃ × S₃ × S₃` (order `108`)
@@ -13,6 +15,8 @@ The construction works uniformly for every nontrivial abelian group `V` of expon
 with ambient group `Multiplicative V × Equiv.Perm V × Equiv.Perm V` and involutive local
 map `R (x, y, z) = (x - y - z, x + z, -x - y + z)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP7Smallest.Order108ExponentThreeGroup
 

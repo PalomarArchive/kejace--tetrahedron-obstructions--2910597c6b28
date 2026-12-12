@@ -1,6 +1,10 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Segments
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Segments
 
 /-! Lebesgue volume of lattice tetrahedra, using a triangulation of the unit cube. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

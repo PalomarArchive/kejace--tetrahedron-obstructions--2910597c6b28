@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass7.TriFamily
-import IntegrableSystems.Simplex.TGL2BirCurveFinal.General
+module
+
+public import IntegrableSystems.Simplex.GaugeClass7.TriFamily
+public import IntegrableSystems.Simplex.TGL2BirCurveFinal.General
 
 /-!
 # The surface family `X_g` as a polynomial family on the affine plane: generic statements
@@ -18,6 +20,8 @@ characteristic zero with `g ≠ 0` and `1 + g ≠ 0`:
   (`TGL2BirCurveFinal.dominantSteps_pair` with the six lower-triangular entries of the two triple
   products).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7.Tri
 

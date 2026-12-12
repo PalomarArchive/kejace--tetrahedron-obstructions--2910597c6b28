@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingTetrahedron
-import Mathlib.Algebra.Field.Opposite
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingTetrahedron
+public import Mathlib.Algebra.Field.Opposite
 
 /-!
 # The literal ordered inverse Hirota tetrahedron identity
@@ -10,6 +12,8 @@ with the original formula over `Kᵐᵒᵖ`. Actual supported inputs, paths and 
 eight chart conditions are transported explicitly. No total inverse relation
 on the whole carrier cube is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseTetrahedron
 

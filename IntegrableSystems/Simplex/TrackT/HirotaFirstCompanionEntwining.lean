@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaThirdCompanionEntwining
-import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaThirdCompanionEntwining
+public import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
 
 /-!
 # Pointwise Hirota first-companion entwining by reflection
@@ -9,6 +11,8 @@ pointwise `en2` equation at an explicitly reflected state. The local
 formulas, actual call inputs, and their chart predicates are all transported.
 This is a commutative-field theorem with the reflected seed guard retained.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaFirstCompanionEntwining
 

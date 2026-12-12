@@ -1,10 +1,12 @@
-import IntegrableSystems.Simplex.PairMap
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import IntegrableSystems.Simplex.PairMap
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Unique two-factor refactorization does not imply Yang–Baxter
@@ -19,6 +21,8 @@ An exact rational witness lies in the charts for both supported three-step paths
 but the paths disagree. This repairs the intended counterexample; it does not
 identify the derived map with the formula printed in that paper.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.RefactorizationCounterexample
 

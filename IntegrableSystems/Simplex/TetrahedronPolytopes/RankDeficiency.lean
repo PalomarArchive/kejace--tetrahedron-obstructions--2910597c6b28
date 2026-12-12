@@ -1,9 +1,14 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CharacterMixedVolume
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CertificateChecks
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CharacterMixedVolume
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CertificateChecks
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! Convex extrusion and the rank-deficient cases of semantic mixed volume. -/
+
+@[expose] public section
+
 noncomputable section
 open scoped Pointwise
 open MeasureTheory

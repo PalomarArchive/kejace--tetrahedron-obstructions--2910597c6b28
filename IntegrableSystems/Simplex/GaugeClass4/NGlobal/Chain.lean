@@ -1,5 +1,7 @@
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.Tactic.NoncommRing
+module
+
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.Tactic.NoncommRing
 
 /-!
 # Chain gauges of ordered products of supported matrices
@@ -25,6 +27,8 @@ ordered product `lprod L a`.
   This is the "merge strings and apply uniqueness repeatedly" mechanism of
   Kashaev–Korepanov–Sergeev (solv-int/9801015, §2.1).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass4.NGlobal
 

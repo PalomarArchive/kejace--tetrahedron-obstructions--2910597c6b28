@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.ElectricScalarOneLocal
+module
+
+public import IntegrableSystems.Simplex.TrackT.ElectricScalarOneLocal
 
 /-!
 # Product-fibre exhaustion for the scalar-one electric embedding
@@ -7,6 +9,8 @@ Primary source: Konstantinou-Rizos, arXiv:2303.13333, pages 7--8, correspondence
 and maps (23)--(24). The generator is the scalar-one matrix actually displayed in the
 six-by-six equation. The distinct page-9 scalar-q matrix remains refuted separately.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.C2ElectricCorrespondence
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingGuardCharacterization
-import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingGuardCharacterization
+public import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
 
 /-!
 # Pointwise Hirota first-companion entwining by reflection
@@ -9,6 +11,8 @@ pointwise `en2` equation at an explicitly reflected state. The local
 formulas, actual call inputs, and their chart predicates are all transported.
 This is a division-ring theorem, with the exact actual eight-call domain.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingFirstEntwining
 

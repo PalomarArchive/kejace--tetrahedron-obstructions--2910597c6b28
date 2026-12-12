@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Dominance
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.LocalStar
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Dominance
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.LocalStar
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The eight local steps of the tetrahedron paths stay generic along dominant steps
@@ -23,6 +25,8 @@ the local iff is assumed only for generic input, exactly as in
 `onTriple_onTriple` and `onTriple_apply` are the bookkeeping lemmas used to verify dominance
 through `dominant_of_rightInverse`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric
 

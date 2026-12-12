@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2CharP.RatCast
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.RatCast
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The hypersurface family `[[a, γ (1 - a)], [c, d]]` over an arbitrary field
@@ -25,6 +27,8 @@ curve witnesses found over `𝔽₃(t)` lead to certificates too large to state 
 3-space in characteristics `2` and `3` is covered by the birational family instead
 (`Claim.lean`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

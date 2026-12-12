@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.HypersurfaceGeneric
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.HypersurfaceGeneric
 
 /-!
 # The hypersurface family `[[a, a - 1], [c, d]]` fails the tetrahedron equation generically
@@ -24,6 +26,8 @@ Every intermediate state is stated and checked by exact arithmetic in the kernel
 (`norm_num`). The witness was found by an exact rational point search
 (`scripts/cas/tgl2_algebraic/hypersurface_witness.py`), which is discovery data only.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic.Hypersurface
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.QuickOpen.TwoLeaf
-import IntegrableSystems.Simplex.QuickOpen.HypNonrigid
+module
+
+public import IntegrableSystems.Simplex.QuickOpen.TwoLeaf
+public import IntegrableSystems.Simplex.QuickOpen.HypNonrigid
 
 /-!
 # The two-leaf family is rigid on neither side
@@ -27,6 +29,8 @@ rigid in the sense of `GaugeClass3.RightRigidAt`, `GaugeClass3.LeftRigidAt`.
 *Each leaf is rigid* (`rightRigid_of_leaf`, `leftRigid_of_leaf`): a relation between two labels of
 the same leaf is trivial.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.TwoLeaf
 

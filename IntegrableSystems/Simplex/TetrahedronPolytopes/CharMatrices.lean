@@ -1,6 +1,8 @@
-import Mathlib.LinearAlgebra.Matrix.Notation
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Tactic
 
 /-!
 # Character matrices for the Newton-polytope classification
@@ -9,6 +11,8 @@ Coordinates are row vectors. The three slots have the order `(12,13,23)` on
 both sides. All entries below are transcribed from Astra's `matrices.json`.
 These are algebraic identities; no mixed-volume evaluation is asserted here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 

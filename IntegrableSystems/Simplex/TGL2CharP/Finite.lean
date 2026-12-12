@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
-import IntegrableSystems.Simplex.TGL2Birational.Claim
-import Mathlib.FieldTheory.Finite.Basic
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+public import IntegrableSystems.Simplex.TGL2Birational.Claim
+public import Mathlib.FieldTheory.Finite.Basic
 
 /-!
 # Over a finite field the generic claims are vacuous
@@ -12,6 +14,8 @@ every property is generic as soon as there is a variable (`generically_of_finite
 the counterexamples of this directory need an infinite field, and that hypothesis cannot be
 dropped.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

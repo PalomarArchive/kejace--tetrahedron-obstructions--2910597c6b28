@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TrackT.FormalSeriesFixedPoint
-import IntegrableSystems.Simplex.YBSubquotient.Criterion
-import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
-import Mathlib.RingTheory.Localization.FractionRing
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalSeriesFixedPoint
+public import IntegrableSystems.Simplex.YBSubquotient.Criterion
+public import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
+public import Mathlib.RingTheory.Localization.FractionRing
 
 /-!
 # Open Problem 5: the formal-series family at the exceptional value `ρ = 1`
@@ -38,6 +40,8 @@ This file resolves the exceptional value `ρ = 1` positively over **every** fiel
    every state. Instantiating `YBSubquotient.paths_eq_of_isYangBaxterMap_right` with `π = det` and
    `Y = id` proves `IsTetrahedronMap (map h2)` over every field `k` of characteristic `≠ 2`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

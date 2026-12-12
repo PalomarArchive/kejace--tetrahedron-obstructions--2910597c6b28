@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.NSimplex.Basic
-import IntegrableSystems.Simplex.NSimplex.Trace
+module
+
+public import IntegrableSystems.Simplex.NSimplex.Basic
+public import IntegrableSystems.Simplex.NSimplex.Trace
 
 /-!
 # Refactorization recovery for the functional N-simplex equation
@@ -24,6 +26,8 @@ relation turns this block into increasing order and produces a word with the nex
 No uniqueness of local factorization is used, and no global factorization is assumed. All
 `2(N+1)` local domain conditions refer to actual intermediate states (`PathsDomain`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.NSimplex
 

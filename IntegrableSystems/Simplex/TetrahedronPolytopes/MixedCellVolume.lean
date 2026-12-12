@@ -1,6 +1,10 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SubdivisionVolume
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SubdivisionVolume
 
 /-! Actual determinant weights and independent edges of fully mixed cells. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

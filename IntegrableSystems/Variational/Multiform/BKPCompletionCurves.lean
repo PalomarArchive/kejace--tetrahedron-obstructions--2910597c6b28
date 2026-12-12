@@ -1,4 +1,6 @@
-import IntegrableSystems.Variational.Multiform.LogRatioObstruction
+module
+
+public import IntegrableSystems.Variational.Multiform.LogRatioObstruction
 
 /-!
 # Rational BKP solution curves and their logarithmic tangents
@@ -7,6 +9,8 @@ The eleven initial coordinates determine the five remaining vertices through the
 explicit BKP completion. Every face equation and every derivative used below is
 proved directly; no generic tangent-space dimension assumption is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.BKPCompletionCurves
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLax
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLax
 
 /-!
 # Ordered Hirota six-factor uniqueness
@@ -8,6 +10,8 @@ arXiv:2005.11840, §2.2, admits ordered recovery from three nonzero parameters.
 This file proves the product and its injectivity; actual tetrahedron paths
 and their chart memberships are separate obligations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingFactorization
 

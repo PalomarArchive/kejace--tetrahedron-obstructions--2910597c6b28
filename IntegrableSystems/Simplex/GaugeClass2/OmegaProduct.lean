@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
-import IntegrableSystems.Simplex.TGL2BirCurve.StarRecovery
+module
+
+public import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
+public import IntegrableSystems.Simplex.TGL2BirCurve.StarRecovery
 
 /-!
 # The open set `Omega6` is gauge invariant and depends only on the six-factor product
@@ -22,6 +24,8 @@ determines the blocks up to the eight-torus `Gauge6` (`GaugeClass.exists_act6_of
 
 This is the six-factor analogue of `GaugeClass.midDiag_iff_prod3`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass2
 

@@ -1,15 +1,17 @@
-import Mathlib.Algebra.Polynomial.Derivation
-import Mathlib.FieldTheory.Separable
-import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-import Mathlib.RingTheory.Valuation.ValuationSubring
-import Mathlib.Order.Int.LeastGreatest
-import Mathlib.FieldTheory.RatFunc.Valuation
-import Mathlib.RingTheory.Norm.Transitivity
-import Mathlib.RingTheory.Localization.Algebra
-import Mathlib.RingTheory.Localization.Finiteness
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Polynomial.Derivation
+public import Mathlib.FieldTheory.Separable
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.RingTheory.Valuation.ValuationSubring
+public import Mathlib.Order.Int.LeastGreatest
+public import Mathlib.FieldTheory.RatFunc.Valuation
+public import Mathlib.RingTheory.Norm.Transitivity
+public import Mathlib.RingTheory.Localization.Algebra
+public import Mathlib.RingTheory.Localization.Finiteness
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Valuation and coefficient localization for local nilpotence
@@ -25,6 +27,8 @@ and injective polynomial structure map needed to pass from a coefficient
 domain to its fraction field. The growth theorem keeps its local valuation
 data explicit; this file does not assert the full local nilpotence theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronColDirVasconcelos
 
@@ -82,7 +86,7 @@ section DiscreteValuationConversion
 
 open Multiplicative WithZero
 
-private def negIntegerExponentHom :
+def negIntegerExponentHom :
     Multiplicative ℤ →* Multiplicative (WithTop ℤ)ᵒᵈ where
   toFun n := Multiplicative.ofAdd (OrderDual.toDual (((-n.toAdd : ℤ) : WithTop ℤ)))
   map_one' := by change ((-(0 : ℤ) : ℤ) : WithTop ℤ) = 0; simp
@@ -92,7 +96,7 @@ private def negIntegerExponentHom :
     norm_cast
     omega
 
-private def negLogHom : ℤᵐ⁰ →*₀o Multiplicative (WithTop ℤ)ᵒᵈ where
+def negLogHom : ℤᵐ⁰ →*₀o Multiplicative (WithTop ℤ)ᵒᵈ where
   toMonoidWithZeroHom := WithZero.lift' negIntegerExponentHom
   monotone' := by
     intro x y h

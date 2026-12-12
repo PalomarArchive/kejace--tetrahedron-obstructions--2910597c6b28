@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Birational.Claim
-import IntegrableSystems.Simplex.TGL2BirSurface.Witness
+module
+
+public import IntegrableSystems.Simplex.TGL2Birational.Claim
+public import IntegrableSystems.Simplex.TGL2BirSurface.Witness
 
 /-!
 # T-GL2-BIR is false on the affine plane: a birational surface family in the Borel subgroup
@@ -34,6 +36,8 @@ every field of characteristic zero, including algebraically closed ones. The fam
 triangular, so it does not decide the case of surfaces that are not contained in a Borel
 subgroup. Label curves (`dim X = 1`) and positive characteristic are not treated.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirSurface
 

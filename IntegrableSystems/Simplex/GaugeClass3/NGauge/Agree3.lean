@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.GaugeClass3.NGauge.Abstract
-import IntegrableSystems.Simplex.NSimplex.Tetrahedron
-import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
-import IntegrableSystems.Simplex.SClassDimTest.OneSidedRigid
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.NGauge.Abstract
+public import IntegrableSystems.Simplex.NSimplex.Tetrahedron
+public import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
+public import IntegrableSystems.Simplex.SClassDimTest.OneSidedRigid
 
 /-!
 # The abstract gauge criterion at `N = 3` is the `GaugeClass` criterion
@@ -22,6 +24,8 @@ that these data are an instance of the abstract framework of `Abstract.lean`:
 it has exactly the hypotheses of `GaugeClass.isTetrahedronMap_iff_gauge_trivial` (with the
 `Omega6` condition read on the relabelled left endpoint).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3.NGauge
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
+module
+
+public import IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
 
 /-!
 # A regular constant-determinant case of the shared Lax implication
@@ -15,6 +17,8 @@ The matrix family is the equal-parameter leaf of Konstantinou-Rizos,
 The result here retains arbitrary carriers, all field characteristics, and
 the original global local iff; no novelty of the matrix family is claimed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RegularConstantDeterminantLax
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelected
-import Mathlib.Algebra.MvPolynomial.Degrees
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelected
+public import Mathlib.Algebra.MvPolynomial.Degrees
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Exact remaining scalar τ-lift target for selected C (Track T5d)
@@ -14,6 +16,8 @@ used on all eight facets, with coordinates ordered by `Fin.succAbove`.
 Even an inhabitant would establish only the stated local scalarization on the
 unit torus. It would not establish 5-cube consistency or any BHCC property.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

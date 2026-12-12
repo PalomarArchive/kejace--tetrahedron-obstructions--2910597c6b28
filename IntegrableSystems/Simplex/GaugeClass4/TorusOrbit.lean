@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
-import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
-import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+module
+
+public import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
+public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 
 /-!
 # Torus-orbit surfaces are never birational
@@ -31,6 +33,8 @@ matrix `fwdMat Q R S` (`revMat Q R S`) has a nontrivial kernel element in `(Kˣ)
   a birational local map; this holds over every algebraically closed field of characteristic
   zero (`orbit_not_birational_of_isAlgClosed`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass4
 

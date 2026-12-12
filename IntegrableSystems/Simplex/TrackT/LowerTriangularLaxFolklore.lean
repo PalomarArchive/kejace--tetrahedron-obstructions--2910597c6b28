@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import IntegrableSystems.Simplex.TrackT.SergeevAlpha
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import IntegrableSystems.Simplex.TrackT.SergeevAlpha
+public import Mathlib.Tactic
 
 /-!
 # The lower-triangular boundary of the fixed-diagonal Lax problem
@@ -10,6 +12,8 @@ Original uniqueness supplies label injectivity on the regular diagonal stratum;
 on a singular diagonal, a free outer output forces the carrier to be subsingleton.
 This supplies the lower axis for the two-label fixed-diagonal classification.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
 

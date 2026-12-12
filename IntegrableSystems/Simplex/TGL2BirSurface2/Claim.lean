@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Birational.Claim
-import IntegrableSystems.Simplex.TGL2BirSurface2.Witness
+module
+
+public import IntegrableSystems.Simplex.TGL2Birational.Claim
+public import IntegrableSystems.Simplex.TGL2BirSurface2.Witness
 
 /-!
 # T-GL2-BIR is false for a label surface outside every Borel subgroup
@@ -32,6 +34,8 @@ family whose image lies in no conjugate of the Borel subgroup, over every field 
 characteristic zero. It lies in the translate `B₂ J`; label surfaces contained in no translate
 `g B₂ h` are not decided here. Positive characteristic `≠ 2`: `CharPClaim.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirSurface2
 

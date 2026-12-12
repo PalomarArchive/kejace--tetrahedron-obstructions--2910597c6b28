@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.YBSubquotient.NSimplexCriterion
-import IntegrableSystems.Simplex.NSimplex.FourSimplex
-import IntegrableSystems.Simplex.SGaugeN4.Obstruction
+module
+
+public import IntegrableSystems.Simplex.YBSubquotient.NSimplexCriterion
+public import IntegrableSystems.Simplex.NSimplex.FourSimplex
+public import IntegrableSystems.Simplex.SGaugeN4.Obstruction
 
 /-!
 # Instantiating the arbitrary-`N` subquotient criterion at `N = 4` on `nonInertBlock`
@@ -32,6 +34,8 @@ from `SGaugeN4/Obstruction.lean`:
    `NSimplex.leftPath_lift4`, `rightPath_lift4`) yields the functional 4-simplex equation for
    `nonInertMap` on `PathsDomain` states over every field `K`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.YBSubquotient.FourSimplexInstance
 

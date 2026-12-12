@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.TriangularLaxFolklore
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.TriangularLaxFolklore
+public import Mathlib.Tactic
 
 /-!
 # The literal Lax folklore claim on the entire fixed-entry slice
@@ -12,6 +14,8 @@ literal solutions, rather than an assumed factorization uniqueness.
 Together with the proved triangular case, this discharges the original
 folklore implication for the full three-fixed-entry slice.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FixedEntryLaxFolklore
 

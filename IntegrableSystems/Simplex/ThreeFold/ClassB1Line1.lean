@@ -1,9 +1,11 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1M1M10a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1M1M10b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Pa
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Pb
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Ma
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Mb
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1M1M10a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1M1M10b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Pa
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Pb
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Ma
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Mb
 
 /-!
 # Complete Line 1 Elimination (`v₁ = v₂, v₃ = 0, v₁ ≠ 0`) for Arbitrary-Degree Class `B₁` Three-Folds
@@ -13,6 +15,8 @@ Combines:
 - `ClassB1Line1Pa.classB1_L1p_ne_norm` and `ClassB1Line1Pb.classB1_L1p_eq_norm` (`1 ≤ v₁`),
 - `ClassB1Line1Ma.classB1_L1m_ne_norm` and `ClassB1Line1Mb.classB1_L1m_eq_norm` (`v₁ ≤ -2`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1Line1
 

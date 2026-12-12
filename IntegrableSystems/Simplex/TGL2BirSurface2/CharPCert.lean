@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2CharP.Certificates
-import IntegrableSystems.Simplex.TGL2BirSurface2.CharP
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.Certificates
+public import IntegrableSystems.Simplex.TGL2BirSurface2.CharP
 
 /-!
 # Certified rational witnesses for `[[p, p - q], [q, 0]]`: every characteristic except 2 and 3
@@ -27,6 +29,8 @@ and the second rational witness by a random rational search
 (`scripts/cas/tgl2_bir_surface2/charp_J.py`, `pick_witnesses.py`, `cert_check.py`); the searches
 are discovery data only.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirSurface2.CharP
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.C2SergeevLocal
+module
+
+public import IntegrableSystems.Simplex.TrackT.C2SergeevLocal
 
 /-!
 # Exhausting the embedded Sergeev raw-A correspondence
@@ -8,6 +10,8 @@ Source: Konstantinou-Rizos, arXiv:2303.13333, §3.1, equation (9) and maps
 Its `w₁` numerator contains the free `w₂`; this is distinct from the intermediate
 printed `w₁` equation already refuted in `C2SergeevLocal`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.C2SergeevCorrespondence
 

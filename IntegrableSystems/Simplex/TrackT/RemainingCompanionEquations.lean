@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.CompanionTransport
-import IntegrableSystems.Simplex.TrackT.CompanionSeven
+module
+
+public import IntegrableSystems.Simplex.TrackT.CompanionTransport
+public import IntegrableSystems.Simplex.TrackT.CompanionSeven
 
 /-!
 # The remaining companion equations and the full fourteen-equation theorem
@@ -9,6 +11,8 @@ The carrier is arbitrary, and all companion and inverse availability
 hypotheses are exact total graph equivalences. No rational extension
 or existence of an unstated map is inferred.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RemainingCompanionEquations
 

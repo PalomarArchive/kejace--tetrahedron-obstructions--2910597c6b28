@@ -1,11 +1,13 @@
-import Mathlib.RingTheory.MvPolynomial.MonomialOrder
-import Mathlib.RingTheory.Nullstellensatz
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
-import Mathlib.RingTheory.Localization.Integral
-import Mathlib.FieldTheory.Galois.Infinite
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.RingTheory.Localization.Integral
+public import Mathlib.FieldTheory.Galois.Infinite
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.Tactic
 
 /-!
 # The diagonal product map `(u, v, w) ↦ (a(u) a(v), a(w) d(u), d(v) d(w))` is not injective
@@ -41,6 +43,8 @@ Proof.
    the ideal `⟨Φᵢ(u) - Φᵢ(x)⟩`, so a power of it would lie in the ideal (Nullstellensatz), and
    the same implication would hold over `L`. This contradicts step 2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3.Diagonal
 

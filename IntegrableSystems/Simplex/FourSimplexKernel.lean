@@ -1,6 +1,8 @@
-import IntegrableSystems.Algebra.GraphKernel
-import IntegrableSystems.Simplex.FourSimplex
-import Mathlib.Data.Fintype.Pi
+module
+
+public import IntegrableSystems.Algebra.GraphKernel
+public import IntegrableSystems.Simplex.FourSimplex
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # Five-map four-simplex paths and their deterministic kernels
@@ -17,6 +19,8 @@ columns. This supplies the graph-kernel contract in the Maillet–Nijhoff founda
 review; it neither asserts such an identity for arbitrary maps nor reconstructs maps
 from general statistical weights, and it does not assert cube consistency.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.FourSimplex
 

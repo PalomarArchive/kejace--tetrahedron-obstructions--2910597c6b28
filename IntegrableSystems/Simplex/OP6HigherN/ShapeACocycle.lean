@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
-import IntegrableSystems.Simplex.FourSimplex
-import IntegrableSystems.Simplex.RefactorizationPrinciple
+module
+
+public import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
+public import IntegrableSystems.Simplex.FourSimplex
+public import IntegrableSystems.Simplex.RefactorizationPrinciple
 
 /-!
 # Exact `ShapeA` Conserved-`e` Cocycle Equivalence at `N = 4`
@@ -35,6 +37,8 @@ four slots:
    (`lowerTriLift`), solves `LocalEquation4` whenever `a, g a, h a ≠ 0`, and **automatically
    satisfies the functional 4-simplex equation** via the cocycle theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN.ShapeACocycle
 

@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesA
-import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesC4
-import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesC6a
-import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesC6b
-import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesC8
+module
+
+public import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesA
+public import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesC4
+public import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesC6a
+public import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesC6b
+public import IntegrableSystems.Simplex.QuickOpen.HyperplaneCurvesC8
 
 /-!
 # The hyperplanes `a = β b + γ c` fail the tetrahedron equation for every `βγ ≠ 0`
@@ -29,6 +31,8 @@ Main results, over every field `K` of characteristic zero and for all `β ≠ 0`
 
 No exceptional parameters remain.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.Hyperplane
 

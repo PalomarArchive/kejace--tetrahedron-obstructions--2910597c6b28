@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.CoordinatewiseShapeA
-import IntegrableSystems.Simplex.TrackT.SlavedFourth
+module
+
+public import IntegrableSystems.Simplex.TrackT.CoordinatewiseShapeA
+public import IntegrableSystems.Simplex.TrackT.SlavedFourth
 
 /-!
 # Coordinatewise four-simplex maps and a strong-slaving obstruction
@@ -15,6 +17,8 @@ The translation instance belongs to the published zero-amalgam construction
 of Bardakov et al., arXiv:2206.08906v1, Theorem 4.7, applied to the translation
 Yang--Baxter maps of Example 2.2(1). We check the four-simplex identity directly.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.CoordinatewiseFourSimplex
 

@@ -1,8 +1,12 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.FibreGeometry
-import IntegrableSystems.Simplex.TetrahedronPolytopes.ParallelPlane
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Monotonicity
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.FibreGeometry
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.ParallelPlane
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Monotonicity
 
 /-! Parity and geometric lower bounds in the simultaneous unit locus. -/
+
+@[expose] public section
 
 noncomputable section
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

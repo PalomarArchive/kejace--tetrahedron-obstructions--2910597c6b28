@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.RegularConstantDeterminantLax
+module
+
+public import IntegrableSystems.Simplex.TrackT.RegularConstantDeterminantLax
 
 /-!
 # Finite coordinate ranges for the constant-determinant Lax family
@@ -8,6 +10,8 @@ coordinate range under certain translations. In characteristic zero a finite
 nonempty set cannot be closed under a nonzero translation. This removes the
 upper-left regularity assumption when that coordinate range is finite.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FiniteConstantDeterminantLax
 

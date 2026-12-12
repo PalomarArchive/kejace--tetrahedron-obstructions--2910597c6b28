@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
-import Mathlib.Basic.Complex.Basic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # C2 embedding boundaries and the printed electric scalar-block obstruction
@@ -11,6 +13,8 @@ Proposition 4.3. This is a chart exclusion, not an exclusion of their raw local
 correspondences. The electric counterexample targets the scalar-q matrix printed
 on page 9; it does not refute the pair maps' independent four-simplex property.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.C2EmbeddingObstructions
 

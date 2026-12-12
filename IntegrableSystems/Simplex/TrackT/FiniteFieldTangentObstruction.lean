@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TrackT.PolynomialDifferentialTetrahedron
-import IntegrableSystems.Simplex.TrackT.CommutingLocalControl
-import Mathlib.FieldTheory.Finite.Basic
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.PolynomialDifferentialTetrahedron
+public import IntegrableSystems.Simplex.TrackT.CommutingLocalControl
+public import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.Tactic
 
 /-!
 # A finite-field obstruction to scalar-to-tangent tetrahedron lifting
@@ -12,6 +14,8 @@ of the first and last coordinates gives a scalar tetrahedron map whose actual fu
 tangent map fails the tetrahedron equation at an explicit six-coordinate state.
 Thus infinitude cannot simply be dropped from the proved polynomial lifting theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FiniteFieldTangentObstruction
 

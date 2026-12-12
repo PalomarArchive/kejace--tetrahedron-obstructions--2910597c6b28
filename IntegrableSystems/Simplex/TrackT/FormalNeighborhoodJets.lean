@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodField
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodField
 
 /-!
 # Finite-jet transport for the full formal Lax map
@@ -7,6 +9,8 @@ Approximate fixed points determine the same coefficient prefix of the unique
 full-series output. This bridges finite polynomial certificates to the map;
 the tetrahedron endpoint computation is a separate certificate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FormalSeriesFixedPoint
 open PowerSeries

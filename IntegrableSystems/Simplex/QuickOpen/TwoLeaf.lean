@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.QuickOpen.Leaf
-import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
+module
+
+public import IntegrableSystems.Simplex.QuickOpen.Leaf
+public import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
 
 /-!
 # The reducible two-leaf family: leaves, leaf preservation and the local map
@@ -35,6 +37,8 @@ a candidate output solves the local equation if and only if it is `localMap q`. 
 `q'` in `InvDomain`, a candidate input solves the local equation if and only if it is `invMap q'`.
 `localMap` keeps the leaf of each slot for every input (`leaves_localMap`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.TwoLeaf
 

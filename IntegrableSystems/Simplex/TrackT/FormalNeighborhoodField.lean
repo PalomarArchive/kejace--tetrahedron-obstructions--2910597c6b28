@@ -1,4 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodLax
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodLax
+
 /-!
 # An everywhere invertible field-valued formal Lax family
 
@@ -6,6 +9,8 @@ Embed the formal-series construction into its fraction field. The embedding
 preserves and reflects the literal local matrix equation, and each block has
 determinant with constant coefficient one. No tetrahedron conclusion is claimed here.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace IntegrableSystems.Simplex.TrackT.FormalNeighborhoodLax

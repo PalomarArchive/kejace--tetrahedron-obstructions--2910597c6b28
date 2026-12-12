@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.C2EmbeddingObstructions
+module
+
+public import IntegrableSystems.Simplex.TrackT.C2EmbeddingObstructions
 
 /-!
 # Literal Hirota pair maps in the raw shape-A local relation
@@ -9,6 +11,8 @@ Every denominator chart is recorded before substitution, including the output
 embedding pivots. This file asserts local matrix relations, not four-simplex
 identities or a uniqueness theorem for the raw correspondence.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.C2HirotaLocal
 

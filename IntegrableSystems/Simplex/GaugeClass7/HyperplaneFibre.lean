@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
+module
+
+public import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
 
 /-!
 # Inside `{b = 0}` and `{d = 0}` the fibres of the triple product are forward-torus orbits
@@ -14,6 +16,8 @@ label surface inside one of these hyperplanes the outputs of an input are the po
 forward-torus orbit that lie in `X³`; this is the starting point of the mixed-volume count of
 `docs/conjectures/s-rigid-hyperplanes.md`. Every field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7
 

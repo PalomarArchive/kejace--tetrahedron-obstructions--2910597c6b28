@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
-import Mathlib.Algebra.Group.End
+module
+
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
+public import Mathlib.Algebra.Group.End
 
 /-!
 # The pentagon / ten-term construction of a tetrahedron map
@@ -10,6 +12,8 @@ on distinct ordered supports in six coordinates. No inverse maps are required.
 
 A tetrahedron identity does not supply a scalar lattice equation or a BHCC bridge.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Polygon.PentagonTetrahedron
 

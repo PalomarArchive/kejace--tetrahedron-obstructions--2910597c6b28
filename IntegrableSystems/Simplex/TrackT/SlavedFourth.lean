@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelected
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelected
 
 /-!
 # Conjecture F-BC: the selected B and C maps have no slaved fourth coordinate
@@ -14,6 +16,8 @@ coordinate, for every field and on every domain, so in particular on their state
 This concerns the displayed coordinates only. It says nothing after a birational change of variables, and it does not show that
 no other realization of these maps is block-diagonal. It does not address F-ORIGIN.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.Slaving
 

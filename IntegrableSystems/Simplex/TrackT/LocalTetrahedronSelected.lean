@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronFamilies
-import IntegrableSystems.Simplex.FourSimplex
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronFamilies
+public import IntegrableSystems.Simplex.FourSimplex
 
 /-!
 # Selected local correspondences and the slaved factor (Tracks T5c and T5d)
@@ -12,6 +14,8 @@ block relation. For C the supplementary equations must be included in uniqueness
 nonzero input coordinates alone do not remove the raw correspondence's gauge.
 No 4-simplex identity or scalar lattice consistency is inferred from these statements.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

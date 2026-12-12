@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TrackT.EntwiningCompanions
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
+module
+
+public import IntegrableSystems.Simplex.TrackT.EntwiningCompanions
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Hirota maps on explicit nonzero charts
@@ -11,6 +13,8 @@ and its following displays, preserving the order of multiplication over a divisi
 The results below specialize to a commutative field. The chart predicates concern triples;
 they are not a common one-coordinate carrier for the total companion construction.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaCompanionCharts
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Generic
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Generic
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Tactic
 
 /-!
 # Elementary tools for the characteristic-free tetrahedron counterexamples
@@ -16,6 +18,8 @@ free element `t` and an inverse `v` of a polynomial in `t`), with explicit certi
 * `ringChar_mem_of_dvd`: if `n = 0` in `K` for a squarefree `n`, then `ringChar K` is one of
   its prime factors.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
+module
+
+public import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
 
 /-!
 # Column directions of the first output are affine in those of the first input
@@ -19,6 +21,8 @@ then empty, and `𝔸²` has no connected finite étale covers in characteristic
 
 `colDir_eta`, `colDir_sigma` are the cleared polynomial forms (no hypotheses).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass6
 

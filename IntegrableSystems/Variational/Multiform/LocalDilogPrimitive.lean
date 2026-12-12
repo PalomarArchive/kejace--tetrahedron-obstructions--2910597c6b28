@@ -1,6 +1,8 @@
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Tactic
+module
+
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Tactic
 
 /-!
 # Anchored real dilogarithm primitives on explicit safe segments
@@ -9,6 +11,8 @@ The source real dilogarithm integrand is used directly. Every derivative theorem
 states the segment exclusions needed to avoid zero and the logarithmic divisor.
 No global continuation or multiform closure is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.LocalDilogPrimitive
 

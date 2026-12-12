@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.CoordinatewiseGenericShapeA
-import Mathlib.Algebra.CharZero.Infinite
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.Basic.Complex.Basic
+module
+
+public import IntegrableSystems.Simplex.CoordinatewiseGenericShapeA
+public import Mathlib.Algebra.CharZero.Infinite
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Translation and shape A: from points of a Zariski-open set to rational identities
@@ -30,6 +32,8 @@ map itself has no denominator, so there is no further guard.
 The regular-value and identity-principle lemmas (`HasValue`, `Generically`) are the ones of
 `SelectedDGenericShapeAPointwise.lean`, restated for an arbitrary set of coordinates.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.CoordinatewiseGenericShapeA
 

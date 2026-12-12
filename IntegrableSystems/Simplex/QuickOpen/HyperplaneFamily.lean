@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2Birational.Claim
+module
+
+public import IntegrableSystems.Simplex.TGL2Birational.Claim
 
 /-!
 # The linear hyperplanes `a = β b + γ c` of `GL₂`: a birational local map
@@ -41,6 +43,8 @@ Main results, for every field `K` and all `β ≠ 0`, `γ ≠ 0`:
 The tetrahedron equation is treated in `HyperplaneWitness.lean`. The formula for `solve` was
 found and checked symbolically by `scripts/cas/quick_open/hyp_map.py` (discovery data only).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.Hyperplane
 

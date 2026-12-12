@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxStructure
-import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
-import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxStructure
+public import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
+public import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
 
 /-!
 # The singular fixed-diagonal Lax family with constant nonzero label product
@@ -9,6 +11,8 @@ For `[[0,b(x)],[c(x),d]]`, with nonzero `d` and constant nonzero `b(x)*c(x)`,
 the actual canonical six-factor product recovers all six matrix labels. Original local
 uniqueness separates labels at actual outputs, without a global injective-label premise.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
 

@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Arb
-import IntegrableSystems.Simplex.ThreeFold.ClassB4Arb
-import Mathlib.Analysis.Convex.Hull
-import IntegrableSystems.Simplex.TGL2BirCurve.Curves
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Arb
+public import IntegrableSystems.Simplex.ThreeFold.ClassB4Arb
+public import Mathlib.Analysis.Convex.Hull
+public import IntegrableSystems.Simplex.TGL2BirCurve.Curves
 
 /-!
 # The integer character quotient for GL₂ three-folds
@@ -15,6 +17,8 @@ This module is independent of `TetrahedronLinearization` and
 `TetrahedronPolytopes`. All local-map domains retain the nonvanishing
 conditions of the existing arbitrary-degree solvers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 

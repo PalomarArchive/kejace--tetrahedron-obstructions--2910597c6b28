@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.SupportedMap
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+
+public import IntegrableSystems.Simplex.SupportedMap
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
 
 /-!
 # The star-triangle tetrahedron map
@@ -9,6 +11,8 @@ Bobenko–Suris, *Discrete Differential Geometry*, Theorem 6.44, equation (6.137
 The map sends `(a,b,c)` to `(ab/D,D,bc/D)`, where `D=a+c-abc`.
 All rational identities below state their denominator assumptions explicitly.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.Tetrahedron
 

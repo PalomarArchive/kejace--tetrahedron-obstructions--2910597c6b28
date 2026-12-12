@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaPathChartCriteria
-import IntegrableSystems.Simplex.TrackT.HirotaFirstCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaPathChartCriteria
+public import IntegrableSystems.Simplex.TrackT.HirotaFirstCompanionEntwining
 
 /-!
 # Exact Hirota first/third companion guard characterization
@@ -9,6 +11,8 @@ force the reconstructed ordinary seed chart. The proof reconstructs five
 specified ordinary calls and uses the smaller ordinary chart criterion.
 This is not an assumed generic partial-companion propagation principle.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaGuardCharacterization
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.TangentCompletionJacobian
-import Mathlib.LinearAlgebra.Basis.VectorSpace
-import Mathlib.LinearAlgebra.Matrix.ToLin
+module
+
+public import IntegrableSystems.Simplex.TrackT.TangentCompletionJacobian
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # A complete finite criterion for formal tangent completion
@@ -10,6 +12,8 @@ unprescribed variables. Combining this with the explicit residual criterion remo
 supplied-pivot hypothesis. The conclusion concerns the stated finite linearized equations,
 not nonlinear completion or global potential reconstruction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

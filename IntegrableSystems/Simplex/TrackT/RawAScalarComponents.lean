@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelected
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelected
 
 /-!
 # Exact point-set branches of the raw shape-A scalar subsystem
@@ -7,6 +9,8 @@ The five equations are the scalar part of the matrix-verified corr-A relation.
 The component terminology below concerns solution sets over fields only: no
 minimal-prime, primary-ideal, irreducibility, or dimension claim is made here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RawAScalarComponents
 

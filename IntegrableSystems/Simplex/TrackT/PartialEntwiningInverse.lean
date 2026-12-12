@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.PartialInversePaths
+module
+
+public import IntegrableSystems.Simplex.TrackT.PartialInversePaths
 
 /-!
 # Partial inverse entwining at the common forward endpoint
@@ -8,6 +10,8 @@ Inverse equations are stated at the common forward endpoint, not at the
 original guarded input. The final specialization retains Appendix A's
 literal `enn7` quadruple `(J,J,C,C)` inverse to `(A,A,L,L)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PartialEntwiningInverse
 

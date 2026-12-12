@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
 
 /-!
 # A singular middle block belongs to the actual selected A/B path charts
@@ -7,6 +9,8 @@ The common six-block core places one block only in middle positions. Its
 determinant need not be nonzero. This exact boundary witness prevents replacing
 the original path domain by a global matrix-invertibility assumption.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TetrahedronMap
-import Mathlib.LinearAlgebra.Matrix.Notation
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
+module
+
+public import IntegrableSystems.Simplex.TetrahedronMap
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
 
 /-!
 # Unique matrix refactorization for the tetrahedron map
@@ -13,6 +15,8 @@ from these one-parameter families, and its parameters are the tetrahedron-map ou
 
 Uniqueness is proved from three matrix entries, not assumed from the product identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.Tetrahedron
 

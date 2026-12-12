@@ -1,4 +1,6 @@
-import IntegrableSystems.Cube.Basic
+module
+
+public import IntegrableSystems.Cube.Basic
 
 /-!
 # Reconstructing a cube from compatible facet configurations
@@ -8,6 +10,8 @@ Every facet carries a whole field, with the same coordinate convention as
 unique reconstruction of the cube field. No equation, scalar structure or
 nondegeneracy assumption is involved.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeFacets
 

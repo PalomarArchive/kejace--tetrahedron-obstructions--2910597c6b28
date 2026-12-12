@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
-import Mathlib.Algebra.Module.ZMod
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
+public import Mathlib.Algebra.Module.ZMod
+public import Mathlib.Tactic
 
 /-!
 # The group counterexample over arbitrary modules over the field of three elements
@@ -9,6 +11,8 @@ The finite witness extends to every nontrivial abelian group annihilated by thre
 The formulas use only addition and negation. The module formulation supplies the
 coefficient calculus; a final wrapper installs it from the exponent hypothesis.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ExponentThreeGroupCounterexample
 

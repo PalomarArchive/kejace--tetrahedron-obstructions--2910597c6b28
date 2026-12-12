@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Finite.FiniteField
-import IntegrableSystems.Simplex.TGL2Finite.TwoGroup
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.FiniteField
+public import IntegrableSystems.Simplex.TGL2Finite.TwoGroup
 
 /-!
 # T-GL2-FIN holds over the field with two elements
@@ -17,6 +19,8 @@ The six invertible matrices over `ZMod 2` are `I`, `U`, `L`, `J`, `C1`, `C2`.
 4. Otherwise `S ⊆ {I, U}` or `S ⊆ {I, L}`, which is triangular and settled by
    `triangular_inclusion_zmod_two`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP4FiniteFields
 

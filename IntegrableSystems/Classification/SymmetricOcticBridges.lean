@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.SymmetricOctic
-import IntegrableSystems.Classification.CubeTypeCertificates
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import IntegrableSystems.Classification.SymmetricOctic
+public import IntegrableSystems.Classification.CubeTypeCertificates
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Bridges toward Conjecture S8: star necessity and low-order roots
@@ -45,6 +47,8 @@ for `GenericAgree` as defined, over an algebraically closed field of characteris
 closed, characteristic `0`), and two-power normal forms generically agree. Generic agreement
 of the tangent branch, the S8 iff, and BHCC are not addressed here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.SymmetricOctic
 

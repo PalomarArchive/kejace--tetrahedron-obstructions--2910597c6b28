@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
-import Mathlib.GroupTheory.SpecificGroups.Dihedral
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Tactic
 
 /-!
 # Sharp two-label group counterexample to the folklore principle (`|X| = 2`, `|G| = 32`)
@@ -18,6 +20,8 @@ This reduces the smallest known finite group realizing a `T-GROUP` counterexampl
 (order `7776`, `|X| = 3`) to `D₈ × C₂` (order `32`, `|X| = 2`), and establishes `|X| = 2`
 as the exact minimum carrier size.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP7Smallest.TwoLabelGroupCounterexample
 

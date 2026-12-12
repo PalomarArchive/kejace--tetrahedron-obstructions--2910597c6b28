@@ -1,7 +1,11 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedCellVolume
-import IntegrableSystems.Simplex.TetrahedronPolytopes.FineGeneric
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedCellVolume
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.FineGeneric
 
 /-! Explicit factorial coefficients of fine coherent cells in dimension three. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

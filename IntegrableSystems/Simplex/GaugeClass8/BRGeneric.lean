@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass8.BRFamily
-import IntegrableSystems.Simplex.TGL2BirSurface.Generic
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.BRFamily
+public import IntegrableSystems.Simplex.TGL2BirSurface.Generic
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The family `bR`: generic uniqueness in both directions and rational dependence
@@ -22,6 +24,8 @@ each (labels `(w, m)`, found by `scripts/cas/gauge_class8/testpt_br.py`):
 * `rguard = rguardA * Lq`: `rguardA = -256 g⁷` at `((1,-1), (1,-1), (1,-1))` and
   `Lq = 16 g³` at `((-1,-1), (1,-1), (1,-1))`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.BR
 

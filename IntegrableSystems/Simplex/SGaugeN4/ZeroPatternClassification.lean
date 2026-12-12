@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.SGaugeN4.Obstruction
+module
+
+public import IntegrableSystems.Simplex.SGaugeN4.Obstruction
 
 /-!
 # Complete zero-pattern classification for `LocalEquation4` at `N = 4`
@@ -36,6 +38,8 @@ assumption required):
    with `A.det ≠ 0` such that generically every input has at least one output AND generically every
    output has at least one input satisfies **`IsConstPoly A ∨ IsShapeA A ∨ IsShapeA' A`**.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.SGaugeN4.ZeroPatternClassification
 

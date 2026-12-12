@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2BirCurveClass.Degree
-import IntegrableSystems.Simplex.TGL2Birational.Claim
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Dominance
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.Degree
+public import IntegrableSystems.Simplex.TGL2Birational.Claim
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Dominance
 
 /-!
 # The degree bounds in the exact form of `TGL2Birational.BirationalClaim K 1`
@@ -15,6 +17,8 @@ polynomials in the one coordinate (`toPoly`, the identification `K[t₀] ≅ K[t
 `natDegree_lowerLeft_le_one_of_generic` and `natDegree_upperRight_le_one_of_generic`
 (`Degree.lean`) along the bijection `lbl : K → (Fin 1 → K)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveClass
 

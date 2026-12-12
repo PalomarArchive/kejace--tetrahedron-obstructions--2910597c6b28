@@ -1,4 +1,6 @@
-import Mathlib.Algebra.BigOperators.Group.List.Basic
+module
+
+public import Mathlib.Algebra.BigOperators.Group.List.Basic
 
 /-!
 # Products of rearranged words in a partially commutative setting
@@ -9,6 +11,8 @@ recorded through two order relations `C`: each word is `C`-ordered, and `C` cann
 directions on a pair of distinct letters that need not commute. This is the only commutation
 argument in the N-simplex recovery theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.NSimplex
 

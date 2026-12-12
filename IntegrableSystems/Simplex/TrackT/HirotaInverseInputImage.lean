@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.PartialInverseInputImage
-import IntegrableSystems.Simplex.TrackT.PartialInverseSevenHirota
+module
+
+public import IntegrableSystems.Simplex.TrackT.PartialInverseInputImage
+public import IntegrableSystems.Simplex.TrackT.PartialInverseSevenHirota
 
 /-!
 # Exact reconstructed inverse-input image for literal ordered Hirota en7
@@ -11,6 +13,8 @@ also uses the previously checked inverse identity for the converse;
 that identification is a domain/image classification, not a new proof
 of the earlier inverse theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaInverseInputImage
 

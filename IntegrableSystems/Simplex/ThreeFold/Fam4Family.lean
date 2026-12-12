@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.ThreeFold.ProjectiveRigid
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ProjectiveRigid
+public import Mathlib.Tactic
 
 /-!
 # Family 4 (the homogeneous quadratic cone): `a d + β b c + γ b d + δ c d = 0`
@@ -26,6 +28,8 @@ Main results, for every field `K` and every `γ ≠ 0`, `δ ≠ 0`:
   (away from `{p = 0}`, `{c = 0}`, `{d = 0}`), so on any state the endpoints agree up to scalar
   in slots `0` and `5`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.Fam4
 

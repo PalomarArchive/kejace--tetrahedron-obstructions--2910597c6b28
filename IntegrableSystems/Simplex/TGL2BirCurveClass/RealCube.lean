@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2BirCurve.Curves
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.ClassificationLocal
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurve.Curves
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.ClassificationLocal
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The real family `[[1, 0], [t³, 1]]` is a tetrahedron family
@@ -34,6 +36,8 @@ and the classification built on it, needs an algebraically closed field. The tet
 property itself survives because star recovery uses injectivity of `c` on the carrier, not its
 degree.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveClass
 

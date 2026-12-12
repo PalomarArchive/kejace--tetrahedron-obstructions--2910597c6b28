@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.QuickOpen.HyperplaneFamily
+module
+
+public import IntegrableSystems.Simplex.QuickOpen.HyperplaneFamily
 
 /-!
 # The hyperplanes `a = β b + γ c` fail the tetrahedron equation generically
@@ -41,6 +43,8 @@ functions in `β, γ`), and seven quantities of the output are nonzero. The witn
 intermediate states were found by `scripts/cas/quick_open/hyp_w1.py`
 (`cas-data/quick-open/hyp_w1.txt`), which is discovery data only.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.Hyperplane
 

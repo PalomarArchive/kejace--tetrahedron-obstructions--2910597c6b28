@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2Finite.FiniteField
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.FiniteField
 
 /-!
 # T-REV is false: two-sided local uniqueness does not give the tetrahedron equation
@@ -22,6 +24,8 @@ The finite-field form uses finite sets of invertible upper-triangular matrices w
 inclusion family. Reverse uniqueness descends to the distinct matrices of any family, so the
 labelled and inclusion formulations are equivalent, as for the one-sided claim.
 -/
+
+@[expose] public section
 
 noncomputable section
 

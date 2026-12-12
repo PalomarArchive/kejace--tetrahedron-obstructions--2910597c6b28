@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.InvertibleLax
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+
+public import IntegrableSystems.Simplex.TrackT.InvertibleLax
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-!
 # Invertible plane embeddings and recovery of one remaining face
@@ -9,6 +11,8 @@ allows cancellation of three recovered factors; local uniqueness then recovers
 the remaining face. This separates the matrix-recovery problem from a stronger
 assumption of injectivity of the entire six-factor product.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
 

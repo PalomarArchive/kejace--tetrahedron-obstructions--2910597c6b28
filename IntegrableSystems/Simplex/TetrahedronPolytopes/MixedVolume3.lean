@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CharMatrices
-import Mathlib.Analysis.Convex.Combination
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CharMatrices
+public import Mathlib.Analysis.Convex.Combination
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Semantic mixed volume in dimension three
@@ -12,6 +14,8 @@ in the reals, after taking ordinary volume, without truncated subtraction.
 The empty-support convention is explicit. This file does not identify a
 certificate checker with geometric mixed volume.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

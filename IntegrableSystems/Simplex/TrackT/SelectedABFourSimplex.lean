@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.ABCoreTetrahedron
-import IntegrableSystems.Simplex.TrackT.PairedGaugeFourSimplex
+module
+
+public import IntegrableSystems.Simplex.TrackT.ABCoreTetrahedron
+public import IntegrableSystems.Simplex.TrackT.PairedGaugeFourSimplex
 
 /-!
 # Lifting the selected A/B core through the five four-simplex supports
@@ -8,6 +10,8 @@ This file separates the common six-block tetrahedron identity from the scalar
 and gauge wiring of the literal selected maps. The local charts retain their
 original determinant and denominator hypotheses.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SelectedABFourSimplex
 

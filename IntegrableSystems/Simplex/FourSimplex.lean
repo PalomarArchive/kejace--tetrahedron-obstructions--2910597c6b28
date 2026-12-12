@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.SupportedMap
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Tactic.FinCases
+module
+
+public import IntegrableSystems.Simplex.SupportedMap
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Tactic.FinCases
 
 /-!
 # Supported maps and the functional 4-simplex equation
@@ -10,6 +12,8 @@ The ordered supports are `(1234)`, `(1567)`, `(2589)`, `(368,10)`, and `(479,10)
 as in Konstantinou-Rizos, arXiv:2303.13333v2, equation (3). Coordinates below are
 zero-based. This is a map identity on ten factors, distinct from cube completion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex
 

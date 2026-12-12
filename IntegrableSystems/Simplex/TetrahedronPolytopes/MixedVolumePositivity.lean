@@ -1,7 +1,11 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.FineGeneric
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.FineGeneric
 
 /-! Nonnegativity follows from the proved coherent-cell volume sum at an
 existing fine lifting, including every empty-support case. -/
+
+@[expose] public section
 
 noncomputable section
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

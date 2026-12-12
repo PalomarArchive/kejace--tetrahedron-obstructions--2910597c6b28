@@ -1,9 +1,13 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeSaturation
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Enumeration
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeSaturation
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Enumeration
 
 /-! Primitive off-plane common-zero directions are signed line generators.
 The hypotheses are algebraic and explicit; the mixed-volume lower bounds
 needed to deduce the common-zero condition remain a separate obligation. -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 

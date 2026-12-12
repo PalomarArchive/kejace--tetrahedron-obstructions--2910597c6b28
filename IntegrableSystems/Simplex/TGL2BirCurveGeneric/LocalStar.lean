@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirCurve.StarRecovery
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurve.StarRecovery
 
 /-!
 # Star recovery at one state, with the local iff only on a set of inputs
@@ -22,6 +24,8 @@ Both theorems assume that the lower-left entry `c` separates labels (`hc`, for e
 
 No global uniqueness and no global invertibility is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric
 

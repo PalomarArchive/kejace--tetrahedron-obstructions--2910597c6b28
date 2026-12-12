@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass8.BSFamily
-import IntegrableSystems.Simplex.TGL2BirSurface.Generic
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.BSFamily
+public import IntegrableSystems.Simplex.TGL2BirSurface.Generic
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The family `bS`: generic uniqueness in both directions and rational dependence
@@ -25,6 +27,8 @@ a factor `A g² + B` with `A, B ≠ 0`), so each guard is evaluated at two test 
 The two values of a pair have no common zero `g ≠ 0` (found by
 `scripts/cas/gauge_class8/testpt2_bs.py`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.BS
 

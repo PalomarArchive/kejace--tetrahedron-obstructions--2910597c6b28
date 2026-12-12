@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxFamilyObstruction
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Tactic
 
 /-!
 # A three-label group counterexample to local uniqueness implying tetrahedron consistency
@@ -10,6 +12,8 @@ coordinate is an affine permutation with slope one or minus one. The same
 involutive linear rule solves all four original local relations globally and
 uniquely, but its actual tetrahedron paths disagree.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FiniteGroupCounterexample
 

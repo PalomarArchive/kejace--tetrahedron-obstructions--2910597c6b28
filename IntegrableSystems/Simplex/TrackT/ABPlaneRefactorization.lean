@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronABReduction
-import IntegrableSystems.Simplex.TrackT.NormalizedSixBlockFactorization
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronABReduction
+public import IntegrableSystems.Simplex.TrackT.NormalizedSixBlockFactorization
 
 /-!
 # The selected A/B core as an actual plane refactorization
@@ -8,6 +10,8 @@ The core uses four block coordinates. The fifth scalar coordinate is padded by
 zero only to reuse the established literal formulas; it is not part of the core
 domain. The original determinant and common-denominator pivots are retained.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ABPlaneRefactorization
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
+public import Mathlib.Tactic
 
 /-!
 # Graph-supported triangular Lax families
@@ -9,6 +11,8 @@ and equality of upper-right labels is assumed to imply equality of upper-left la
 The original global local iff then implies the tetrahedron equation. Zero upper-left
 labels force carrier collapse; otherwise actual six-product entries recover matrix labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

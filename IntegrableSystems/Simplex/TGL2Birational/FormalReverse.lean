@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharZero.Counterexample
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.Counterexample
 
 /-!
 # The formal-series T-GL2 counterexample is uniquely solvable in both directions
@@ -29,6 +31,8 @@ Only `6 ≠ 0` in `k` is used. These statements concern the formal-series carrie
 polynomial analogue `[[1 + a, b], [c, 1 + 2 a]]` on affine 3-space has generic local degree two
 in each direction (computational evidence only, `scripts/cas/tgl2_birational/`).
 -/
+
+@[expose] public section
 
 noncomputable section
 

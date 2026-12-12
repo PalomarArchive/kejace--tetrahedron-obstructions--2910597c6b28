@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirCurveFinal.ZeroCorner
-import IntegrableSystems.Simplex.TGL2BirCurveClass.Degree
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveFinal.ZeroCorner
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.Degree
 
 /-!
 # Generic T-GL2-BIR for the Hirota curve families `[[a(t), 1], [1, 0]]` and `[[0, 1], [1, d(t)]]`
@@ -24,6 +26,8 @@ must use a diagonal entry instead.
   `a(v(x)) = a(x) + a(z)`; if `deg a ≥ 2`, `TGL2BirCurveClass.tail_eq_of_fibrewise` with slope `1`
   gives `a(z) = 0`, false for generic `z`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveFinal
 

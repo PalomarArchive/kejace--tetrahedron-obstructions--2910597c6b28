@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.EntwiningCompanions
+module
+
+public import IntegrableSystems.Simplex.TrackT.EntwiningCompanions
 
 /-!
 # A third companion suffices for one entwining tetrahedron equation
@@ -7,6 +9,8 @@ This proves the arbitrary-set version of Kassotakis, arXiv:2410.06888,
 §4, equation `en2`, using only the exact total third-companion relation.
 No inverse map or first/second companion is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ThirdCompanionEntwining
 

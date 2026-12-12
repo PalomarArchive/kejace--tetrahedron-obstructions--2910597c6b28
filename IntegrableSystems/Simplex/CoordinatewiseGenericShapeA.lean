@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.SelectedDGenericShapeA
-import IntegrableSystems.Simplex.TrackT.CoordinatewiseFourSimplex
-import Mathlib.FieldTheory.RatFunc.IntermediateField
+module
+
+public import IntegrableSystems.Simplex.SelectedDGenericShapeA
+public import IntegrableSystems.Simplex.TrackT.CoordinatewiseFourSimplex
+public import Mathlib.FieldTheory.RatFunc.IntermediateField
 
 /-!
 # Translation by one has no birational rational shape-A generator
@@ -63,6 +65,8 @@ Zariski-open set of points of `k⁴` to the identity of rational functions used 
 `CoordinatewiseGenericShapeAPointwise.lean`. Other matrix shapes, larger blocks, other
 embeddings, non-shared and non-rational families are not covered, and F-ORIGIN is not settled.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.CoordinatewiseGenericShapeA
 

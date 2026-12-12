@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingGraphs
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingGraphs
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingTetrahedron
 
 /-!
 # Ordered Hirota third-companion entwining on an explicit partial domain
@@ -10,6 +12,8 @@ the reconstructed ordinary seed must satisfy its actual eight-call domain.
 The result derives all eight actual entwining charts. No total companion
 relation or converse from those entwining charts is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingThirdEntwining
 

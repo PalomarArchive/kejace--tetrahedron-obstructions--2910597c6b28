@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Staged
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Staged
 
 /-!
 # 1-Variable `HasJet` Step Engine and Exact Row/Column Scaling Identities for Line 1 (`ClassB1Line1Base`)
@@ -14,6 +16,8 @@ Provides:
 3. Universal 3-way `by_cases` finishers (`finish_line1p_of_scale`, `finish_line1m_of_scale`)
    producing `B1NormGoal F₀ F₁ F₂ F₃` directly over `RatFunc K`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Base
 

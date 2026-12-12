@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.NSimplex.Recovery
+module
+
+public import IntegrableSystems.Simplex.NSimplex.Recovery
 
 /-!
 # The gauge criterion for the functional N-simplex equation, for every `N`
@@ -40,6 +42,8 @@ Results:
 The `N = 3` case (`GaugeClass`) is an instance (`GaugeClass3/NGauge/Agree3.lean`); the uniform
 torus model on triangles is in `GaugeClass3/NGauge/Torus.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3.NGauge
 

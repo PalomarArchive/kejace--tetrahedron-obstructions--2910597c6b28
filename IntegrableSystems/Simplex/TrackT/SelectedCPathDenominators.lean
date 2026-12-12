@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SelectedCPathData
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedCPathData
 
 /-!
 # Intermediate denominator identities for the selected C composition
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.TrackT.SelectedCPathData
 The explicit intermediate-state denominators are expressed in the six named
 polynomial pivots before any local-step coordinate identities are proved.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

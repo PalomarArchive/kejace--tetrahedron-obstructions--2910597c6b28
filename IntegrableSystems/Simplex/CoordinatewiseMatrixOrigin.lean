@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity
+module
+
+public import IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity
 
 /-!
 # Strongly slaved maps without any faithful shared three-by-three origin
@@ -9,6 +11,8 @@ three-by-three generator in the prescribed embeddings, even with arbitrary nonra
 matrix entries and arbitrary singular support. The coefficient field need not be the
 label ring. Negation is a faithful control for the necessary period-two condition.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.CoordinatewiseMatrixOrigin
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2CharP.RatCast
-import IntegrableSystems.Simplex.TGL2CharP.Triangular
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.RatCast
+public import IntegrableSystems.Simplex.TGL2CharP.Triangular
 
 /-!
 # Transporting rational witnesses of the triangular family to any characteristic
@@ -17,6 +19,8 @@ For the family `[[a, -(1 - a)], [0, d]] = [[a, a - 1], [0, d]]` (`γ = -1`):
 The transport goes through the subring of good rationals (`RatCast.lean`): the local equation
 is six polynomial identities and the guard is a polynomial, both with integer coefficients.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

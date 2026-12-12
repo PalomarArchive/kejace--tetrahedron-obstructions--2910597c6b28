@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.OP6HigherN.PeelOmega
-import IntegrableSystems.Simplex.YBSubquotient.FourSimplexInstance
+module
+
+public import IntegrableSystems.Simplex.OP6HigherN.PeelOmega
+public import IntegrableSystems.Simplex.YBSubquotient.FourSimplexInstance
 
 /-!
 # Coupled two-sided birational non-shared `N = 4` `S-GAUGE` counterexample
@@ -38,6 +40,8 @@ over **every field `K` with `(2 : K) ≠ 0` and `(3 : K) ≠ 0`**:
      and their embedded matrix tuples differ by a **nontrivial element `g ≠ 1` of the
      20-dimensional triangle torus `TGauge 4 K`**.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN.NonSharedCounterexample
 

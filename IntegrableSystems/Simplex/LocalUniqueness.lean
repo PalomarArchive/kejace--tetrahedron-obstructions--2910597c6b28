@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.RefactorizationPrinciple
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
-import Mathlib.Algebra.Group.End
+module
+
+public import IntegrableSystems.Simplex.RefactorizationPrinciple
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Unique local solutions and the tetrahedron equation (Track T, queue item T2; Novel)
@@ -16,6 +18,8 @@ Scope: the refutation covers the abstract-monoid reading only; the group reading
 `2 × 2` Lax-matrix reading `FolkloreClaimLax` stay open. A tetrahedron map is a simplex-ladder
 object, not a lattice equation, and nothing here is a statement about BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.LocalUniqueness
 

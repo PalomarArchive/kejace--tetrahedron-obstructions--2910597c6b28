@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.ABCorePathChart
+module
+
+public import IntegrableSystems.Simplex.TrackT.ABCorePathChart
 
 /-!
 # The actual selected A/B common core satisfies the tetrahedron equation
@@ -7,6 +9,8 @@ The eight original local block charts imply both the local refactorization
 identities and membership of the endpoints in the same injectivity chart.
 The middle block determinant and arbitrary first entries may vanish.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ABPlaneRefactorization
 

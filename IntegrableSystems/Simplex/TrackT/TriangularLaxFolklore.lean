@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # The literal Lax folklore claim for fixed-diagonal triangular families
@@ -9,6 +11,8 @@ the carrier to be subsingleton under the original global local-uniqueness hypoth
 On the nonsingular stratum that same hypothesis forces the labels to be injective.
 Six-factor uniqueness is then proved from actual matrix entries for this family.
 -/
+
+@[expose] public section
 
 noncomputable section
 

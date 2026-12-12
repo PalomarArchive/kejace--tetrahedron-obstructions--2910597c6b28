@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.CoordinatewiseGenericShapeA
+module
+
+public import IntegrableSystems.Simplex.CoordinatewiseGenericShapeA
 
 /-!
 # Translation by one: arbitrary shared 3×3 rational generators
@@ -48,6 +50,8 @@ non-shared and non-rational families, and nondegenerate generators with larger b
 covered. The pointwise bridge is in `GenericOtherShapesPointwise.lean`, the selected D map in
 `GenericOtherShapesSelectedD.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GenericOtherShapes
 

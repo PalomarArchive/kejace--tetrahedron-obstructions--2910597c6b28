@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharZero.Jets
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.Jets
 
 /-!
 # Integral finite jets of the two tetrahedron paths
@@ -16,6 +18,8 @@ are the left path on the faces `(0,1,2)`, `(0,3,4)`, `(1,3,5)`, `(2,4,5)`; steps
 found with FLINT over `ℚ`; every identity is checked here by `ring`, and no
 external calculation is used as a proof oracle.
 -/
+
+@[expose] public section
 
 noncomputable section
 

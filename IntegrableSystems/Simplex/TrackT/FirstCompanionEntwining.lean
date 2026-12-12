@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.EntwiningInverse
+module
+
+public import IntegrableSystems.Simplex.TrackT.EntwiningInverse
 
 /-!
 # A first companion suffices for one entwining tetrahedron equation
@@ -7,6 +9,8 @@ Reflecting the tetrahedron wiring exchanges the first and third local
 coordinates and reverses the four placements. This transports the proved
 third-companion theorem to source §4 `en1`, with only a total first companion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
 

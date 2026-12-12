@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodJetCertificate
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodJetCertificate
 
 /-!
 # An invertible shared 2×2 Lax counterexample
@@ -8,6 +10,8 @@ label coordinate. Their finite jets are transported from kernel-checked local
 residual certificates to the full formal-series map. The coefficient field is
 the fraction field of F5[[t]], and the original global local iff is retained.
 -/
+
+@[expose] public section
 
 noncomputable section
 

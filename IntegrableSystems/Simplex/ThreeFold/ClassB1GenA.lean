@@ -1,17 +1,21 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA1
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA2
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA3
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA4
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA5a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA5b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA6a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA6b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH1
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH2a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH2b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH3a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH3b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH4
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA1
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA2
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA3
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA4
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA5a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA5b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA6a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA6b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH1
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH2a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH2b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH3a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH3b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenAH4
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1GenA
 

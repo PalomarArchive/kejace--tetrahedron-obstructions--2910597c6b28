@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.OP3CharP.UniquePurelyInsep
-import IntegrableSystems.Simplex.TGL2BirCurveClass.Degree
-import IntegrableSystems.Simplex.TGL2BirCurveClass.BirationalForm
-import Mathlib.Algebra.Polynomial.Expand
+module
+
+public import IntegrableSystems.Simplex.OP3CharP.UniquePurelyInsep
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.Degree
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.BirationalForm
+public import Mathlib.Algebra.Polynomial.Expand
 
 /-!
 # Birational curve families in characteristic `p`: off-diagonal entries are Frobenius-linear
@@ -36,6 +38,8 @@ This file proves the exact positive-characteristic analogue:
 * `birationalClaim_hyp_frobenius_linear`: the exact form for the hypotheses of
   `TGL2Birational.BirationalClaim K 1`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP3CharP
 

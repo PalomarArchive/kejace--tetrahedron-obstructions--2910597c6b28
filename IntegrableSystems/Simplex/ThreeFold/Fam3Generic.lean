@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.ThreeFold.Fam3Family
-import IntegrableSystems.Simplex.TGL2Birational.Generic
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.Fam3Family
+public import IntegrableSystems.Simplex.TGL2Birational.Generic
 
 /-!
 # Family 3 (`a d = d + g c + e c d`, `b` free): generic birationality for all `g, e ≠ 0`
@@ -21,6 +23,8 @@ of `GaugeClass8.BQ`:
 * `invTestPoint g e = ((0, 0, e/2), (3e, 0, -g/e), (0, 0, 1/g))`, where `rguard` equals
   `81 e³ g⁵ / 8192`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.Fam3
 

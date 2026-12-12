@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
-import IntegrableSystems.Simplex.GaugeClass.ThreeFactor
-import IntegrableSystems.Simplex.NSimplex.YangBaxter
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+public import IntegrableSystems.Simplex.GaugeClass.ThreeFactor
+public import IntegrableSystems.Simplex.NSimplex.YangBaxter
 
 /-!
 # The Yang–Baxter subquotient criterion for the tetrahedron equation
@@ -35,6 +37,8 @@ and one-star recovery on slots `(2, 4, 5)` via `leftInputs R s 3`) is proved sym
 Both pointwise (one-state) and generic / polynomial forms (in the style of
 `GaugeClass3/GenericRigid.lean`) are provided over an arbitrary field `K`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.YBSubquotient
 

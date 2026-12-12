@@ -1,11 +1,15 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedVolume3
-import Mathlib.LinearAlgebra.LinearIndependent.Basic
-import Mathlib.LinearAlgebra.Quotient.Basic
-import Mathlib.Topology.Algebra.Module.FiniteDimension
-import Mathlib.Topology.Baire.CompleteMetrizable
-import Mathlib.Topology.Baire.Lemmas
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedVolume3
+public import Mathlib.LinearAlgebra.LinearIndependent.Basic
+public import Mathlib.LinearAlgebra.Quotient.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Baire.CompleteMetrizable
+public import Mathlib.Topology.Baire.Lemmas
 
 /-! Generic finite height assignments and independence of their supporting subsets. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped BigOperators
@@ -18,7 +22,7 @@ variable {I E : Type*} [AddCommGroup E] [Module ℝ E]
 abbrev DependentSubsets (v : I → E) :=
   {s : Finset I // ¬ LinearIndependent ℝ (fun i : s => v i)}
 
-private def relationCoefficients (v : I → E) (s : DependentSubsets v) : s.1 → ℝ :=
+def relationCoefficients (v : I → E) (s : DependentSubsets v) : s.1 → ℝ :=
   Classical.choose (Fintype.not_linearIndependent_iff.mp s.2)
 
 private theorem relation_sum_zero (v : I → E) (s : DependentSubsets v) :
@@ -29,7 +33,7 @@ private theorem relation_nonzero (v : I → E) (s : DependentSubsets v) :
     ∃ i : s.1, relationCoefficients v s i ≠ 0 :=
   (Classical.choose_spec (Fintype.not_linearIndependent_iff.mp s.2)).2
 
-private def relationHeightForm (v : I → E) (s : DependentSubsets v) : (I → ℝ) →ₗ[ℝ] ℝ :=
+def relationHeightForm (v : I → E) (s : DependentSubsets v) : (I → ℝ) →ₗ[ℝ] ℝ :=
   ∑ i : s.1, relationCoefficients v s i • (LinearMap.proj (i : I) : (I → ℝ) →ₗ[ℝ] ℝ)
 
 private theorem relationHeightForm_ne_zero (v : I → E) (s : DependentSubsets v) :

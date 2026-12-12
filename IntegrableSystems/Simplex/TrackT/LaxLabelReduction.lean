@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
 
 /-!+# Removing repeated labels from a shared matrix family
 
@@ -8,6 +10,8 @@ labels. No cancellation, invertibility, finiteness or surjectivity is assumed.
 This preserves the prescribed plane embeddings, unlike a passage to arbitrary
 six group-valued factors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.TGL2CharP.Certificates
-import IntegrableSystems.Simplex.TGL2CharP.TriC2
-import IntegrableSystems.Simplex.TGL2CharP.TriC3
-import IntegrableSystems.Simplex.TGL2CharP.BirC2
-import IntegrableSystems.Simplex.TGL2CharP.Finite
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.Certificates
+public import IntegrableSystems.Simplex.TGL2CharP.TriC2
+public import IntegrableSystems.Simplex.TGL2CharP.TriC3
+public import IntegrableSystems.Simplex.TGL2CharP.BirC2
+public import IntegrableSystems.Simplex.TGL2CharP.Finite
 
 /-!
 # T-GL2-ALG and T-GL2-BIR are false over every infinite field
@@ -39,6 +41,8 @@ Infinity of `K` is needed: over a finite field both claims hold vacuously (`Fini
 The hypersurface family in characteristics `2` and `3` is not treated in Lean; see the
 module docstring of `Hypersurface.lean` and `scripts/cas/tgl2_charp/`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

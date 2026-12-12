@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass8.DTGeneric
-import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.DTGeneric
+public import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
 
 /-!
 # The family `dT` fails the tetrahedron equation for generic `g`
@@ -22,6 +24,8 @@ joint space of `g` and states (`TGL2Algebraic.RationalLocal.nearAt_discrepancy`)
 The exact computation of `docs/conjectures/s-rigid-surface-theorem.md` (C) shows that every
 `g ≠ 0` works; the kernel statement leaves the finitely many roots of `c` open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.DT
 

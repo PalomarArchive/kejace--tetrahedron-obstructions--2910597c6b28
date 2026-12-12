@@ -1,6 +1,8 @@
-import IntegrableSystems.Algebra.FilterLinearSpan
-import IntegrableSystems.Algebra.IteratedCofinite
-import IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity
+module
+
+public import IntegrableSystems.Algebra.FilterLinearSpan
+public import IntegrableSystems.Algebra.IteratedCofinite
+public import IntegrableSystems.Simplex.CoordinatewiseMatrixRigidity
 
 /-!
 # Arbitrary local matrix generators on a generic domain
@@ -9,6 +11,8 @@ The local equation is separately linear in a finite packet of matrix values. A
 polynomial exceptional set can therefore be replaced by one cofinite Cartesian
 restriction, without any regularity assumption on the shared generator.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GenericDomainMatrixEquation
 

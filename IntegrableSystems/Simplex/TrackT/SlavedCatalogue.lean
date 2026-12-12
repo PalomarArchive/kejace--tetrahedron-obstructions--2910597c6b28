@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TrackT.SlavedFourth
-import IntegrableSystems.Simplex.TrackT.C2HirotaLocal
-import IntegrableSystems.Simplex.TrackT.C2SergeevLocal
-import IntegrableSystems.Simplex.TrackT.ElectricScalarOneLocal
+module
+
+public import IntegrableSystems.Simplex.TrackT.SlavedFourth
+public import IntegrableSystems.Simplex.TrackT.C2HirotaLocal
+public import IntegrableSystems.Simplex.TrackT.C2SergeevLocal
+public import IntegrableSystems.Simplex.TrackT.ElectricScalarOneLocal
 
 /-!
 # The seven historical 4-simplex maps under both readings of slaving
@@ -18,6 +20,8 @@ Each map has a shape-A local relation on the same chart (existing theorems, rest
 This is the finite catalogue only. It is not F-ORIGIN for all published maps, and full 4-simplex identities for these
 seven are not part of it.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SlavedCatalogue
 

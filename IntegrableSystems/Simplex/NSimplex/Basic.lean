@@ -1,8 +1,10 @@
-import Mathlib.Algebra.BigOperators.Group.List.Basic
-import Mathlib.Data.Fin.SuccPred
-import Mathlib.Data.List.OfFn
-import Mathlib.Data.Set.Function
-import Mathlib.Order.Fin.Basic
+module
+
+public import Mathlib.Algebra.BigOperators.Group.List.Basic
+public import Mathlib.Data.Fin.SuccPred
+public import Mathlib.Data.List.OfFn
+public import Mathlib.Data.Set.Function
+public import Mathlib.Order.Fin.Basic
 
 /-!
 # The functional N-simplex equation
@@ -25,6 +27,8 @@ Product data: a factor `L e : X → M` for each edge, in a monoid `M`. The local
 reverses the `N` star factors: the product of the inputs in decreasing order equals the product of
 the outputs in increasing order.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.NSimplex
 

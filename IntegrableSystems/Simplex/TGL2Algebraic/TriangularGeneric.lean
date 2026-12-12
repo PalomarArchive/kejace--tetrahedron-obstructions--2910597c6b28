@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.TriangularWitness
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.TriangularWitness
 
 /-!
 # The triangular family `[[a, a - 1], [0, d]]`: generic local uniqueness and a generic
@@ -18,6 +20,8 @@ characteristic zero, with `Generically` as in `Generic.lean`:
 The second statement follows from the single rational witness of `TriangularWitness.lean` by
 `RationalLocal.nearAt_discrepancy`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic
 

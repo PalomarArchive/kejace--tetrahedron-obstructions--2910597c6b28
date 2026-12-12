@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
-import IntegrableSystems.Simplex.ThreeFold.ClassB4Arb
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Arb
+module
+
+public import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
+public import IntegrableSystems.Simplex.ThreeFold.ClassB4Arb
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Arb
 
 /-!
 # Complete Inertness of Failing Birational `2 × 2` Bases Inside `ShapeA`
@@ -33,6 +35,8 @@ the `(2, 2)` scalar `e` in `ShapeA` to be **constant** (making the 4th slot stri
      (`tlrScale_transpose`, `tlrScale_conjJ`);
    - Unified birational-base inertness bridge (`shapeA_birational_base_forces_const_e`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN.ShapeABaseInertness
 

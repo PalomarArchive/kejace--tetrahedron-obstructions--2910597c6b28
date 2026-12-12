@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # Rigidity of globally solvable fixed-diagonal Lax families
@@ -8,6 +10,8 @@ With both fixed diagonal entries nonzero, global solvability of the literal loca
 forces every matrix into a single triangular orientation. Both off-diagonal labels may vary
 initially. The argument retains characteristic two and uses actual local output identities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

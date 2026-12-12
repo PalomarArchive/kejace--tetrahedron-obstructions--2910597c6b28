@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeFourSimplex.Claim
+module
+
+public import IntegrableSystems.Simplex.GaugeFourSimplex.Claim
 
 /-!
 # A coupled affine-linear `3 × 3` family at `N = 4`: unique local output and 4-label coupling
@@ -32,6 +34,8 @@ Main results (pointwise over every field `K`, coupling over every field of chara
 The generic 4-simplex discrepancy witness and refutation of the one-sided `N = 4` claim are in
 `CoupledOneSidedWitness.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.SGaugeN4.CoupledOneSided
 

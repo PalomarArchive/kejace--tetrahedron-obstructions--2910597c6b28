@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
-import IntegrableSystems.Simplex.TrackT.HirotaPositive
+module
+
+public import IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.HirotaPositive
 
 /-!
 # A nontrivial positive carrier for the singular reciprocal Lax family
@@ -8,6 +10,8 @@ The rational local output preserves strictly positive coordinates and has litera
 local uniqueness. Thus the singular constant-product implication has a nonvacuous total
 tetrahedron-map control, distinct from the triangular strata.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ReciprocalLaxPositive
 

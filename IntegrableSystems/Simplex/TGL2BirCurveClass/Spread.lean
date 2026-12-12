@@ -1,6 +1,8 @@
-import Mathlib.RingTheory.Spectrum.Prime.Chevalley
-import Mathlib.RingTheory.Nullstellensatz
-import Mathlib.RingTheory.Polynomial.Basic
+module
+
+public import Mathlib.RingTheory.Spectrum.Prime.Chevalley
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.RingTheory.Polynomial.Basic
 
 /-!
 # Spreading out solutions of a polynomial system over `K[y]`
@@ -21,6 +23,8 @@ a common zero of the specialized system.
 `not_forall_of_infinite`: the contrapositive used below. If the specialized system has no
 common zero at infinitely many `y₀`, then `J` contains a nonzero element of `K[y]`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveClass
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharP.Triangular
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.Triangular
 
 /-!
 # A curve witness for the family `[[a, γ (1 - a)], [0, d]]` in characteristic 3
@@ -11,6 +13,8 @@ coordinates in `𝔽_3[t]` and `γ = -1`. Every coordinate of every intermediate
 difference are shown nonzero by exhibiting an inverse. `exists_param`: over an infinite field
 such `t, v` exist.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSimpArgs false
 set_option linter.unusedTactic false

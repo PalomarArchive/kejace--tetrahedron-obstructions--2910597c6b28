@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.SClassDimTest.OneSidedRigid
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Steps
+module
+
+public import IntegrableSystems.Simplex.SClassDimTest.OneSidedRigid
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Steps
 
 /-!
 # The one-sided rigidity criterion in generic form
@@ -36,6 +38,8 @@ The theorems hold over every field. Dominance of the step maps is a hypothesis: 
 families of `TGL2BirCurveFinal` it is proved case by case (`TGL2BirCurveGeneric2.LowerLeft`,
 `TGL2BirCurveFinal.General.dominantSteps_pair`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLocal
-import Mathlib.LinearAlgebra.Matrix.Notation
-import Mathlib.Tactic.FinCases
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLocal
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.Tactic.FinCases
 
 /-!
 # The ordered Hirota local matrix refactorization
@@ -10,6 +12,8 @@ The source's multiplication order is retained over a division ring. This is
 three-factor uniqueness under the single sum guard, not six-factor uniqueness
 or the tetrahedron identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingLax
 

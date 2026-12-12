@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SelectedABSupplementedUnique
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedABSupplementedUnique
 
 /-!
 # A smaller supplemented A/B uniqueness chart and its boundary controls
@@ -7,6 +9,8 @@ Retain `ABRegular`, `det Y ≠ 0`, `x₁*y₁ ≠ 0`, and `z₅ ≠ 0`.
 The other coordinate nonzero assumptions of `ABUniqueChart` are unnecessary.
 The fourth input remains unrestricted, including its fifth coordinate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SelectedABReducedChart
 

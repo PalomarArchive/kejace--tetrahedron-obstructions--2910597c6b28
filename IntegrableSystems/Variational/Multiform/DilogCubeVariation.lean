@@ -1,4 +1,6 @@
-import IntegrableSystems.Variational.Multiform.DilogOppositePairVariation
+module
+
+public import IntegrableSystems.Variational.Multiform.DilogOppositePairVariation
 
 /-!
 # Actual eight-face action and rational corner tangents for the opposite-pair ansatz
@@ -7,6 +9,8 @@ The coefficient arrays are shared by opposite faces. Primitive anchors are
 allowed separately on each local branch. No branch constants or closure values
 are identified by these derivative theorems.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.DilogCubeVariation
 

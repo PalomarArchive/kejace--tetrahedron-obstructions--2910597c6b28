@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2Finite.FiniteField
-import IntegrableSystems.Simplex.TGL2Finite.TwoGroup
-import IntegrableSystems.Simplex.OP4FiniteFields.ZModTwo
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.FiniteField
+public import IntegrableSystems.Simplex.TGL2Finite.TwoGroup
+public import IntegrableSystems.Simplex.OP4FiniteFields.ZModTwo
 
 /-!
 # General structural obstructions for `T-GL2-FIN` and 2-group-unit fields
@@ -31,6 +33,8 @@ invertible `2 × 2` matrices satisfying the original all-input/all-output local 
      the original local iff (generalizing the failure of `TwistedTriangular` to arbitrary
      `b`-dependence and homomorphic diagonals).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP4FiniteFields
 

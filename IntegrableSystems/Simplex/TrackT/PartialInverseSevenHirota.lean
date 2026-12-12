@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.PartialEntwiningInverse
-import IntegrableSystems.Simplex.TrackT.PartialCompanionSevenHirota
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseSeven
+module
+
+public import IntegrableSystems.Simplex.TrackT.PartialEntwiningInverse
+public import IntegrableSystems.Simplex.TrackT.PartialCompanionSevenHirota
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseSeven
 
 /-!
 # Ordered Hirota inverse en7 at its common forward endpoint
@@ -10,6 +12,8 @@ bridge. It differs from scalar-opposite transport at an arbitrary input:
 both literal inverse paths start at the common forward endpoint and
 return to the original guarded state, with every actual inverse chart.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PartialInverseSevenHirota
 

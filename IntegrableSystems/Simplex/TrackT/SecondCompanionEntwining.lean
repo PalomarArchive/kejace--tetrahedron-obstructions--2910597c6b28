@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
 
 /-!
 # Mixed equations involving the second companion
@@ -7,6 +9,8 @@ The carrier is arbitrary. Source §4 `en3` uses only total second and
 third companions; reflection gives `en4` with first and second companions.
 All graph equivalences and inverses used in a statement are explicit.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SecondCompanionEntwining
 

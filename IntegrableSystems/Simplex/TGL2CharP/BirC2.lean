@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharP.Birational
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.Birational
 
 /-!
 # A curve witness for the family `[[b + c, b], [c, d]]` in characteristic 2
@@ -11,6 +13,8 @@ coordinates in `𝔽_2[t]`. Every coordinate of every intermediate state is a po
 difference are shown nonzero by exhibiting an inverse. `exists_param`: over an infinite field
 such `t, v` exist.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSimpArgs false
 set_option linter.unusedTactic false

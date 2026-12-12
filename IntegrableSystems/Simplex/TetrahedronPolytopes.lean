@@ -1,22 +1,24 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CharacterMixedVolume
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Candidates
-import IntegrableSystems.Simplex.TetrahedronPolytopes.D0Enumeration
-import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Enumeration
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SmallLatticeSupport
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Normalization
-import IntegrableSystems.Simplex.TetrahedronPolytopes.GeneratorReduction
-import IntegrableSystems.Simplex.TetrahedronPolytopes.RankDeficiency
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SimplexVolume
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CandidateReduction
-import IntegrableSystems.Simplex.TetrahedronPolytopes.FibreGeometry
-import IntegrableSystems.Simplex.TetrahedronPolytopes.PolytopeGeometry
-import IntegrableSystems.Simplex.TetrahedronPolytopes.NamedPolytopes
-import IntegrableSystems.Simplex.TetrahedronPolytopes.ParallelPlane
-import IntegrableSystems.Simplex.TetrahedronPolytopes.GenericLifting
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SubdivisionVolume
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SupportReduction
-import IntegrableSystems.Simplex.TetrahedronPolytopes.FiniteClassification
-import IntegrableSystems.Simplex.TetrahedronPolytopes.FineCellVolume
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CharacterMixedVolume
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Candidates
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.D0Enumeration
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Enumeration
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SmallLatticeSupport
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Normalization
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.GeneratorReduction
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.RankDeficiency
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SimplexVolume
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CandidateReduction
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.FibreGeometry
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.PolytopeGeometry
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.NamedPolytopes
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.ParallelPlane
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.GenericLifting
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SubdivisionVolume
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SupportReduction
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.FiniteClassification
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.FineCellVolume
 
 /-!
 # Complete Newton-polytope classifications for d0 and b0
@@ -37,6 +39,8 @@ All four kinds of checked finite certificates have proved geometric soundness.
 Both final iff theorems assume only that their real set is a lattice polytope;
 affine dimension and the two unit conditions appear on the left of the iff.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

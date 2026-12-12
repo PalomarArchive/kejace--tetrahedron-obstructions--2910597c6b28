@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import IntegrableSystems.Simplex.TrackT.LaxOutputSeparation
+public import Mathlib.Tactic
 
 /-!
 # Literal local equations for one varying diagonal entry
@@ -8,6 +10,8 @@ import Mathlib.Tactic
 The family is `[[a(x),b],[c,d]]`, with the three displayed constants fixed. The local
 equations retain all singular parameter strata and the original folklore orientation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.VaryingDiagonalLaxLocal
 

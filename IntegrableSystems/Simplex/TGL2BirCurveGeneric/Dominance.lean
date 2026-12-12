@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Generic
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Generic
 
 /-!
 # Dominant maps of affine spaces and generic properties
@@ -21,6 +23,8 @@ back to sets that contain nonempty principal open sets. This file makes that not
 * `generically_comp_injective`: generic properties pull back along an injective renaming of
   the coordinates.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric
 

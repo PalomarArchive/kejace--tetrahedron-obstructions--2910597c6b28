@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.FourSimplexFaces
-import IntegrableSystems.Simplex.FourSimplexRefactorization
-import IntegrableSystems.Simplex.FourSimplexHirota
-import IntegrableSystems.Geometry.Problem
+module
+
+public import IntegrableSystems.Simplex.FourSimplexFaces
+public import IntegrableSystems.Simplex.FourSimplexRefactorization
+public import IntegrableSystems.Simplex.FourSimplexHirota
+public import IntegrableSystems.Geometry.Problem
 
 /-!
 # Parameterized completion families for three-face fields
@@ -15,6 +17,8 @@ The refactorization corollary supplies a conditional construction of this face
 problem. It does not assert a concrete ten-factor model or single-field local
 solvability.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.FourSimplex.Faces
 

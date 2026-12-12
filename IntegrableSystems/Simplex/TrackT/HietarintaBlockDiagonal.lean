@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HietarintaSlaved
+module
+
+public import IntegrableSystems.Simplex.TrackT.HietarintaSlaved
 
 /-!
 # A faithful singular shape-A realization of Hietarinta's affine family
@@ -8,6 +10,8 @@ equation is exactly `v*w=y*z`, which the published affine family satisfies on
 the whole space. Existence with a faithful generator is distinct from raw local
 uniqueness: the relation leaves the first and fourth outputs unrestricted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HietarintaBlockDiagonal
 

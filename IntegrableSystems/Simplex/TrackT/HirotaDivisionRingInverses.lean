@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingGraphs
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingGraphs
 
 /-!
 # Ordered Hirota inverse pairs on division-ring charts
@@ -8,6 +10,8 @@ This proves the displayed inverse maps preserve their explicit charts and
 undo their corresponding maps in both orders. Exact inverse partial graph
 equivalences retain the domain clauses. No map is identified with its inverse.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverses
 

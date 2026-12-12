@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.HirotaInverseEquations
-import IntegrableSystems.Simplex.TrackT.HirotaGuardCharacterization
-import IntegrableSystems.Simplex.TrackT.HirotaSevenGuardCharacterization
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaInverseEquations
+public import IntegrableSystems.Simplex.TrackT.HirotaGuardCharacterization
+public import IntegrableSystems.Simplex.TrackT.HirotaSevenGuardCharacterization
 
 /-!
 # Literal inverse Hirota equations on their actual call charts
@@ -9,6 +11,8 @@ These final field-specialized wrappers combine the exact seed-guard
 characterizations with the already proved inverse prefix/chart transport.
 They use only the eight actual local-call charts of each inverse equation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaInverseActualDomains
 

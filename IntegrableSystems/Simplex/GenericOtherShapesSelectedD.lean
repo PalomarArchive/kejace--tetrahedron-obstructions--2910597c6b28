@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.SelectedDGenericShapeA
+module
+
+public import IntegrableSystems.Simplex.SelectedDGenericShapeA
 
 /-!
 # The selected D map and the 3×3 shapes B, C and D
@@ -25,6 +27,8 @@ at a generic input (`SelectedDGenericShapeA.Generic`), and `k` is any field.
 Scope. One shared generator of the stated shape with rational dependence on the label, and the
 prescribed embeddings. The pointwise bridges are in `GenericOtherShapesPointwise.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GenericOtherShapes.SelectedD
 

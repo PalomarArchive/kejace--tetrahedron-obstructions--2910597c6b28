@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirSurface2.CharPClaim
+module
+
+public import IntegrableSystems.Simplex.TGL2BirSurface2.CharPClaim
 
 /-!
 # A curve witness for the family `[[p, p - q], [q, 0]]` in characteristic 2
@@ -25,6 +27,8 @@ eigenvector), so here it is a witness for `BirationalClaim` only, not for the of
 The witness was found by `scripts/cas/tgl2_bir_surface2/curve_size2.py 2 2 30000 4 '0|1;0|1;1|0,1' 14`
 (smallest generated text among the candidates, `cas-data/quick-open/chartwo/`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSimpArgs false
 set_option linter.unusedTactic false

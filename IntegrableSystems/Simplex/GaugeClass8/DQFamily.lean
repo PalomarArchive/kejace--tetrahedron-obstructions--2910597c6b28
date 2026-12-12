@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # The hyperplane family `dQ`: `a (1 + e c) = c (1 + g b)` inside `{d = 0}`
@@ -34,6 +36,8 @@ Main results, for every field `K` and all `g ≠ 0`, `e ≠ 0`:
 * `inverse_local_iff`: for every output in `InvDomain g e`, a candidate input solves the local
   equation if and only if it equals `invMap g e` of the output.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.DQ
 

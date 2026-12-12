@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.FourSimplex
-import IntegrableSystems.Simplex.RefactorizationPrinciple
-import IntegrableSystems.Simplex.TGL2Algebraic.Generic
+module
+
+public import IntegrableSystems.Simplex.FourSimplex
+public import IntegrableSystems.Simplex.RefactorizationPrinciple
+public import IntegrableSystems.Simplex.TGL2Algebraic.Generic
 
 /-!
 # Suspending a tetrahedron-type map to a 4-simplex-type map
@@ -25,6 +27,8 @@ appears as a fourth input.
 
 Nothing here depends on a matrix family.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeFourSimplex
 

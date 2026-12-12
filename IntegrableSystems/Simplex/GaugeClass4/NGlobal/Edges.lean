@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass3.NGauge.Torus
-import IntegrableSystems.Simplex.GaugeClass4.NGlobal.Chain
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.NGauge.Torus
+public import IntegrableSystems.Simplex.GaugeClass4.NGlobal.Chain
 
 /-!
 # The chain lemma for the N-simplex product, every `N`
@@ -21,6 +23,8 @@ the region `OmegaN` (`chainLemma_allEdges`): every factor supported and invertib
 triangle `t` the diagonal entries at `t` of the factors of `t.ac` and `t.bc` and of their inverses
 are nonzero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass4.NGlobal
 

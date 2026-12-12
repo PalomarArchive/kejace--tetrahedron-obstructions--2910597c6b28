@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirSurface2.Generic
+module
+
+public import IntegrableSystems.Simplex.TGL2BirSurface2.Generic
 
 /-!
 # The birational surface family `[[p, p - q], [q, 0]]` fails the tetrahedron equation
@@ -22,6 +24,8 @@ Every intermediate state is stated and checked by exact arithmetic in the kernel
 (`norm_num`). The witness was found by an exact rational search
 (`scripts/cas/tgl2_bir_surface2/witness_Jm.py`), which is discovery data only.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirSurface2
 

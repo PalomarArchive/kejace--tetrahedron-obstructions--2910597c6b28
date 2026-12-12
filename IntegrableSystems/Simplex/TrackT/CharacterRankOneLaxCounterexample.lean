@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.FiniteRankOneLaxCounterexample
-import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
+module
+
+public import IntegrableSystems.Simplex.TrackT.FiniteRankOneLaxCounterexample
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # The rank-one Lax counterexample over character-valued fields
@@ -9,6 +11,8 @@ An injective additive character of `ZMod 7` realizes its exact local relation
 over any commutative ring. The standard complex character therefore gives a
 characteristic-zero counterexample to the literal original Lax implication.
 -/
+
+@[expose] public section
 
 noncomputable section
 

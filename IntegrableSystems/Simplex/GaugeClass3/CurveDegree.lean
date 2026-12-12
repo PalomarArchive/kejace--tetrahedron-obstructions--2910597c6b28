@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirCurveFinal.Main
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveFinal.Main
 
 /-!
 # Birational curve families: the diagonal entries have degree at most one
@@ -28,6 +30,8 @@ that the given map `R` produces a solution at a generic input (`hE`); uniqueness
 The symmetric bounds (`deg d ≤ 1`, resp. `deg a ≤ 1` when `d = 0`) follow from the symmetry
 `a ↔ d` of the local equation (`CurveSymm.lean`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3
 

@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.TrackT.SingularLaxSupport
-import IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
-import IntegrableSystems.Simplex.TrackT.TriangularLaxFolklore
-import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
-import Mathlib.Data.ZMod.Basic
+module
+
+public import IntegrableSystems.Simplex.TrackT.SingularLaxSupport
+public import IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.TriangularLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
+public import Mathlib.Data.ZMod.Basic
 
 /-!
 # Unrestricted single-zero diagonal Lax families in positive characteristic
@@ -11,6 +13,8 @@ The original global local iff forces the carrier to be a subsingleton whenever e
 one fixed diagonal vanishes over a field of positive characteristic. Both off-diagonal
 labels are arbitrary; in particular no constant-product hypothesis is imposed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SingularLaxPositiveCharacteristic
 

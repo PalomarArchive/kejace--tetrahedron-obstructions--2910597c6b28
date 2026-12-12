@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.SergeevAlpha
-import IntegrableSystems.Simplex.TrackT.RemainingCompanionEquations
+module
+
+public import IntegrableSystems.Simplex.TrackT.SergeevAlpha
+public import IntegrableSystems.Simplex.TrackT.RemainingCompanionEquations
 
 /-!
 # Exact total companion availability for Sergeev's triangular alpha family
@@ -11,6 +13,8 @@ total companions exist for every parameter; the second companion and a
 total inverse require exactly a unit parameter, with the source inverse
 written using the inverse of an explicitly supplied unit.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SergeevAlphaCompanions
 

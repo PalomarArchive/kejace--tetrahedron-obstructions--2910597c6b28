@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronABReduction
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronABReduction
 
 /-!
 # An exact rational chart for the raw shape-A core correspondence
@@ -7,6 +9,8 @@ The nine core equations come from Chirkov–Konstantinou-Rizos, arXiv:2403.17070
 §4.2. The chart below concerns the unsupplemented correspondence. It does not
 assert a decomposition of exceptional input fibres or an irreducibility theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RawACoreParametrization
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.LowerTriangular
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.GenericStar
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.LowerTriangular
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.GenericStar
 
 /-!
 # Generic T-GL2-BIR for curve families whose lower-left entry is a coordinate
@@ -36,6 +38,8 @@ Scope. The degree of `c` is exactly one; `a ≡ 0`, `d ≡ 0`, and `deg c ≠ 1`
 Generic existence of inputs is a real hypothesis: for `t · [[α, 0], [1, δ]]` the formula of
 step 1 gives `u = w` and the step maps are not dominant (that family has no generic solutions).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric2
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.FourSimplexHirotaFaces
-import Mathlib.RingTheory.AlgebraicIndependent.Basic
-import Mathlib.RingTheory.Localization.FractionRing
+module
+
+public import IntegrableSystems.Simplex.FourSimplexHirotaFaces
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
+public import Mathlib.RingTheory.Localization.FractionRing
 
 /-!
 # Generic-point obstruction to single-pair completion for the Hirota four-simplex map
@@ -17,6 +19,8 @@ single-pair completion from seven prescribed pairs, not the proved block
 completion from four inputs. The explicit rational-function example is a generic
 point, not a claim here about Zariski topology or arbitrary lattice reconstructions.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.FourSimplex.Hirota.Obstruction
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.SlavedFourth
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
+module
+
+public import IntegrableSystems.Simplex.TrackT.SlavedFourth
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
 
 /-!
 # A published affine four-simplex family with a strongly slaved fourth factor
@@ -12,6 +14,8 @@ nontrivial commutative ring. The domain is the whole space.
 This is a published example outside the seven-map catalogue of arXiv:2303.13333.
 A faithful shape-A local realization is checked separately in `HietarintaBlockDiagonal.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HietarintaSlaved
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronTauObligation
-import Mathlib.Tactic.CasesM
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronTauObligation
+public import Mathlib.Tactic.CasesM
 
 /-!
 # Polynomial chart facts for the selected C composition
@@ -8,6 +10,8 @@ The six named polynomial pivots and eleven coordinate units are derived from
 both actual paths of the selected C map in arXiv:2403.17070, Proposition 4.5.
 These facts are used in the separate proof of the charted 4-simplex identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass8.BSGeneric
-import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.BSGeneric
+public import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
 
 /-!
 # The family `bS` fails the tetrahedron equation for generic `g`
@@ -22,6 +24,8 @@ discrepancy holds at a generic point of the joint space of `g` and states
 The exact computation of `docs/conjectures/s-rigid-surface-theorem.md` (C) shows that every
 `g ≠ 0` works; the kernel statement leaves the finitely many roots of `c` open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.BS
 

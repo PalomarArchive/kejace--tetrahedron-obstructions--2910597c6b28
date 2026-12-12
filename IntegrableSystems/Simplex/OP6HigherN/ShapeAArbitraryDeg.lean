@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
-import Mathlib.Algebra.Polynomial.Derivative
-import Mathlib.Algebra.Polynomial.FieldDivision
+module
+
+public import IntegrableSystems.Simplex.SGaugeN4.ShapeAStructure
+public import Mathlib.Algebra.Polynomial.Derivative
+public import Mathlib.Algebra.Polynomial.FieldDivision
 
 /-!
 # Arbitrary-degree polynomial no-go theorems in `ShapeA` at `N = 4`
@@ -41,6 +43,8 @@ algebraically closed field `K` of characteristic zero:
    - Non-constant `f` fails uniqueness via `exists_two_roots_sub_smul` applied to the reduced
      determinant equation `f(det(y) det(z) / λ) · f(f(det(y)) det(t) / f(λ)) = f(det(z)) f(det(t))`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN.ShapeAArbitraryDeg
 

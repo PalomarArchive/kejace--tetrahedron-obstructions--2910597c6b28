@@ -1,9 +1,11 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Normalization
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SmallLatticeSupport
-import IntegrableSystems.Simplex.TetrahedronPolytopes.D0Enumeration
-import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Enumeration
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LevelGeometry
-import IntegrableSystems.Simplex.TetrahedronPolytopes.GeneratorReduction
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Normalization
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SmallLatticeSupport
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.D0Enumeration
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Enumeration
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LevelGeometry
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.GeneratorReduction
 
 /-!
 # From two-level signed differences to the checked candidate lists
@@ -12,6 +14,8 @@ The geometric hypotheses are explicit: the triangle-level property and the
 signed-generator condition on differences between distinct levels. This file
 proves the remaining finite-set and translation argument.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

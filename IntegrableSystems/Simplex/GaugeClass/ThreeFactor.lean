@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # Three-factor fibres of the local Yang–Baxter product are torus orbits
@@ -24,6 +26,8 @@ gauge used by Kashaev–Korepanov–Sergeev (solv-int/9801015, §2.1).
 `localEquation_outputs_gauge` applies this to the output side of the original local equation
 of a shared family: any two outputs of the same input differ by the torus.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass
 

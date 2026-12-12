@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirCurveFinal.General
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveFinal.General
 
 /-!
 # Generic T-GL2-BIR for curve families with a vanishing diagonal entry and a coordinate entry
@@ -27,6 +29,8 @@ Main results (over every infinite field):
 * `zeroCorner_upperRight`: the same with `A 0 1 = b₁ X + b₀`, `b₁ ≠ 0`, by transposition and
   `tetrahedron_of_inverse_two_sided`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveFinal
 

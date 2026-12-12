@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.ABPlaneRefactorization
+module
+
+public import IntegrableSystems.Simplex.TrackT.ABPlaneRefactorization
 
 /-!
 # The actual A/B core paths lie in the normalized factorization chart
@@ -7,6 +9,8 @@ The local core retains its original two determinant pivots and common denominato
 The middle determinant, corresponding to plane14 in the six-factor problem,
 is not assumed nonzero. This file supplies endpoint chart facts, not injectivity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ABPlaneRefactorization
 

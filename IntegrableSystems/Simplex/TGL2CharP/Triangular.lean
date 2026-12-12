@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2CharP.Basic
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.Basic
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The triangular family `[[a, γ (1 - a)], [0, d]]` over an arbitrary field: one witness suffices
@@ -17,6 +19,8 @@ witness is a hypothesis:
 No assumption on the characteristic is made. The witness files of this directory supply such
 states in every characteristic.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

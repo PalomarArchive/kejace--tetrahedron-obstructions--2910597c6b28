@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
 
 /-!
 # Label families inside a coordinate hyperplane: a scaling symmetry and cone non-rigidity
@@ -20,6 +22,8 @@ birational hyperplane families of the classification are cones.
 
 All statements hold over every field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7
 

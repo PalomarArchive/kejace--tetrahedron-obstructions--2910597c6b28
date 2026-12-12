@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.FourSimplex
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import IntegrableSystems.Simplex.FourSimplex
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # A published Hirota-type 4-simplex map
@@ -13,6 +15,8 @@ input pairs, so this is not the trivial extension that leaves the fourth input f
 
 All statements concern the functional map identity, not scalar cube consistency.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.FourSimplex.Hirota
 

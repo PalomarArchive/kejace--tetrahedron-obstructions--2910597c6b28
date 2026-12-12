@@ -1,9 +1,11 @@
-import IntegrableSystems.Simplex.TrackT.FormalSeriesFixedPoint
-import IntegrableSystems.Simplex.TrackT.InvertibleLax
-import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.Algebra.CharP.Algebra
-import Mathlib.RingTheory.Localization.FractionRing
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalSeriesFixedPoint
+public import IntegrableSystems.Simplex.TrackT.InvertibleLax
+public import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Algebra.CharP.Algebra
+public import Mathlib.RingTheory.Localization.FractionRing
 
 /-!
 # Formal local refactorization near the identity
@@ -13,6 +15,8 @@ The three-parameter block is `[[1+t*a,t*b],[t*c,1+2*t*a]]` over
 coefficient contraction constructs the unique local output on the whole
 formal neighborhood. Tetrahedron consistency is a separate question.
 -/
+
+@[expose] public section
 
 noncomputable section
 

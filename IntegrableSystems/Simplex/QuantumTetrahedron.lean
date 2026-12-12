@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.RefactorizationPrinciple
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Tactic.LinearCombination
+module
+
+public import IntegrableSystems.Simplex.RefactorizationPrinciple
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Tactic.LinearCombination
 
 /-!
 # Cocycle twists: from set-theoretic to linear tetrahedron solutions
@@ -31,6 +33,8 @@ state `s` to `φ (s_i, s_j, s_l)` times the basis vector of the updated state.
 Over every commutative ring and every set `X`; the source's finiteness of `X` and its field are not
 needed. The tensor-product reading and nontrivial cocycles of particular maps are not formalised.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuantumTetrahedron
 

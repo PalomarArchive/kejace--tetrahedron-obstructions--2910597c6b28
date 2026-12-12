@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass8.DQFamily
-import IntegrableSystems.Simplex.TGL2BirSurface.Generic
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.DQFamily
+public import IntegrableSystems.Simplex.TGL2BirSurface.Generic
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The family `dQ`: generic uniqueness in both directions and rational dependence
@@ -19,6 +21,8 @@ The guards are nonzero polynomials for all `g ≠ 0`, `e ≠ 0`: at the test poi
 `b = -1/g`, `c = -1/e` of the surface) their values are `-e⁹ g²` and `-e⁶ g⁹` (checked by
 `scripts/cas/gauge_class8/testpt_dq.py check`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.DQ
 

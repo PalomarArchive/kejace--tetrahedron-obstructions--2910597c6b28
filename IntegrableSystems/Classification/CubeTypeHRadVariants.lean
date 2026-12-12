@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeUniqueSolve
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import IntegrableSystems.Classification.CubeTypeUniqueSolve
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # S3.H-rad: candidate predicates for multivalued cube equations
@@ -26,6 +28,8 @@ Scope: statements concern the project's forward test on the 4-cube only (four lo
 solved, four upper faces compared). No variant is classified. Not O2, no BHCC result. The charge
 pencil is a reducible product of two consistent equations, so it is no new irreducible class.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

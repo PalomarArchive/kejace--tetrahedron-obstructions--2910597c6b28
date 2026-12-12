@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass2.OmegaProduct
+module
+
+public import IntegrableSystems.Simplex.GaugeClass2.OmegaProduct
 
 /-!
 # Partial gauge lemmas on the vertex stars
@@ -24,6 +26,8 @@ relation holds (`gaugeLemma_full`); off `Omega6` the partial ones still do.
 
 `GaugeLemma C Rel` packages "on invertible tuples with `C s`, equal products imply `Rel s s'`".
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass2
 

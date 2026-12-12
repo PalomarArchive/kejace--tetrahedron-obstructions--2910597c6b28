@@ -1,5 +1,7 @@
-import IntegrableSystems.Cube.CountingCompletion
-import IntegrableSystems.Simplex.MailletNijhoffCounting
+module
+
+public import IntegrableSystems.Cube.CountingCompletion
+public import IntegrableSystems.Simplex.MailletNijhoffCounting
 
 /-!
 # From the source indicator identity to canonical cube completion
@@ -15,6 +17,8 @@ relations, together with unrestricted local unique solvability, implies the cano
 twenty-six-input four-dimensional consistency theorem. General statistical weights
 and operator identities do not supply these hypotheses automatically.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.MailletNijhoffCubeBridge
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.VaryingDiagonalLaxLocal
-import IntegrableSystems.Simplex.TrackT.HirotaPositive
-import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
+module
+
+public import IntegrableSystems.Simplex.TrackT.VaryingDiagonalLaxLocal
+public import IntegrableSystems.Simplex.TrackT.HirotaPositive
+public import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
 
 /-!
 # The literal Lax implication for one varying diagonal entry
@@ -9,6 +11,8 @@ Every fixed choice of the other three entries is retained. The only potentially
 nontrivial slice is the Hirota family, where original solvability supplies every actual
 path chart and original uniqueness separates carrier labels at the final outputs.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.VaryingDiagonalLaxFolklore
 

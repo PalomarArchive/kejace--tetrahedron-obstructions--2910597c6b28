@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.QuantumTetrahedron
-import IntegrableSystems.Simplex.TGL2Finite.FiniteField
+module
+
+public import IntegrableSystems.Simplex.QuantumTetrahedron
+public import IntegrableSystems.Simplex.TGL2Finite.FiniteField
 
 /-!
 # Linearization, RLL equivalence, and quantum tetrahedron counterexamples (`prop:linearization`)
@@ -35,6 +37,8 @@ Formalizes Proposition `prop:linearization` of `docs/paper/tetrahedron-refactori
    Instantiates `prop:linearization` on the 12-matrix upper-triangular `F₄` family of
    `TGL2Finite.exists_twelve_matrices_galoisField_four` (and any field containing `F₄`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronLinearization
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.DualNumberConsistency
-import IntegrableSystems.Variational.Multiform.DilogFacePolynomials
+module
+
+public import IntegrableSystems.Simplex.TrackT.DualNumberConsistency
+public import IntegrableSystems.Variational.Multiform.DilogFacePolynomials
 
 /-!
 # Exact scalar tangent completion for the eight BKP faces of a four-cube
@@ -12,6 +14,8 @@ singletons vanish, the pure top variation is an additional solution of the linea
 This is a concrete instance of the original potential tangent-completion obligation. It does
 not assert global potential reconstruction or a lifting theorem for arbitrary scalar systems.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
-import IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxFolklore
+module
+
+public import IntegrableSystems.Simplex.TrackT.ReciprocalLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxFolklore
 
 /-!
 # All fixed diagonals for the constant nonzero off-diagonal product family
@@ -9,6 +11,8 @@ solvability provides enough product labels to turn that ambiguity into carrier c
 Together with the two single-zero orientations and the regular diagonal theorem, this
 settles the literal Lax implication for every fixed-diagonal constant-product family.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ConstantProductLaxFolklore
 

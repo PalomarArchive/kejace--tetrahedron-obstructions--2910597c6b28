@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
 
 /-!
 # Projective rigidity, endpoint-slot scalars, and equivalence of `PGL₂`-TE and `GL₂`-TE
@@ -26,6 +28,8 @@ This file proves three structural theorems over every field `K`:
    `projLeftRigidAt_classB4`):** every cone `F₁(bc/ad) a + F₂(bc/ad) b + F₃(bc/ad) c = 0` is
    projectively right- and left-rigid at every point with `a, b, c, d, F₂(ρ), F₃(ρ) ≠ 0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold
 

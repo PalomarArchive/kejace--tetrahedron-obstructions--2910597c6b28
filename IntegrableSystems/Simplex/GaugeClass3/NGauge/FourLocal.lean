@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
 
 /-!
 # The local gauge lemma at N = 4: four-factor products of `3 × 3` blocks
@@ -38,6 +40,8 @@ conditions of `Omega4` are sufficient, not shown to be sharp: the Jacobian of `p
 rank `30` (fibre dimension `6`) at sample points violating any one of them
 (`scripts/cas/gauge_class3/ngauge_torus_dims.py`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3.NGauge
 

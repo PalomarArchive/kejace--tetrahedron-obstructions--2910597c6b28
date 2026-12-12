@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The local maps of the T-GL2-ALG counterexamples are not birational
@@ -24,6 +26,8 @@ Not formalized here (exact Jacobian computation, evidence only): the generic fib
 map are curves, and its image is exactly a hypersurface (dimension 8 in `X³ = K⁹`, and 5 in
 `X³ = K⁶` for the triangular family).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic
 

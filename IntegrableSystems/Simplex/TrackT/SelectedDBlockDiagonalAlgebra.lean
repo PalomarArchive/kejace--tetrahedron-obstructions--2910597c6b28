@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
 
 /-!
 # Scalar constraints for the three-label shape-A obstruction
@@ -7,6 +9,8 @@ These are the literal shape-A correspondences for the finite restriction of
 the selected D map. All arguments take place over an arbitrary coefficient
 field; neither a matrix unit nor a characteristic restriction is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SelectedDBlockDiagonal
 

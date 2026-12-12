@@ -1,4 +1,8 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Staged
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Staged
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1GenDH6b
 

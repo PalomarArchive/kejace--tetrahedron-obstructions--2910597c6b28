@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GenericDomainMatrixEquation
+module
+
+public import IntegrableSystems.Simplex.GenericDomainMatrixEquation
 
 /-!
 # Two-step rigidity on cofinite local domains
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.GenericDomainMatrixEquation
 The full-chart rigidity argument survives finite exceptional sets. The resulting
 matrix equality holds cofinitely, retaining arbitrary entries and singular branches.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.CoordinatewiseMatrixCofinite
 

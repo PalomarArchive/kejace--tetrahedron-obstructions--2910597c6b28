@@ -1,5 +1,7 @@
-import IntegrableSystems.Polygon.PentagonTetrahedron
-import IntegrableSystems.Simplex.FourSimplex
+module
+
+public import IntegrableSystems.Polygon.PentagonTetrahedron
+public import IntegrableSystems.Simplex.FourSimplex
 
 /-!
 # Pair separation in the Kashaev–Sergeev four-factor construction
@@ -11,6 +13,8 @@ Pair separation is not identified with the distinct C2 slaved-fourth-factor cond
 The four-simplex identity is proved under explicit pentagon/dual/mixed hypotheses.
 No scalar 5-cube consistency is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Polygon.LayeredFourSimplex
 

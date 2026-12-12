@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # A three-parameter family of full 2×2 blocks with generically unique local solutions
@@ -30,6 +32,8 @@ Main results, for every field `K` and every `γ`:
 
 The tetrahedron equation for `γ = -1` is treated in `HypersurfaceWitness.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic.Hypersurface
 

@@ -1,10 +1,12 @@
-import IntegrableSystems.Simplex.GaugeClass8.DTAllG
-import IntegrableSystems.Simplex.GaugeClass8.DMTAllG
-import IntegrableSystems.Simplex.GaugeClass8.BSAllG
-import IntegrableSystems.Simplex.GaugeClass8.BRAllG
-import IntegrableSystems.Simplex.GaugeClass8.DQAllG
-import IntegrableSystems.Simplex.GaugeClass8.BQAllG
-import IntegrableSystems.Simplex.GaugeClass7.TriCounterexample
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.DTAllG
+public import IntegrableSystems.Simplex.GaugeClass8.DMTAllG
+public import IntegrableSystems.Simplex.GaugeClass8.BSAllG
+public import IntegrableSystems.Simplex.GaugeClass8.BRAllG
+public import IntegrableSystems.Simplex.GaugeClass8.DQAllG
+public import IntegrableSystems.Simplex.GaugeClass8.BQAllG
+public import IntegrableSystems.Simplex.GaugeClass7.TriCounterexample
 
 /-!
 # The six hyperplane families: birationality and the tetrahedron equation
@@ -34,6 +36,8 @@ chart of its surface (label variety `𝔸²`):
 theorem (paper) and the polytope classification (paper), it gives the surface classification of
 `docs/conjectures/s-rigid-surface-theorem.md`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8
 

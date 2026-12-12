@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.RationalJetAlgebra
-import IntegrableSystems.Simplex.TrackT.FiniteFieldRationalTangentCriterion
+module
+
+public import IntegrableSystems.Simplex.TrackT.RationalJetAlgebra
+public import IntegrableSystems.Simplex.TrackT.FiniteFieldRationalTangentCriterion
 
 /-!
 # All finite-order rational tetrahedron jets on the original background chart
@@ -9,6 +11,8 @@ and truncates at every call. Finite-prefix compatibility proves that these genui
 paths are projections of the formal-series paths. Every original local denominator is
 a unit exactly on the unchanged scalar background chart; all higher coefficients are free.
 -/
+
+@[expose] public section
 
 noncomputable section
 

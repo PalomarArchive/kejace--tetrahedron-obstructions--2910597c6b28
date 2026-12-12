@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SelectedCPathDenominators
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedCPathDenominators
 
 /-!
 # The selected C map satisfies the charted 4-simplex equation
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.TrackT.SelectedCPathDenominators
 Primary source: Chirkov–Konstantinou-Rizos, arXiv:2403.17070, Proposition 4.5.
 The proof uses the ten actual local charts and all forty scalar input coordinates.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

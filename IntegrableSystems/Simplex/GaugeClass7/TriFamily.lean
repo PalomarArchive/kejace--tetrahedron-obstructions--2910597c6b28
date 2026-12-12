@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import Mathlib.Tactic
 
 /-!
 # The lower-triangular surface `X_g`: an explicit birational local map
@@ -26,6 +28,8 @@ entry maps have explicit rational inverses:
 Every statement holds over every field and for every `g`; the guards contain the factors `g` and
 `1 + g`, so the domains are empty for `g = 0` and the inverse domain is empty for `g = -1`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7.Tri
 

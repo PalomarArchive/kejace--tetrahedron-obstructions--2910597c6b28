@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.PartialCompanionSeven
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingCompanionSeven
+module
+
+public import IntegrableSystems.Simplex.TrackT.PartialCompanionSeven
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingCompanionSeven
 
 /-!
 # Ordered Hirota control for generic partial en7
@@ -10,6 +12,8 @@ composition. The seed guard and chronological charts agree exactly with
 the established ordered Hirota definitions; the mixed equality is then
 rederived from the generic theorem and ordinary tetrahedron identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PartialCompanionSevenHirota
 

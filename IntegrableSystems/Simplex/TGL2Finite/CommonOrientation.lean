@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2Finite.TwistedTriangular
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.TwistedTriangular
 
 /-!
 # Small solvable families have a common triangular orientation
@@ -17,6 +19,8 @@ This covers every finite family in characteristic zero and every family with few
 elements in characteristic `p`. Only local existence is used; uniqueness and invertibility
 are not. The twisted triangular families show that the tetrahedron equation does not follow.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Finite
 

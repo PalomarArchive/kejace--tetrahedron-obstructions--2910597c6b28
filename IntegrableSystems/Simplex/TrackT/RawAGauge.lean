@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelectedAB
 
 /-!
 # Six-unit gauge action on every raw shape-A solution
@@ -7,6 +9,8 @@ The three core weights are `(A,B,C)` and the three scalar weights are `(P,Q,R)`.
 Only these six scaling parameters are units; no input or output pivot is assumed.
 This is a symmetry of the full raw correspondence, not a generic parametrization.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RawAGauge
 

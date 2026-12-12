@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
-import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+public import IntegrableSystems.Simplex.TrackT.FirstCompanionEntwining
+public import Mathlib.Tactic
 
 /-!
 # Literal local equations with both diagonal entries varying
@@ -8,6 +10,8 @@ import Mathlib.Tactic
 Both off-diagonal entries are fixed. The exact entry equations and coordinate reflection
 retain arbitrary diagonal labels, including all singular and empty-carrier cases.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FixedOffDiagonalLaxLocal
 

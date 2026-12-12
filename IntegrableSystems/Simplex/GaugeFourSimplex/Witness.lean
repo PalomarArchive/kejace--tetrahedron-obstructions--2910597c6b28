@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Birational.Witness
-import IntegrableSystems.Simplex.GaugeFourSimplex.Generic
+module
+
+public import IntegrableSystems.Simplex.TGL2Birational.Witness
+public import IntegrableSystems.Simplex.GaugeFourSimplex.Generic
 
 /-!
 # The family `[[b + c, b, 0], [c, d, 0], [0, 0, 1]]` fails the 4-simplex equation generically
@@ -21,6 +23,8 @@ map holds at the labels on the slots `0, 1, 2, 4, 5, 7`.
   a 4-simplex version of `RationalLocal`.
 * `not_generically_fourSimplex`: the 4-simplex equation does not hold generically.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeFourSimplex
 

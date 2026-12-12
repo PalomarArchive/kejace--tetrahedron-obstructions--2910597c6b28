@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass8.DTFamily
-import IntegrableSystems.Simplex.TGL2BirSurface.Generic
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.DTFamily
+public import IntegrableSystems.Simplex.TGL2BirSurface.Generic
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
 
 /-!
 # The family `dT`: generic uniqueness in both directions and rational dependence
@@ -17,6 +19,8 @@ The guards are nonzero polynomials for every `g ≠ 0`: their values at the test
 `((-2,-2), (g,-1), (3,-1))` and `((-2/g, 1/(2g)), (-1, 1/g), (g/2, g/2))` are nonzero monomials
 in `g` (found by `scripts/cas/gauge_class8/testpt.py`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.DT
 

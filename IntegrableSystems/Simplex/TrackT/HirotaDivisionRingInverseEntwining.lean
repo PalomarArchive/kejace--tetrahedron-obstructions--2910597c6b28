@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingFirstEntwining
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingFirstEntwining
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseTetrahedron
 
 /-!
 # Literal inverse Hirota companion equations by scalar opposite transport
@@ -10,6 +12,8 @@ the literal maps are never identified with their inverses over the original
 division ring. The target equations are Kassotakis, arXiv:2410.06888, `enn1`
 and `enn2`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseEntwining
 

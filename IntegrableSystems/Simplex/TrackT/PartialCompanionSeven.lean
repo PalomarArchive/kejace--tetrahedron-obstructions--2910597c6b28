@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.PartialThirdCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.PartialThirdCompanionEntwining
 
 /-!
 # Pointwise first/inverse-third transport with separate partial charts
@@ -9,6 +11,8 @@ own input charts. Four actual right-call charts, the reconstructed
 ordinary domain, and ordinary TE at that one seed imply the mixed
 equality and all eight actual mixed-call charts over an arbitrary type.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PartialCompanionSeven
 

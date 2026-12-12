@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaPathChartCriteria
-import IntegrableSystems.Simplex.TrackT.HirotaCompanionSeven
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaPathChartCriteria
+public import IntegrableSystems.Simplex.TrackT.HirotaCompanionSeven
 
 /-!
 # Exact actual-call characterization of the seventh Hirota companion guard
@@ -9,6 +11,8 @@ the four right-call charts. Together with the actual first left-call chart,
 it forces the missing ordinary denominator and hence the reconstructed seed
 chart. It avoids expanding the fourfold rational path.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaSevenGuardCharacterization
 

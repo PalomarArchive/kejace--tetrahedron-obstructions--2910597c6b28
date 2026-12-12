@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.C2EmbeddingObstructions
+module
+
+public import IntegrableSystems.Simplex.TrackT.C2EmbeddingObstructions
 
 /-!
 # The electric maps and the page-7 scalar-one generator
@@ -8,6 +10,8 @@ extensions use scalar block one. This file verifies that embedding against
 the literal maps (23) and (24), separately from the refuted scalar-q matrix
 on page 9. Only the actual local matrix equation is asserted here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.ElectricScalarOneLocal
 

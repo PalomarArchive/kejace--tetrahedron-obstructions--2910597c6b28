@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirCurve.Curves
-import IntegrableSystems.Simplex.TGL2Birational.Claim
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurve.Curves
+public import IntegrableSystems.Simplex.TGL2Birational.Claim
 
 /-!
 # The affine hyperplane `[[b + c + 1, b], [c, d]]`: the local correspondence is not birational
@@ -51,6 +53,8 @@ The transposed block is `A(c, b, d)`, so the input statements follow from the ou
 The identities were found with sympy and Singular (`scripts/cas/quick_open/aff_check.py`,
 `aff_rel.py`, `aff_disc.py`, `aff_test.py`); every statement here is proved in Lean.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.HyperplaneAffine
 

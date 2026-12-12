@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.OP4FiniteFields.ZModThreeCerts
+module
+
+public import IntegrableSystems.Simplex.OP4FiniteFields.ZModThreeCerts
 
 /-!
 # T-GL2-FIN holds over the field with three elements
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.OP4FiniteFields.ZModThreeCerts
 This file proves `FiniteInclusionClaim (ZMod 3)`: every subset `S ⊆ GL₂(ZMod 3)` whose inclusion
 family satisfies the original all-input/all-output local Lax iff yields a tetrahedron map.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP4FiniteFields
 

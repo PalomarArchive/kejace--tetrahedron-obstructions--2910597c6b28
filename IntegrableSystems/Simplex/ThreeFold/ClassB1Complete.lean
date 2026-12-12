@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneA
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA
-import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneA
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenA
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1GenD
 
 /-!
 # Unconditional Elimination of Arbitrary-Degree Class `B₁` Three-Folds in `GL₂` (`Open Problem 1`)
@@ -25,6 +27,8 @@ Main result: `classB1_arb_fails_TE_and_PGL2`, proving unconditionally (with ZERO
 degree hypotheses) that every arbitrary-degree Class `B₁` three-fold over any characteristic-zero
 field `K` fails both `GL₂`-TE and `PGL₂`-TE directly over `RatFunc K`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1Complete
 

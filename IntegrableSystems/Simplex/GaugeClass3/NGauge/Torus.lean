@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass3.NGauge.Abstract
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Tactic.NoncommRing
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.NGauge.Abstract
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Tactic.NoncommRing
 
 /-!
 # The gauge torus of the N-simplex matrix product, for every `N`
@@ -41,6 +43,8 @@ The global gauge lemma itself is not proved here for `N ≥ 4` (it is `GaugeClas
 at `N = 3`); numerically the ten-factor fibre at `N = 4` has dimension `20` for full and shape-A
 blocks.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3.NGauge
 

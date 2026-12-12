@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.SelectedDRealization
-import IntegrableSystems.Simplex.TrackT.SelectedDBlockDiagonalAlgebra
-import IntegrableSystems.Simplex.TrackT.SelectedDFourSimplex
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedDRealization
+public import IntegrableSystems.Simplex.TrackT.SelectedDBlockDiagonalAlgebra
+public import IntegrableSystems.Simplex.TrackT.SelectedDFourSimplex
 
 /-!
 # A three-label obstruction to shape-A realizations of the selected D map
@@ -11,6 +13,8 @@ blocks, when extracting their scalar constraints. This rules out faithful
 shape-A realizations on the entire original chart. A rational generator
 undefined at a witness, or a different matrix embedding, is not covered.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SelectedDBlockDiagonal
 

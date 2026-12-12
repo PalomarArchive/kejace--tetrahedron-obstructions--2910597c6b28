@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.NSimplex.Recovery
+module
+
+public import IntegrableSystems.Simplex.NSimplex.Recovery
 
 /-!
 # Relabelling edges by another coordinate type
@@ -8,6 +10,8 @@ A bijection `ρ : Edge N → ι` with inverse `σ` transports supported maps, pa
 injectivity domains. These lemmas are used in `YangBaxter.lean`, `Tetrahedron.lean` and
 `FourSimplex.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.NSimplex
 

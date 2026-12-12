@@ -1,8 +1,12 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeCompletion
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeCompletion
 
 /-! Set-valued lattice polytopes and their actual volume polarization.
 The agreement theorem connects these definitions to the finite-support
 invariant without choosing a presentation of the polytope. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

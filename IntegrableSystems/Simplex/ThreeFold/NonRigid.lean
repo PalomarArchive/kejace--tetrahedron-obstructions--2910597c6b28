@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
-import Mathlib.FieldTheory.IsAlgClosed.Basic
-import Mathlib.Algebra.MvPolynomial.CommRing
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Algebra.MvPolynomial.CommRing
 
 /-!
 # Every hypersurface in `GL₂` is rigid on neither side, and the full `GL₂` scaling symmetry
@@ -17,6 +19,8 @@ Two foundational facts for 3-folds `X = {M ∈ GL₂(K) : h(a, b, c, d) = 0}`:
    inside `{b = 0}`), the scaling `[[a, b], [c, d]] ↦ [[l * a, b], [c, d / l]]` transforms both
    triple products by `P ↦ D P D` with `D = diag(l, 1, l⁻¹)`, so it preserves the local equation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold
 

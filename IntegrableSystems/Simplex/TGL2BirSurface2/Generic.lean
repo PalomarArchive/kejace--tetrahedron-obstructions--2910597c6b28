@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Generic
-import IntegrableSystems.Simplex.TGL2BirSurface2.Family
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Generic
+public import IntegrableSystems.Simplex.TGL2BirSurface2.Family
 
 /-!
 # The surface family `[[p, p - q], [q, 0]]`: generic uniqueness in both directions
@@ -16,6 +18,8 @@ Over a field of characteristic zero, with `Generically` as in `TGL2Algebraic/Gen
   `Witness.lean` uses it to pass from one rational witness to a generic tetrahedron
   discrepancy.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirSurface2
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.LocalUniqueness
-import IntegrableSystems.Simplex.TrackT.FiniteRankOneLaxCounterexample
+module
+
+public import IntegrableSystems.Simplex.LocalUniqueness
+public import IntegrableSystems.Simplex.TrackT.FiniteRankOneLaxCounterexample
 
 /-!
 # Cancellation constraints on globally unique local refactorizations
@@ -9,6 +11,8 @@ candidate output. Cancellation constrains collisions of the local map and exclud
 the seven-label singular Lax map from any group-valued realization. No general
 tetrahedron conclusion or reverse-uniqueness hypothesis is asserted here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.GroupLocalCancellation
 

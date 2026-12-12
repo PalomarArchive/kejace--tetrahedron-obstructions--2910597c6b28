@@ -1,6 +1,8 @@
-import IntegrableSystems.Variational.Multiform.BKPCompletionPolynomials
-import IntegrableSystems.Variational.Multiform.DilogHessianFactorization
-import IntegrableSystems.Variational.Multiform.DilogCubeVariation
+module
+
+public import IntegrableSystems.Variational.Multiform.BKPCompletionPolynomials
+public import IntegrableSystems.Variational.Multiform.DilogHessianFactorization
+public import IntegrableSystems.Variational.Multiform.DilogCubeVariation
 
 /-!
 # Literal face indexing and scaled opposite-product polynomials
@@ -9,6 +11,8 @@ The polynomial face products use exactly the existing lower/upper vertex
 ordering. Their evaluated binomials differ from the analytic chart binomials
 by the nonzero squared completion pivot.
 -/
+
+@[expose] public section
 
 noncomputable section
 

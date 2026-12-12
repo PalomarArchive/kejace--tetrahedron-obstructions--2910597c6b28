@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.ThreeFold.Fam3Generic
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.Fam3Generic
 
 /-!
 # The 3-fold cylinder over `X₁` (`a d = d + c - 2 c d`, `b` free) fails TE generically
@@ -14,6 +16,8 @@ Witness state in the `(t, b, d)` chart:
 All eight local steps lie in `Domain 1 (-2)`, and slot `0` ends at `(3, -1/3, 2/3)` on the left
 path versus `(45/263, -77/45, 154/45)` on the right path.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.Fam3
 

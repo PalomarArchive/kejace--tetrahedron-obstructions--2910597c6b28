@@ -1,6 +1,10 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelected
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronSelected
 
 /-! # Uniqueness of the supplemented C correspondence (Track T5d) -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3.Selected
 

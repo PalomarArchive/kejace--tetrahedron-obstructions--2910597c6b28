@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass3.CurveRigid
-import IntegrableSystems.Simplex.GaugeClass3.Diagonal
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.CurveRigid
+public import IntegrableSystems.Simplex.GaugeClass3.Diagonal
 
 /-!
 # S-RIGID holds on the affine line
@@ -18,6 +20,8 @@ So on curves both sides of S-RIGID hold: birational curve families are always te
 families and always one-sidedly rigid (`sRigid_curves`). The non-diagonal case is
 `CurveRigid.lean`; diagonal families are never birational (`false_of_diag`, `Diagonal.lean`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass3
 

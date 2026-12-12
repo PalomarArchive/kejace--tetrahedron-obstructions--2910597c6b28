@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.LowerLeft
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.Hypersurface
-import IntegrableSystems.Simplex.TGL2BirCurve.Curves
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.LowerLeft
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric2.Hypersurface
+public import IntegrableSystems.Simplex.TGL2BirCurve.Curves
 
 /-!
 # Generic T-GL2-BIR for curve families whose upper-right entry is a coordinate
@@ -29,6 +31,8 @@ Main results (over every infinite field):
   polynomial matrix with `A 0 1 = b₁ X + b₀`, `b₁ ≠ 0`, `A 0 0 ≠ 0`, `A 1 1 ≠ 0`.
 * `birationalClaim_of_offDiagonal_degree_one`: either off-diagonal entry of degree one.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric2
 

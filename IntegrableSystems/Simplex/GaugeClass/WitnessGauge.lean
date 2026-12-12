@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
-import IntegrableSystems.Simplex.TGL2Birational.Witness
+module
+
+public import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
+public import IntegrableSystems.Simplex.TGL2Birational.Witness
 
 /-!
 # The gauge element of the hyperplane counterexample
@@ -17,6 +19,8 @@ failure of the tetrahedron equation is a residual global gauge: the local sectio
 three-factor torus orbit once, but the six-factor fibre through the endpoints meets the family
 in at least two points.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass
 

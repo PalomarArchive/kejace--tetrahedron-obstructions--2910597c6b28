@@ -1,5 +1,7 @@
-import IntegrableSystems.Variational.Multiform.LocalDilogPrimitive
-import IntegrableSystems.Variational.Multiform.LogRatioObstruction
+module
+
+public import IntegrableSystems.Variational.Multiform.LocalDilogPrimitive
+public import IntegrableSystems.Variational.Multiform.LogRatioObstruction
 
 /-!
 # Actual opposite-product dilogarithm variations
@@ -8,6 +10,8 @@ The logarithmic binomial corner weights and their rational tangent derivatives
 come from actual anchored primitives. Branch anchors are explicit; no global
 closure statement is inferred from these local derivatives.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.DilogOppositePairVariation
 

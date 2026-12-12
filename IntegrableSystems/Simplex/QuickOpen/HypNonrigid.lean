@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
 
 /-!
 # No rigid surface in a coordinate hyperplane of `GL₂`
@@ -45,6 +47,8 @@ Each is `HypSet i j (rename e h)` for the map `e` of the three variables to the 
 Scope: the result is about rigidity only. It makes no statement about the tetrahedron equation
 for a family on such a surface.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.HypNonrigid
 

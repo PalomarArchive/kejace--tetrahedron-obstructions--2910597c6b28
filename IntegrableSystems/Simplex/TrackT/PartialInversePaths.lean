@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.PartialCompanionSeven
+module
+
+public import IntegrableSystems.Simplex.TrackT.PartialCompanionSeven
 
 /-!
 # Exact reversal of charted supported updates and actual four-call paths
@@ -8,6 +10,8 @@ The supported-update equivalence requires three distinct coordinates.
 The path equivalences reverse actual chronological calls and transport
 their domain to the forward endpoint, not back to the original input.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PartialInversePaths
 

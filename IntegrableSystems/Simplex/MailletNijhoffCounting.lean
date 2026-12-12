@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.MailletNijhoffCells
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Mathlib.Algebra.GroupWithZero.Nat
+module
+
+public import IntegrableSystems.Simplex.MailletNijhoffCells
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Algebra.GroupWithZero.Nat
 
 /-!
 # Counting completions on the actual Maillet--Nijhoff weight cells
@@ -15,6 +17,8 @@ The thirty external spin values are fixed. This conditional theorem does not pro
 a partition identity, a deterministic weight family, or the twenty-six-input BHCC
 initial-value theorem. The cell placements are the literal ones verified separately.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.MailletNijhoffCounting
 

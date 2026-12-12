@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.FourSimplex
-import Mathlib.Algebra.Group.Commute.Defs
-import Mathlib.Algebra.BigOperators.Group.List.Basic
-import Mathlib.Data.Set.Function
+module
+
+public import IntegrableSystems.Simplex.FourSimplex
+public import Mathlib.Algebra.Group.Commute.Defs
+public import Mathlib.Algebra.BigOperators.Group.List.Basic
+public import Mathlib.Data.Set.Function
 
 /-!
 # Ten-factor refactorization and the functional 4-simplex equation
@@ -15,6 +17,8 @@ Injectivity of the ten-factor product on the reachable endpoints then gives
 the 4-simplex identity. This is an abstract construction principle: a concrete
 factor family, its uniqueness domain, and a lattice interpretation are separate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.FourSimplex.Refactorization
 

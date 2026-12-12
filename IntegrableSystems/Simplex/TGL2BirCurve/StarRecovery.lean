@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.LastStarLaxEmbedding
+module
+
+public import IntegrableSystems.Simplex.TrackT.LastStarLaxEmbedding
 
 /-!
 # Star recovery for shared families with all four entries varying
@@ -33,6 +35,8 @@ The statements are pointwise ("for every input of the carrier"), not generic. Th
 recovery half of conjecture T-GL2-BIR for label curves: a curve family whose lower-left entry,
 or whose ratio `b / det A`, is a coordinate of the curve falls under one of them.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurve
 

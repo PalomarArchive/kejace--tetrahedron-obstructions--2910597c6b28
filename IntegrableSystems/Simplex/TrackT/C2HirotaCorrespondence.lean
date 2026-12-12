@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.C2HirotaLocal
+module
+
+public import IntegrableSystems.Simplex.TrackT.C2HirotaLocal
 
 /-!
 # Exhaustion of the embedded Hirota raw-A correspondence
@@ -7,6 +9,8 @@ Primary source: Konstantinou-Rizos, arXiv:2303.13333, §4.1 equations (14)--(16)
 and §4.2 equations (18)--(19). The input charts and embeddings are the existing
 literal definitions. Output pair tori are explicit; no selected-A chart is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.C2HirotaCorrespondence
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.SelectedDSlaving
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedronEmbedding
+module
+
+public import IntegrableSystems.Simplex.TrackT.SelectedDSlaving
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedronEmbedding
 
 /-!
 # A singularity obstruction for any shared realization of the selected D map
@@ -10,6 +12,8 @@ to erase that coordinate too. The coefficient ring need not be the label field.
 This concerns the prescribed local-tetrahedron embeddings, with no matrix-shape
 assumption. It does not exclude singular generators or settle F-ORIGIN.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SelectedDRealization
 

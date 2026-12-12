@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SlavedFourth
+module
+
+public import IntegrableSystems.Simplex.TrackT.SlavedFourth
 
 /-!
 # The selected shape-D four-simplex map and its weakly slaved coordinate
@@ -12,6 +14,8 @@ slaved on the original rational chart. Its published generator is shape D.
 This does not exclude an alternative shape-A realization and does not settle
 the existence interpretation of F-ORIGIN.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SelectedDSlaving
 

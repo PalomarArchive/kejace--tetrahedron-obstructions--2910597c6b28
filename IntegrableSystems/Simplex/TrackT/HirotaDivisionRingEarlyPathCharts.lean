@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingPathChartCriteria
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingPathChartCriteria
 
 /-!
 # Ordered Hirota path domain from four early calls and the middle denominator
@@ -7,6 +9,8 @@ The first two actual input charts on each ordinary path, together with `s 0 + s 
 give the full actual eight-call domain. The proof uses the checked ordered
 identity `R * U = S * V` and the checked five-call criterion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingEarlyPathCharts
 

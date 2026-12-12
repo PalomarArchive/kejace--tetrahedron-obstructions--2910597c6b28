@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+module
+
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
 
 /-!
 # The lower-triangular surface `a d = d + g c − (1 + g) c d` is rigid on neither side
@@ -18,6 +20,8 @@ every `g ≠ 0`:
 
 The tetrahedron equation for this family is NOT kernel-checked.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingEarlyPathCharts
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingCompanionSeven
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingEarlyPathCharts
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingCompanionSeven
 
 /-!
 # Exact actual-call domain for ordered Hirota mixed companion entwining
@@ -8,6 +10,8 @@ The four actual right charts and the first actual left chart force the
 ordinary reconstructed-seed domain. The key denominator product retains
 the order `R * d₃ * c₃ = s₄ * s₃ * (s₁ - s₀)` over every division ring.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingSevenGuard
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.RefactorizationPrinciple
-import IntegrableSystems.Simplex.Refactorization
+module
+
+public import IntegrableSystems.Simplex.RefactorizationPrinciple
+public import IntegrableSystems.Simplex.Refactorization
 
 /-!
 # Four-dimensional plane factors for the book's tetrahedron map
@@ -8,6 +10,8 @@ The two-coordinate family of Bobenko--Suris, Exercise 6.27, acts on the six
 specified coordinate planes. This file verifies its involutions, disjoint-plane
 commutation and all four local refactorization relations entry by entry.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.Tetrahedron.Concrete
 

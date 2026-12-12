@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass4.NGlobal.Global
+module
+
+public import IntegrableSystems.Simplex.GaugeClass4.NGlobal.Global
 
 /-!
 # Tighter peeling region `OmegaNPeel` for the N-simplex global gauge lemma, every `N`
@@ -29,6 +31,8 @@ This file proves that the peeling mechanism of `Chain.lean` / `Edges.lean` natur
      sharp at any `N ≥ 3`), witnessed by an explicit transposition block on `(N - 1, N)` with all
      other factors equal to `1`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP6HigherN
 

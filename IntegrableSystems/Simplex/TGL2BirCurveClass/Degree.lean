@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirCurveClass.LocalSystem
-import IntegrableSystems.Simplex.TGL2BirCurve.Curves
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveClass.LocalSystem
+public import IntegrableSystems.Simplex.TGL2BirCurve.Curves
 
 /-!
 # Birational curve families: the off-diagonal entries have degree at most one
@@ -40,6 +42,8 @@ So in a birational polynomial curve family over an algebraically closed field of
 characteristic zero both `b` and `c` are constant or of degree one; in particular `c` or `b`
 is a coordinate of the curve unless both are constant.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveClass
 

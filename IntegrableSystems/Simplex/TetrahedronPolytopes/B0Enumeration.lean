@@ -1,5 +1,9 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Enumeration
-import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Data
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Enumeration
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.B0Data
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 

@@ -1,10 +1,14 @@
-import Mathlib.Logic.Function.Basic
+module
+
+public import Mathlib.Logic.Function.Basic
 
 /-!+# Maps supported on two coordinates
 
 The pair analogue of `SupportedMap.onTriple`, for Yang–Baxter maps and other local
 updates. All assertions about reading the two outputs require distinct support sites.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex
 

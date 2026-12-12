@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass8.DMTGeneric
-import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
+module
+
+public import IntegrableSystems.Simplex.GaugeClass8.DMTGeneric
+public import IntegrableSystems.Simplex.GaugeClass8.ParamPaths
 
 /-!
 # The family `dmT` fails the tetrahedron equation for generic `g`
@@ -21,6 +23,8 @@ generic point of the joint space of `g` and states
 
 The kernel statement leaves the finitely many roots of `c` open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass8.DMT
 

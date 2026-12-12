@@ -1,8 +1,13 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CertificateChecks
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CertificateChecks
 
 /-! Small integer certificates: rank deficiency, two distinct strict lower
 mixed cells, and unimodular-simplex containment with unit source segments.
 The statements below concern the certificate conditions, not mixed volume. -/
+
+@[expose] public section
+
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes
 
 set_option maxRecDepth 10000

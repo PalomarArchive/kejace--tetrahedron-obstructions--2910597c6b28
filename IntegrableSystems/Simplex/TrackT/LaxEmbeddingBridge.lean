@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.LocalUniqueness
+module
+
+public import IntegrableSystems.Simplex.LocalUniqueness
 
 /-!
 # The literal Lax equation on all four coordinate faces
@@ -9,6 +11,8 @@ actual face relation, and disjoint plane factors commute. Thus the abstract
 refactorization principle applies with its original orientation and explicit
 six-product injectivity hypothesis. No injectivity is inferred from local uniqueness.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
 

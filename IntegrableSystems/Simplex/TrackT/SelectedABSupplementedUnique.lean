@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.ABPlaneRefactorization
+module
+
+public import IntegrableSystems.Simplex.TrackT.ABPlaneRefactorization
 
 /-!
 # Supplemented uniqueness for the literal selected A/B maps
@@ -7,6 +9,8 @@ The existing `ABUniqueChart` and supplementary equations are retained exactly.
 The proof separates normalized three-block factorization from the scalar
 equations, so the fourth B input may have zero fifth coordinate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.SelectedABSupplementedUnique
 

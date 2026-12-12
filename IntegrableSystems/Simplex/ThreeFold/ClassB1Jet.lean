@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Arb
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Arb
 
 /-!
 # Truncated Laurent Jets (`HasJet`), Factored Arbitrary-Valuation `B₁` Step Engine,
@@ -28,6 +30,8 @@ arbitrary-degree Class `B₁` three-folds in `GL₂`:
    - `specialize_ratFunc_ratFunc` lowers any Class `B₁` witness over `RatFunc (RatFunc K)` to a
      witness directly over `RatFunc K` using existential `HasSpecAt` closure!
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1Jet
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TetrahedronQuotient4D
-import IntegrableSystems.Simplex.TetrahedronPolytopes
-import Mathlib.Algebra.Polynomial.Laurent
+module
+
+public import IntegrableSystems.Simplex.TetrahedronQuotient4D
+public import IntegrableSystems.Simplex.TetrahedronPolytopes
+public import Mathlib.Algebra.Polynomial.Laurent
 
 /-!
 # The real mixed-volume classification of the GL₂ character quotient
@@ -13,6 +15,8 @@ The four-dimensional lattice-polytope convention requires nonempty support.
 The imported three-dimensional convention also permits the empty polytope.
 The simultaneous unit locus needs no additional dimension hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

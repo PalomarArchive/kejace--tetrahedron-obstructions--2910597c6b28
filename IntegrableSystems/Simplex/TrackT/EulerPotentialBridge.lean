@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
-import IntegrableSystems.Classification.CubeTypeHyperdet
+module
+
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
+public import IntegrableSystems.Classification.CubeTypeHyperdet
 
 /-!
 # Track T5b: the corrected Euler potential target and the branch/hyperdeterminant bridge
@@ -11,6 +13,8 @@ The exact branch implies the existing hyperdeterminant equation. The relation be
 the Euler matrices and that branch is the named proposition below, now proved with an
 explicit witness in `EulerPotentialSolution`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.EulerPotentialBridge
 

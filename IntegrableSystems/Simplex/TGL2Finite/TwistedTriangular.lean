@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.InvertibleLax
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.InvertibleLax
+public import Mathlib.Tactic
 
 /-!
 # Twisted triangular families: the local Lax iff without the tetrahedron equation
@@ -17,6 +19,8 @@ of a quotient of twists. `not_isTetrahedronMap` shows that for `τ ≠ 1` the tw
 differ on one explicit state. No finiteness is used here; `FiniteField.lean` specializes to
 finite fields, where the label set is finite.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass2.StarGauge
-import IntegrableSystems.Simplex.TrackT.GraphLaxRecovery
+module
+
+public import IntegrableSystems.Simplex.GaugeClass2.StarGauge
+public import IntegrableSystems.Simplex.TrackT.GraphLaxRecovery
 
 /-!
 # The gauge-rigid coordinate criterion
@@ -40,6 +42,8 @@ that fixes the last star (with `d₃, d₄ ≠ 0`) has `q = 1` and `p₃ = 1`, a
 face-`012` torus `(p₀, p₁, p₂)` fixes it. So triviality on all six slots is not a property of
 `act6`; it comes from the local iff (`eq_one_of_endpoint_gauge_fixes_lastStar`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass2
 

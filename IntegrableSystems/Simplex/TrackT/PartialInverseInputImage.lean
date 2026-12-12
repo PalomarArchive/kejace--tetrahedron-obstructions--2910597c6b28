@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.PartialEntwiningInverse
+module
+
+public import IntegrableSystems.Simplex.TrackT.PartialEntwiningInverse
 
 /-!
 # A reconstructed inverse-input guard is exactly the forward endpoint image
@@ -9,6 +11,8 @@ explicit guard at the inverse input. That guard is exactly membership in
 the forward common-endpoint image, with a unique charted compatible
 preimage. No equality of forward and inverse input charts is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.PartialInverseInputImage
 

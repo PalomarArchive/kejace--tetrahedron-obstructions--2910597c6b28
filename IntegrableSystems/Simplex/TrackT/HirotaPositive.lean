@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
-import Mathlib.Basic.Real.Basic
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # A total Hirota tetrahedron map on positive coordinates
@@ -9,6 +11,8 @@ hirota0 and hirotaq, preserves positive coordinates in an ordered field.
 This gives a genuine total involutive map and the existing tetrahedron predicate
 on every positive six-input state. The difference-chart companions are separate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaPositive
 

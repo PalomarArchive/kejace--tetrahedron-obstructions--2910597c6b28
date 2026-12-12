@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.GraphTriangularLaxFolklore
+module
+
+public import IntegrableSystems.Simplex.TrackT.GraphTriangularLaxFolklore
 
 /-!
 # A total nontrivial control for graph-supported triangular Lax families
@@ -7,6 +9,8 @@ The matrices `[[t,1-t],[0,1]]` with `t>1` have exactly the original local iff fo
 displayed rational map. All actual denominators are positive and all three outputs remain
 above one. This supplies a total nonidentity realization of the simultaneous-varying slice.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.GraphTriangularLaxPositive
 

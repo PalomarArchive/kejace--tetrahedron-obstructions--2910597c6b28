@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass.ThreeFactor
+module
+
+public import IntegrableSystems.Simplex.GaugeClass.ThreeFactor
 
 /-!
 # Local gauge moves and diagonal invariants of the original local equation
@@ -19,6 +21,8 @@ or the input blocks by the reverse torus
   input and output blocks of every local solution. They are entries and `2 × 2` minors of the
   two sides, and every term in them is a character of the two tori.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass4
 

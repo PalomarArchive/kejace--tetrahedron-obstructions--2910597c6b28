@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxStructure
-import IntegrableSystems.Simplex.TrackT.TriangularLaxFolklore
-import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
+module
+
+public import IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxStructure
+public import IntegrableSystems.Simplex.TrackT.TriangularLaxFolklore
+public import IntegrableSystems.Simplex.TrackT.LowerTriangularLaxFolklore
 
 /-!
 # The literal Lax implication for regular fixed-diagonal two-label families
@@ -10,6 +12,8 @@ product is nonzero, in every field characteristic. The original global local uni
 hypothesis therefore gives a tetrahedron map through the two verified triangular endpoints.
 No off-diagonal injectivity or curve hypothesis is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FixedDiagonalLaxFolklore
 

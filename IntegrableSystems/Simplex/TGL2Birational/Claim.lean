@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
-import IntegrableSystems.Simplex.TGL2Birational.Witness
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+public import IntegrableSystems.Simplex.TGL2Birational.Witness
 
 /-!
 # T-GL2-BIR is false: a birational local map on affine 3-space that is not a tetrahedron map
@@ -30,6 +32,8 @@ Scope. This refutes the conjecture as registered (with `X = 𝔸³` and a polyno
 family), over every field of characteristic zero, including algebraically closed ones. It says
 nothing about label varieties of dimension one or two, or about positive characteristic.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Birational
 

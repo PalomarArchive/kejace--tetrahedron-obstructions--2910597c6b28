@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirSurface2.CharP
+module
+
+public import IntegrableSystems.Simplex.TGL2BirSurface2.CharP
 
 /-!
 # A curve witness for the family `[[p, p - q], [q, 0]]` in characteristic 3
@@ -12,6 +14,8 @@ with explicit certificates, and each guard factor and the final difference are s
 by exhibiting an inverse. `invDomain_point`: one triple in the inverse domain.
 `exists_param`: over an infinite field such `t, v` exist.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSimpArgs false
 set_option linter.unusedTactic false

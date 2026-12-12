@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.SelectedDGenericShapeA
-import Mathlib.Algebra.MvPolynomial.Funext
+module
+
+public import IntegrableSystems.Simplex.SelectedDGenericShapeA
+public import Mathlib.Algebra.MvPolynomial.Funext
 
 /-!
 # Selected D and shape A: from points of a Zariski-open set to rational identities
@@ -18,6 +20,8 @@ subset of `k¹²` contains such a set `D ≠ 0`, and the fractions need not be r
 `adjoin_ne_top_of_realizesOnOpen`, `trdeg_le_two_of_realizesOnOpen` are the resulting
 obstructions. `exists_ratFamily` records that every rational family has this form.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.SelectedDGenericShapeA
 

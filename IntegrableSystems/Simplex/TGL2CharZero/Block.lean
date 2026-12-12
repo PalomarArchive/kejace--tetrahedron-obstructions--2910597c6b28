@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.TrackT.FormalSeriesFixedPoint
-import IntegrableSystems.Simplex.TrackT.InvertibleLax
-import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
-import Mathlib.Algebra.CharP.Algebra
-import Mathlib.RingTheory.Localization.FractionRing
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalSeriesFixedPoint
+public import IntegrableSystems.Simplex.TrackT.InvertibleLax
+public import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
+public import Mathlib.Algebra.CharP.Algebra
+public import Mathlib.RingTheory.Localization.FractionRing
 
 /-!
 # The formal block `[[1+t*a,t*b],[t*c,1+2*t*a]]` over a field in which six is invertible
@@ -17,6 +19,8 @@ so every statement that uses the inverse assumes `6 ≠ 0` in `k`. This covers
 imported from `TrackT.FormalSeriesFixedPoint`; nothing here reduces modulo a prime.
 Tetrahedron consistency is a separate question.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.RegularConstantDeterminantLax
-import IntegrableSystems.Simplex.TrackT.LastStarLaxEmbedding
+module
+
+public import IntegrableSystems.Simplex.TrackT.RegularConstantDeterminantLax
+public import IntegrableSystems.Simplex.TrackT.LastStarLaxEmbedding
 
 /-!
 # Coordinate graphs and recovery for shared Lax families
@@ -14,6 +16,8 @@ For `[[κ + b*c, b], [c, 1]]`, either coordinate graph direction suffices,
 including vanishing upper-left entries. Carrier labels need not be injective
 or finite. The original global local iff remains an explicit hypothesis.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.GraphLaxRecovery
 

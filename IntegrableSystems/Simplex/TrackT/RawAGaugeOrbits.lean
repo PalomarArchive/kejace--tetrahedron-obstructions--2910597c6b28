@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.RawAGauge
-import IntegrableSystems.Simplex.TrackT.RawAParametrization
+module
+
+public import IntegrableSystems.Simplex.TrackT.RawAGauge
+public import IntegrableSystems.Simplex.TrackT.RawAParametrization
 
 /-!
 # Unique gauge transport on the exact raw-A parametrization chart
@@ -8,6 +10,8 @@ The global action is restricted to the already specified input chart of
 `RawAParametrization`. Its six recovered coordinates are nonzero there.
 No assertion about exceptional fibres or algebraic components is made.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RawAGaugeOrbits
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.QuickOpen.TwoLeafRigid
+module
+
+public import IntegrableSystems.Simplex.QuickOpen.TwoLeafRigid
 
 /-!
 # The two-leaf family satisfies the tetrahedron equation
@@ -26,6 +28,8 @@ the two paths agree: `leftPath localMap s = rightPath localMap s`. The second hy
 `Omega6` at the left endpoint (`omega6_labels_iff`); the other parts of `Omega6` hold for every
 label of the two-leaf family.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.QuickOpen.TwoLeaf
 

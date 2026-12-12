@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2BirSurface2.CharPCert
-import IntegrableSystems.Simplex.TGL2BirSurface2.JmC3
+module
+
+public import IntegrableSystems.Simplex.TGL2BirSurface2.CharPCert
+public import IntegrableSystems.Simplex.TGL2BirSurface2.JmC3
 
 /-!
 # T-GL2-BIR is false on the affine plane over every infinite field of characteristic `≠ 2`
@@ -20,6 +22,8 @@ is a common eigenvector), no state over `𝔽₂` is regular, and the smallest c
 text; it was not added. Over finite fields the claim holds vacuously
 (`TGL2CharP.birationalClaim_of_finite`), so infinity of `K` is needed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirSurface2
 

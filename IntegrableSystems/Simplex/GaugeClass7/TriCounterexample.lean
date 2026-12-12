@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass7.TriTetrahedron
-import IntegrableSystems.Simplex.GaugeClass7.LowerCounterexample
+module
+
+public import IntegrableSystems.Simplex.GaugeClass7.TriTetrahedron
+public import IntegrableSystems.Simplex.GaugeClass7.LowerCounterexample
 
 /-!
 # S-RIGID ('only if') is false: a birational tetrahedron family on the affine plane, rigid on
@@ -30,6 +32,8 @@ parametrization), not the surface `X_g`; irreducibility of the defining polynomi
 formalized. The non-rigidity relations are those of `LowerCounterexample.lean`, written in the
 chart: `M · diag(2 / (2 + g t), 2)` and `diag(2, β) · M` with `β = 2 − (1 + g t) / ((1 + g) t d)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7.Tri
 

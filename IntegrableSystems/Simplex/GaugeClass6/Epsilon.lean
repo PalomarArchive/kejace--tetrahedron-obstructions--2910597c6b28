@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
+module
+
+public import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
 
 /-!
 # The invariant `ε = det/(a d)` of local solutions
@@ -17,6 +19,8 @@ dimension `10 = 12 − 2`), and the output values `ε_u, ε_v, ε_w` are determi
 since the outputs of one input form one orbit of the forward torus
 (`GaugeClass.localEquation_outputs_gauge`), which fixes `ε`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass6
 

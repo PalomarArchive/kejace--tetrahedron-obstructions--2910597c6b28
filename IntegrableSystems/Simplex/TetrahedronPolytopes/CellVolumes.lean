@@ -1,6 +1,10 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.SimplexVolume
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.SimplexVolume
 
 /-! Genuine Lebesgue volumes of the simplex product cells in dimension three. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

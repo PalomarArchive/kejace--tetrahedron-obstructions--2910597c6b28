@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.AllOrderPolynomialExpansion
-import IntegrableSystems.Simplex.TrackT.SecondOrderCompletion
+module
+
+public import IntegrableSystems.Simplex.TrackT.AllOrderPolynomialExpansion
+public import IntegrableSystems.Simplex.TrackT.SecondOrderCompletion
 
 /-!
 # Exact nonlinear extension criteria at every finite formal order
@@ -9,6 +11,8 @@ All original lower equations remain part of the extension predicate. On an actua
 square nonsingular unknown-column system, every prescribed next coefficient has a
 unique extension; overdetermined systems retain the full projected forcing obstruction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

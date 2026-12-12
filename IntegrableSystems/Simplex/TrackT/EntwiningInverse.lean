@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.ThirdCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.ThirdCompanionEntwining
 
 /-!
 # Inverse transport for total entwining maps
@@ -7,6 +9,8 @@ The carrier is arbitrary. Every inverse used below is a total map
 with its exact graph equivalence. Inverting all four entries transports
 any proved entwining equation to the corresponding inverse equation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.EntwiningInverse
 

@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.LocalUniqueness
-import IntegrableSystems.Simplex.FourSimplexRefactorization
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
+module
+
+public import IntegrableSystems.Simplex.LocalUniqueness
+public import IntegrableSystems.Simplex.FourSimplexRefactorization
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Track T2/T5a: local uniqueness does not imply higher-product injectivity
@@ -11,6 +13,8 @@ recovers each of three weights, but a signed four-cycle has zero total incidence
 six-factor product is not injective despite unique local solutions. The local map is the
 identity: this is not a counterexample to the group folklore simplex conclusion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.IncidenceCounterexample
 

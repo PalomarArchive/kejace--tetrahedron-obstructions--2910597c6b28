@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.FormalPolynomialCompletion
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalPolynomialCompletion
 
 /-!
 # A genuinely implicit formal completion control
@@ -7,6 +9,8 @@ The equation `y - x - y² = 0` at the origin, with `x = ε`, has a unique formal
 solution with zero constant coefficient. This applies the exact formal completion
 theorem to an equation nonlinear in the unknown coordinate, over every field.
 -/
+
+@[expose] public section
 
 noncomputable section
 

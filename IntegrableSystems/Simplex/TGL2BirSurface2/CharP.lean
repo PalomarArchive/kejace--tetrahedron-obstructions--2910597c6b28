@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2CharP.RatCast
-import IntegrableSystems.Simplex.TGL2BirSurface2.Claim
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.RatCast
+public import IntegrableSystems.Simplex.TGL2BirSurface2.Claim
 
 /-!
 # The surface family `[[p, p - q], [q, 0]]` over an arbitrary field
@@ -20,6 +22,8 @@ following `TGL2CharP/Birational.lean`:
   guard at `q₀`. It is checked by kernel evaluation of exact rational arithmetic
   (`CharPCert.lean`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirSurface2.CharP
 

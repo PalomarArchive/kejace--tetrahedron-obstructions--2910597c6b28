@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Steps
+module
+
+public import IntegrableSystems.Simplex.TGL2BirCurveGeneric.Steps
 
 /-!
 # Generic T-GL2-BIR for the lower-triangular curve families `[[a(t), 0], [c₁ t + c₀, δ]]`
@@ -27,6 +29,8 @@ Proof.
 The theorem uses neither generic reverse uniqueness nor characteristic zero. It does not assert
 that the hypothesis is satisfiable for a given `a`; for `a = t` it is (Sergeev (γ)).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2BirCurveGeneric.LowerTriangular
 

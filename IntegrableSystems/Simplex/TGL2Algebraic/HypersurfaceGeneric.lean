@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Generic
-import IntegrableSystems.Simplex.TGL2Algebraic.HypersurfaceSlice
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Generic
+public import IntegrableSystems.Simplex.TGL2Algebraic.HypersurfaceSlice
 
 /-!
 # The hypersurface family `[[a, γ (1 - a)], [c, d]]`: generic local uniqueness
@@ -14,6 +16,8 @@ zero, with `Generically` as in `Generic.lean`:
   `HypersurfaceWitness.lean` uses it to pass from one rational witness to a generic
   tetrahedron discrepancy.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic.Hypersurface
 

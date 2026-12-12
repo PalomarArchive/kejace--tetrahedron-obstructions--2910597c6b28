@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2Cover
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Cover
 
 /-!
 # S3.H: generic unique simple solvability forces degree one
@@ -21,6 +23,8 @@ Scope: only the *simple-root* notion of unique solvability. The multi-valued / r
 S3.H-rad, consistency of any equation, N2, O2 and BHCC remain open. No bridge to the 4D
 predicate `UniquelySolvableAt` of `BHCC/Spec.lean` is claimed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

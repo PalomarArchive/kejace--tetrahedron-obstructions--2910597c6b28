@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.TropicalHirota
-import IntegrableSystems.Simplex.TrackT.HirotaPositive
-import Mathlib.Algebra.Order.Positive.Field
-import Mathlib.RingTheory.HahnSeries.Lex
-import Mathlib.RingTheory.HahnSeries.Summable
+module
+
+public import IntegrableSystems.Simplex.TropicalHirota
+public import IntegrableSystems.Simplex.TrackT.HirotaPositive
+public import Mathlib.Algebra.Order.Positive.Field
+public import Mathlib.RingTheory.HahnSeries.Lex
+public import Mathlib.RingTheory.HahnSeries.Summable
 
 /-!
 # The tropical Hirota map over every ordered group, by tropicalization
@@ -35,6 +37,8 @@ Not proved here: that `ybPos` is the Kakei–Nimmo–Willox H_III^B map in their
 only used as a positive lift of `ybMap`); the identification with the combinatorial R of A₁⁽¹⁾;
 any statement about lattice equations or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TropicalHirota
 

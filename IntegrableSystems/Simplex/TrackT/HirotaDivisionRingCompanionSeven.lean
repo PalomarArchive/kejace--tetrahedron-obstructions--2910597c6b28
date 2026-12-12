@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverses
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverses
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingTetrahedron
 
 /-!
 # Pointwise Hirota first/inverse-third entwining
@@ -9,6 +11,8 @@ The literal third inverse is retained. Four actual right-call charts and
 the reconstructed ordinary seed actual eight-call domain imply the identity and all eight
 actual local-call charts. No total companion relation is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingCompanionSeven
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.CharacterMixedVolume
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.CharacterMixedVolume
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 
 /-!
 # Geometric transport and exclusion of one-dimensional supports
@@ -8,6 +10,8 @@ The characteristic invariant is transported through actual real convex hulls.
 In particular, adding lattice points inside a segment cannot turn its even
 characteristic mixed volume into one.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Pointwise

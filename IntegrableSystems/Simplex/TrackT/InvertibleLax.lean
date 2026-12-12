@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LaxLabelReduction
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import IntegrableSystems.Simplex.TrackT.LaxLabelReduction
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # The shared invertible two-by-two formulation
@@ -9,6 +11,8 @@ candidate output retained. The only extra hypothesis is nonzero determinant of
 each matrix. The target is equivalent to the inclusion-family problem on sets of
 invertible matrices. The equivalence does not prove either formulation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.InvertibleLax
 

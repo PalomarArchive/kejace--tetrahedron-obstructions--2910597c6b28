@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-!
 # Multiplicative structure of the prescribed local-tetrahedron embeddings
@@ -8,6 +10,8 @@ The four literal three-by-three embeddings into six-by-six matrices preserve
 multiplication and the identity. Units can therefore be cancelled in the actual
 local equation. No four-simplex identity or factorization uniqueness is inferred.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.LocalTetrahedronEmbedding
 

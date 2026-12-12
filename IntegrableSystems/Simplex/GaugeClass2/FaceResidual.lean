@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.GaugeClass2.Rigid
-import IntegrableSystems.Simplex.TGL2Birational.Family
-import IntegrableSystems.Simplex.TGL2BirSurface.Family
-import IntegrableSystems.Simplex.TGL2BirSurface2.Family
+module
+
+public import IntegrableSystems.Simplex.GaugeClass2.Rigid
+public import IntegrableSystems.Simplex.TGL2Birational.Family
+public import IntegrableSystems.Simplex.TGL2BirSurface.Family
+public import IntegrableSystems.Simplex.TGL2BirSurface2.Family
 
 /-!
 # Face-supported residual gauge: a necessary condition for the tetrahedron equation
@@ -41,6 +43,8 @@ elements at generic endpoints are not face-supported (informal computation, not 
 for the hyperplane family a face-`012` residual at a generic tuple forces `p₀ = p₁ = p₂ = λ` and
 then `λ = 1`), so the face criterion does not detect their failure.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass2
 

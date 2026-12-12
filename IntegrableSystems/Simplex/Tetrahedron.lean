@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.Refactorization
-import Mathlib.Tactic.NormNum
+module
+
+public import IntegrableSystems.Simplex.Refactorization
+public import Mathlib.Tactic.NormNum
 
 /-!
 # The functional tetrahedron identity for the star-triangle map
@@ -14,6 +16,8 @@ step denominators are computed explicitly. The independent unique-refactorizatio
 is in `Refactorization.lean`; the composition proof here uses rational identities directly.
 No essentially four-dimensional scalar cube equation is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.Tetrahedron
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingSevenGuard
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingSevenGuard
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseEntwining
 
 /-!
 # Literal inverse mixed Hirota entwining on its actual call domain
@@ -9,6 +11,8 @@ ordered forward `en7` equation over the opposite scalar division ring.
 The literal quadruple is `(firstInverse, firstInverse, third, third)`.
 Every actual input and chart is transported explicitly.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingInverseSeven
 

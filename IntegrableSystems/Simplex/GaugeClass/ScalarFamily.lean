@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
+module
+
+public import IntegrableSystems.Simplex.GaugeClass.Tetrahedron
 
 /-!
 # A tetrahedron map whose six-factor product is not injective on reachable states
@@ -31,6 +33,8 @@ fibres. Any algebraic form of the conjecture must therefore exclude this case, f
 excluding a positive-dimensional part of the gauge that preserves the family and commutes with
 the local map, or by requiring separable local fibres.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass
 

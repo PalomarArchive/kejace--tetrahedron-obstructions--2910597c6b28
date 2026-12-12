@@ -1,12 +1,14 @@
-import Mathlib.Algebra.MvPolynomial.Basic
-import Mathlib.Analysis.Convex.Hull
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.FieldTheory.IsAlgClosed.Basic
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
-import Mathlib.LinearAlgebra.Matrix.Notation
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.RingTheory.Etale.Basic
-import Mathlib.RingTheory.Finiteness.Basic
+module
+
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.RingTheory.Etale.Basic
+public import Mathlib.RingTheory.Finiteness.Basic
 
 /-!
 # Comparator challenge: Tetrahedron Refactorization flagship theorems
@@ -14,6 +16,8 @@ import Mathlib.RingTheory.Finiteness.Basic
 Trusted statements importing ONLY Mathlib, judged by `lake comparator`
 (Lean + NanoDa + `con-ron`) against `Solution.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TetrahedronColDirEtale
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass5.ConstantStab
-import IntegrableSystems.Simplex.GaugeClass.SixFactor
+module
+
+public import IntegrableSystems.Simplex.GaugeClass5.ConstantStab
+public import IntegrableSystems.Simplex.GaugeClass.SixFactor
 
 /-!
 # The admissible group `Σ₃`: local and global gauge equivariance
@@ -36,6 +38,8 @@ field and every shared family, why those conditions cannot exclude it.
   is exactly the `3`-torsion of this two-dimensional torus). The tetrahedron equation then holds
   only if the endpoint gauge element, which lies in this group, is trivial.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass6
 

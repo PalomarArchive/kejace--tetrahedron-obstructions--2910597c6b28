@@ -1,4 +1,6 @@
-import IntegrableSystems.Variational.Multiform.DilogOppositePairVariation
+module
+
+public import IntegrableSystems.Variational.Multiform.DilogOppositePairVariation
 
 /-!
 # A single outer-product factor in each opposite-pair dilogarithm Hessian
@@ -6,6 +8,8 @@ import IntegrableSystems.Variational.Multiform.DilogOppositePairVariation
 The statements concern actual logarithmic directions on the explicit face chart.
 The scalar factor may vanish. No separate matrix-rank assertion is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.DilogHessianFactorization
 

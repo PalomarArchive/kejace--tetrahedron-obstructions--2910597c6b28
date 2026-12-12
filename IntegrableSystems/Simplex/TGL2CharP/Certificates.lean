@@ -1,8 +1,10 @@
-import IntegrableSystems.Simplex.TGL2CharP.TriangularCast
-import IntegrableSystems.Simplex.TGL2CharP.Hypersurface
-import IntegrableSystems.Simplex.TGL2CharP.Birational
-import IntegrableSystems.Simplex.TGL2Algebraic.HypersurfaceWitness
-import IntegrableSystems.Simplex.TGL2Birational.Witness
+module
+
+public import IntegrableSystems.Simplex.TGL2CharP.TriangularCast
+public import IntegrableSystems.Simplex.TGL2CharP.Hypersurface
+public import IntegrableSystems.Simplex.TGL2CharP.Birational
+public import IntegrableSystems.Simplex.TGL2Algebraic.HypersurfaceWitness
+public import IntegrableSystems.Simplex.TGL2Birational.Witness
 
 /-!
 # Certified rational witnesses: every characteristic outside a few small primes
@@ -26,6 +28,8 @@ is either `okPow N k`, "divides `N ^ k`", which is safe in every field with `N â
 The integer witnesses were found by random search over `GF(p)`
 (`scripts/cas/tgl2_charp/search_fp.py`); the search is discovery data only.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2CharP
 

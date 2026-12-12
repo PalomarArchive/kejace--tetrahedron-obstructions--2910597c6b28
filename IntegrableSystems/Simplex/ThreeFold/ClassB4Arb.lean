@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.ThreeFold.RatFuncJet
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.RatFuncJet
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-!
 # Complete Elimination of Arbitrary-Degree Class `B₄` 3-Folds (`F₁(ρ) a + F₂(ρ) b + F₃(ρ) c = 0`)
@@ -34,6 +36,8 @@ By `ratFunc_exists_hasOrdVal`, write `F_r(ρ) = c_r ρ^{v_r} (1 + O(ρ))` at `ρ
    `b / a` has `ε`-valuation `-2 (v₂ - v₁)` on the left path versus `-4 v₂ + 2 v₃ + 2 v₁` on the
    right path, differing by `2 (v₃ - v₂) ≠ 0` — again refuting both `GL₂`-TE and `PGL₂`-TE.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB4Arb
 

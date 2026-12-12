@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.SecondCompanionEntwining
+module
+
+public import IntegrableSystems.Simplex.TrackT.SecondCompanionEntwining
 
 /-!
 # The seventh companion entwining equation
@@ -7,6 +9,8 @@ Kassotakis, arXiv:2410.06888, §4 `en7`, uses the first companion and
 the inverse of the third companion. The proof below needs only their
 two exact graph relations, over an arbitrary carrier.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.CompanionSeven
 

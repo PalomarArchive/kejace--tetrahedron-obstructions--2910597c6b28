@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingFactorization
-import Mathlib.Algebra.Group.Opposite
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaDivisionRingFactorization
+public import Mathlib.Algebra.Group.Opposite
 
 /-!
 # The ordered Hirota tetrahedron identity on its actual path domain
@@ -10,6 +12,8 @@ opposite monoid, without transposing noncommuting matrix entries. Every actual
 local call has the existing explicit nonzero chart. No formula is identified
 with its ordered inverse, and no scalar lattice consistency is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaDivisionRingTetrahedron
 

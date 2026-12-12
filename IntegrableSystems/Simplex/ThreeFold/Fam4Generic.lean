@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.ThreeFold.Fam4Family
-import IntegrableSystems.Simplex.TGL2Birational.Generic
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.Fam4Family
+public import IntegrableSystems.Simplex.TGL2Birational.Generic
 
 /-!
 # Family 4 (`a d + β b c + γ b d + δ c d = 0`): generic birationality for all `γ, δ ≠ 0`
@@ -18,6 +20,8 @@ Nonvanishing of the guard polynomial for all `β` and `γ, δ ≠ 0` is proved u
 points `((1/γ, 0, 1), (1/γ, 0, 1), (0, ±1/δ, 1))`, where `guard` takes the values
 `-(δ + 1) / (δ³ γ²)` and `(δ - 1) / (δ³ γ²)`, which cannot both vanish.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.Fam4
 

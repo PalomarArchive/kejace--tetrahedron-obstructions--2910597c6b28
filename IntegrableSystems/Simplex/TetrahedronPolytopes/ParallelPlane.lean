@@ -1,9 +1,14 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.RankDeficiency
-import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeGeometry
-import Mathlib.MeasureTheory.Measure.Prod
-import Mathlib.Topology.Order.Compact
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.RankDeficiency
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.LatticeGeometry
+public import Mathlib.MeasureTheory.Measure.Prod
+public import Mathlib.Topology.Order.Compact
 
 /-! Lebesgue volume of convex extrusion and its projected-area coefficient. -/
+
+@[expose] public section
+
 noncomputable section
 open scoped Pointwise
 open MeasureTheory

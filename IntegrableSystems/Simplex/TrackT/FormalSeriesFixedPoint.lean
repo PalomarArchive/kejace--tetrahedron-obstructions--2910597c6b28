@@ -1,6 +1,8 @@
-import Mathlib.RingTheory.PowerSeries.Basic
-import Mathlib.Logic.Function.Iterate
-import Mathlib.Tactic
+module
+
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.Logic.Function.Iterate
+public import Mathlib.Tactic
 
 /-!
 # Coefficientwise fixed points of order-raising formal maps
@@ -9,6 +11,8 @@ A map which improves agreement of coefficient prefixes by one degree has a
 unique fixed point. The construction is coefficientwise and needs neither an
 analytic topology nor an unproved multivariate inverse-function theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FormalSeriesFixedPoint
 

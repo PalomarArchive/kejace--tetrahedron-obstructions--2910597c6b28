@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharZero.Block
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.Block
 
 /-!
 # The total local map of the formal block when six is invertible
@@ -8,6 +10,8 @@ every input, and it is the only solution among all candidate outputs in the
 same carrier. The carrier is all of `(k⟦t⟧)³`; no constant term is fixed and
 no chart is chosen. The coefficient field `k` only needs `6 ≠ 0`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

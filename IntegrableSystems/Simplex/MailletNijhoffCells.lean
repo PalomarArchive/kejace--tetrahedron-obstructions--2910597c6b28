@@ -1,7 +1,9 @@
-import IntegrableSystems.Geometry.CubeFacets
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Prod
+module
+
+public import IntegrableSystems.Geometry.CubeFacets
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
 
 /-!
 # The ordered spin cells in Maillet--Nijhoff's four-simplex weight identity
@@ -12,6 +14,8 @@ The two independently summed central spins are different vertices of a five-cube
 This is a cell-incidence and reconstruction theorem, not a proof that arbitrary
 weights satisfy the identity or that one missing scalar spin is determined uniquely.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.MailletNijhoffCells
 

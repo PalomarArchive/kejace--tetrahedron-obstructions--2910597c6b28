@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.HirotaFirstCompanionEntwining
-import IntegrableSystems.Simplex.TrackT.HirotaCompanionSeven
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaFirstCompanionEntwining
+public import IntegrableSystems.Simplex.TrackT.HirotaCompanionSeven
 
 /-!
 # The three literal inverse Hirota companion equations
@@ -10,6 +12,8 @@ The inverse formulas equal the corresponding original formulas over a field.
 Every actual supported prefix and every local chart is transported explicitly;
 the generic total-inverse theorem is not used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaInverseEquations
 

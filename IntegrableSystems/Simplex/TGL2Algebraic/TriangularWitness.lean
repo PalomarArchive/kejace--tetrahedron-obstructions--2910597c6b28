@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Generic
-import IntegrableSystems.Simplex.TGL2Algebraic.TriangularSlice
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Generic
+public import IntegrableSystems.Simplex.TGL2Algebraic.TriangularSlice
 
 /-!
 # The triangular family `[[a, a - 1], [0, d]]` fails the tetrahedron equation at a rational point
@@ -20,6 +22,8 @@ checked by exact arithmetic in the kernel (`norm_num`); nothing is imported from
 The witness was found by an exact rational point search
 (`scripts/cas/tgl2_algebraic/`), which is discovery data only.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic
 

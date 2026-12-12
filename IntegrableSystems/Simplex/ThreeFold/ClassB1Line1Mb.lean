@@ -1,7 +1,11 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Base
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1MbS1
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1MbS2
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1MbS3
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Base
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1MbS1
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1MbS2
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Line1MbS3
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1Line1Mb
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.PolynomialDifferentialTetrahedron
-import Mathlib.FieldTheory.Finite.Polynomial
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.PolynomialDifferentialTetrahedron
+public import Mathlib.FieldTheory.Finite.Polynomial
+public import Mathlib.Tactic
 
 /-!
 # Finite-grid degree bounds recover the polynomial tangent implication
@@ -10,6 +12,8 @@ path identity whenever every individual-variable degree of both actual four-step
 paths is below the field cardinality. Formal equality then transports to arbitrary
 coefficient rings and to the original full tangent map with its actual backgrounds.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.FiniteFieldTangentCriterion
 

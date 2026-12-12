@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.YBSubquotient.Criterion
-import IntegrableSystems.Simplex.GaugeClass7.TriGeneric
+module
+
+public import IntegrableSystems.Simplex.YBSubquotient.Criterion
+public import IntegrableSystems.Simplex.GaugeClass7.TriGeneric
 
 /-!
 # Instantiating the Yang–Baxter subquotient criterion on the surface `X_g`
@@ -26,6 +28,8 @@ This file proves:
    generically over characteristic zero), reusing `TriFamily` and `TriGeneric` with no duplicated
    local-map boilerplate and no large intermediate polynomials.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.YBSubquotient.Xg
 

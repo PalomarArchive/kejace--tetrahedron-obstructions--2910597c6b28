@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TrackT.RankOneMonomialLaxFolklore
-import Mathlib.Data.Fintype.Card
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.TrackT.RankOneMonomialLaxFolklore
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Tactic
 
 /-!
 # Sharp lower bound for top-row rank-one `T-LAX` (`|X| ≤ 3`)
@@ -20,6 +22,8 @@ In particular:
 Combined with `FourLabelRankOneLaxCounterexample`, this establishes `|X| = 4` as the exact
 minimum carrier size for top-row rank-one counterexamples to `FolkloreClaimLax` over every field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.OP7Smallest.TopRowRankOneLowerBound
 

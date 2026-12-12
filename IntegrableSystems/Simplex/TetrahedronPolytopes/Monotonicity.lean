@@ -1,10 +1,14 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.GenericLifting
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Subdivision
-import IntegrableSystems.Simplex.TetrahedronPolytopes.FineGeneric
-import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedVolumePositivity
-import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedCellVolume
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.GenericLifting
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Subdivision
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.FineGeneric
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedVolumePositivity
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.MixedCellVolume
 
 /-! Strict mixed-cell preservation under perturbations of finite height data. -/
+
+@[expose] public section
 
 noncomputable section
 open scoped BigOperators Pointwise

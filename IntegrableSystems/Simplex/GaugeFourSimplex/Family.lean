@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.TGL2Birational.Family
-import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
-import IntegrableSystems.Simplex.GaugeFourSimplex.Suspension
+module
+
+public import IntegrableSystems.Simplex.TGL2Birational.Family
+public import IntegrableSystems.Simplex.TrackT.LocalTetrahedron3x3
+public import IntegrableSystems.Simplex.GaugeFourSimplex.Suspension
 
 /-!
 # A shared `3 × 3` family whose local tetrahedron equation is birational
@@ -40,6 +42,8 @@ birational tetrahedron-type map of `TGL2Birational`:
 
 The 4-simplex equation is treated in `Witness.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeFourSimplex
 

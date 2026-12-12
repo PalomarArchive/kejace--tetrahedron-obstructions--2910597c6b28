@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Algebraic.Claim
-import IntegrableSystems.Simplex.GaugeFourSimplex.Witness
+module
+
+public import IntegrableSystems.Simplex.TGL2Algebraic.Claim
+public import IntegrableSystems.Simplex.GaugeFourSimplex.Witness
 
 /-!
 # S-GAUGE at N = 4: a birational local tetrahedron map that is not a 4-simplex map
@@ -33,6 +35,8 @@ counterexample `R₃` of `TGL2Birational`, and the 4-simplex discrepancy is the 
 discrepancy of `R₃` on six of the ten slots. Nothing is claimed about families whose local
 map couples all four labels, about other label dimensions, or about positive characteristic.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeFourSimplex
 

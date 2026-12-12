@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.TGL2Finite.TwoSided
-import IntegrableSystems.Simplex.TGL2Finite.SmallFamilies
-import Mathlib.NumberTheory.Fermat
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.TwoSided
+public import IntegrableSystems.Simplex.TGL2Finite.SmallFamilies
+public import Mathlib.NumberTheory.Fermat
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 
 /-!
 # The fields the twisted triangular counterexample does not reach
@@ -30,6 +32,8 @@ either entry. `triangular_inclusion_zmod_two`: over the field with two elements 
 triangular set with the original local iff is a tetrahedron map (all diagonal entries are `1`).
 Non-triangular sets over `ZMod 2`, and all other fields of the list, are not decided here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Finite
 

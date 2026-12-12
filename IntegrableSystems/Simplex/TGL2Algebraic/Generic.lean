@@ -1,7 +1,9 @@
-import IntegrableSystems.Simplex.RefactorizationPrinciple
-import Mathlib.Algebra.CharZero.Infinite
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.Tactic
+module
+
+public import IntegrableSystems.Simplex.RefactorizationPrinciple
+public import Mathlib.Algebra.CharZero.Infinite
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.Tactic
 
 /-!
 # Generic statements and rational dependence along the two tetrahedron paths
@@ -28,6 +30,8 @@ regular is a discrepancy at a generic point.
 Nothing here depends on a particular matrix family. No symbolic expansion of composed maps
 is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TGL2Algebraic
 

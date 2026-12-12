@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.GaugeClass7.TriGeneric
-import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
+module
+
+public import IntegrableSystems.Simplex.GaugeClass7.TriGeneric
+public import IntegrableSystems.Simplex.GaugeClass3.GenericRigid
 
 /-!
 # The local map of `X_g` satisfies the tetrahedron equation
@@ -24,6 +26,8 @@ be `1` (`gauge_eq_one_of_light`). Then the endpoints agree by local uniqueness
 (`GaugeClass3.paths_eq_of_gauge_one`). The generic form uses dominance of the step maps
 (`TriGeneric.dominantSteps`) to put the eight calls in `Domain g` at a generic state.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7.Tri
 

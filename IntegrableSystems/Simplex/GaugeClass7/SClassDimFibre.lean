@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass7.SClassDimClaim
+module
+
+public import IntegrableSystems.Simplex.GaugeClass7.SClassDimClaim
 
 /-!
 # S-CLASS-DIM is false: the six-factor product of `X_g` is not generically injective
@@ -29,6 +31,8 @@ rational in `(x, s)`, with `yOf x 0 = x`.
 `sClassDim_counterexample`, `not_sClassDimClaim_two`: with `imagePreserving_poly_eq_one` (the
 residual set is trivial) this refutes `SClassDimClaim K 2` over every field of characteristic zero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass7.Tri
 

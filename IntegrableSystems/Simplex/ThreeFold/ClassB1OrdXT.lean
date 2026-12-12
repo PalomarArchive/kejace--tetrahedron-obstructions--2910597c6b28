@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1Jet
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1Jet
 
 /-!
 # Two-Scale `OrdX + TJet` Step Engine (`ClassB1OrdXT`)
@@ -12,6 +14,8 @@ Every `OrdX + TJet` step requires **ONLY**:
 3. Zero higher-order Taylor perturbations from `F₀, F₁, F₂, F₃` (100% killed by `hasOrdVal_eval_ratFunc`
    in the outer `X`-variable!).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1OrdXT
 

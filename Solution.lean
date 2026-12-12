@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TetrahedronColDirEtale
-import IntegrableSystems.Simplex.TetrahedronPolytopes
+module
+
+public import IntegrableSystems.Simplex.TetrahedronColDirEtale
+public import IntegrableSystems.Simplex.TetrahedronPolytopes
 
 /-!
 # Comparator solution for Tetrahedron Refactorization

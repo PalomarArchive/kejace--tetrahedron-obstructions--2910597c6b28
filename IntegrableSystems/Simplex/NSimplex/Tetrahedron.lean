@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.NSimplex.Relabel
-import IntegrableSystems.Simplex.GroupTetrahedronMaps
+module
+
+public import IntegrableSystems.Simplex.NSimplex.Relabel
+public import IntegrableSystems.Simplex.GroupTetrahedronMaps
 
 /-!
 # The case `N = 3`: the functional tetrahedron equation
@@ -13,6 +15,8 @@ left/right N-simplex paths are its left/right four-flip paths (`leftPath_lift3`,
 `RefactorizationPrinciple.tetrahedron_of_refactorization` with exactly its hypotheses
 (`tetrahedron_of_refactorization_of_nSimplex`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.NSimplex
 

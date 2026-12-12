@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass4.NGlobal.Edges
+module
+
+public import IntegrableSystems.Simplex.GaugeClass4.NGlobal.Edges
 
 /-!
 # The global gauge lemma for the N-simplex matrix product, every `N`
@@ -17,6 +19,8 @@ lemma of `Edges.lean` this gives:
   `isNSimplexMap_iff_torus_trivial'`, plus `endpoints_torus` and `injOn_of_rightRigid`.
 * `gaugeLemmaOn_torus_four`: the case `N = 4` (ten factors, twenty-dimensional torus).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass4.NGlobal
 

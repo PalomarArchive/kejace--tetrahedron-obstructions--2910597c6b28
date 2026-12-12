@@ -1,7 +1,9 @@
-import Mathlib.RingTheory.Artinian.Module
-import Mathlib.Order.Filter.Cofinite
-import Mathlib.LinearAlgebra.Multilinear.Basic
-import Mathlib.Data.Fin.VecNotation
+module
+
+public import Mathlib.RingTheory.Artinian.Module
+public import Mathlib.Order.Filter.Cofinite
+public import Mathlib.LinearAlgebra.Multilinear.Basic
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Uniform vanishing in finite-dimensional spaces of functions
@@ -10,6 +12,8 @@ A descending-chain condition on the value space gives one filter-large set on wh
 all eventual linear identities already hold pointwise. No regularity of the functions
 or topology on their values is required.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.FilterLinearSpan
 

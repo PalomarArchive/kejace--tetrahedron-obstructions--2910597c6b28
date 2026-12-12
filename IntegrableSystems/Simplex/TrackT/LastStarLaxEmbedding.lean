@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
+module
+
+public import IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
 
 /-!
 # Recovery of the vertex star at the end of the Lax product
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
 Recovering the last three factors allows right cancellation. The original
 local uniqueness then recovers the opposite face from the right path's last step.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.InvertibleLaxEmbedding
 

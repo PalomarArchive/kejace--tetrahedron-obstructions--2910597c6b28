@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # Column directions and affine transport
@@ -14,6 +16,8 @@ Only elementary transport and affine geometry are treated here. Normalization,
 étale covering theory and the implication from unique outputs to birationality
 of the column-direction map are separate obligations of the paper.
 -/
+
+@[expose] public section
 
 noncomputable section
 

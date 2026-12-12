@@ -1,4 +1,6 @@
-import IntegrableSystems.Variational.Multiform.QuadraticWaveObstruction
+module
+
+public import IntegrableSystems.Variational.Multiform.QuadraticWaveObstruction
 
 /-!
 # Every stationary affine-quadratic BKP action is constant
@@ -8,6 +10,8 @@ action's first variation. Over a field with `2 ≠ 0`, the previously proved wav
 span then forces both parts to vanish off shell. For actual density coboundaries,
 the constant terms cancel, so the action is identically zero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Variational.Multiform.AffineQuadraticObstruction
 

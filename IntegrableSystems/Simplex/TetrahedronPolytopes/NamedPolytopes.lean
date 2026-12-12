@@ -1,8 +1,12 @@
-import IntegrableSystems.Simplex.TetrahedronPolytopes.Candidates
-import IntegrableSystems.Simplex.TetrahedronPolytopes.PolytopeGeometry
+module
+
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.Candidates
+public import IntegrableSystems.Simplex.TetrahedronPolytopes.PolytopeGeometry
 
 /-! The polytopes in the classification, with the negative triangle given
 literally by negation. The checked list uses its translate by (1,1,1). -/
+
+@[expose] public section
 
 open scoped Pointwise
 namespace IntegrableSystems.Simplex.TetrahedronPolytopes

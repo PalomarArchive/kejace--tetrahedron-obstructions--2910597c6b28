@@ -1,11 +1,15 @@
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB1
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB2a1
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB2a2
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB2c
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB2b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB3a
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB3b
-import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB4
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB1
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB2a1
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB2a2
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB2c
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB2b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB3a
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB3b
+public import IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB4
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.ClassB1PlaneB
 

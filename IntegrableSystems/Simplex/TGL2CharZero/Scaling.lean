@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TGL2CharZero.Counterexample
+module
+
+public import IntegrableSystems.Simplex.TGL2CharZero.Counterexample
 
 /-!
 # Homogeneity of the formal Lax map and the unit witness
@@ -15,6 +17,8 @@ Dividing by `3^5` gives the coefficients of the two actual paths of this unit
 witness at degree four of the `a`-coordinate of slot 1: `0` and `1/9`. Modulo
 five these are `0` and `4`, the values of the characteristic-five theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

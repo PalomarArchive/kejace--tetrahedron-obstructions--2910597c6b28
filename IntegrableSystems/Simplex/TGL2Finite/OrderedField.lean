@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TGL2Finite.TwistedTriangular
-import Mathlib.Algebra.Ring.Subring.Units
+module
+
+public import IntegrableSystems.Simplex.TGL2Finite.TwistedTriangular
+public import Mathlib.Algebra.Ring.Subring.Units
 
 /-!
 # The twisted triangular family over an ordered field
@@ -13,6 +15,8 @@ It has the original all-input/all-output local iff and its map is not a tetrahed
 gives a characteristic-zero failure of the invertible shared-family claim with rational
 entries and no formal power series; the carrier is infinite.
 -/
+
+@[expose] public section
 
 noncomputable section
 

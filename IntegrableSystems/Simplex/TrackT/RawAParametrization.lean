@@ -1,5 +1,7 @@
-import IntegrableSystems.Simplex.TrackT.RawACoreParametrization
-import IntegrableSystems.Simplex.TrackT.RawAScalarComponents
+module
+
+public import IntegrableSystems.Simplex.TrackT.RawACoreParametrization
+public import IntegrableSystems.Simplex.TrackT.RawAScalarComponents
 
 /-!
 # An exact six-unit chart of the full raw shape-A correspondence
@@ -9,6 +11,8 @@ contains all twenty coordinates of the original 6 × 6 local equation. Six
 nonzero parameters are read back from six specified output coordinates.
 Exceptional input loci and algebraic component claims remain separate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.RawAParametrization
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.ThreeFold.Fam4Generic
+module
+
+public import IntegrableSystems.Simplex.ThreeFold.Fam4Generic
 
 /-!
 # Family 4 (`a d + b c + b d + c d = 0`) fails `GL₂`-TE and `PGL₂`-TE generically
@@ -14,6 +16,8 @@ form a state at which all eight local steps of both tetrahedron paths lie in `Do
   right path), directly refuting projective `PGL₂`-TE as well as `GL₂`-TE!
 * `generically_discrepancy`, `not_generically_tetrahedron`: generic `GL₂`-TE failure.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.ThreeFold.Fam4
 

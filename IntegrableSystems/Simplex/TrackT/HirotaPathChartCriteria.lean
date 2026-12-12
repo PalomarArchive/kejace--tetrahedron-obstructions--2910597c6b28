@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
+module
+
+public import IntegrableSystems.Simplex.TrackT.HirotaTetrahedron
 
 /-!
 # Smaller actual-call criteria for the Hirota ordinary path chart
@@ -7,6 +9,8 @@ The regular eight-call chart can be recovered from specified smaller sets
 of actual input charts. The intermediate prefixes used below require only
 their stated nonzero denominators, not the desired final path-domain conclusion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.TrackT.HirotaPathChartCriteria
 

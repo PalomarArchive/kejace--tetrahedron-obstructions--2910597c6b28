@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodAlgebra
+module
+
+public import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodAlgebra
 
 /-!
 # Exact local Lax realization of the formal contraction
@@ -6,6 +8,8 @@ import IntegrableSystems.Simplex.TrackT.FormalNeighborhoodAlgebra
 The formal fixed point solves the original matrix equation on every input,
 with uniqueness among every candidate output in the same carrier.
 -/
+
+@[expose] public section
 
 noncomputable section
 

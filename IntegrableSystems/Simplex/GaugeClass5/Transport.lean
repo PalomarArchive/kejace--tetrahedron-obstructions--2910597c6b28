@@ -1,4 +1,6 @@
-import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
+module
+
+public import IntegrableSystems.Simplex.GaugeClass4.LocalGauge
 
 /-!
 # Relation transport and the uniqueness constraints on relations
@@ -34,6 +36,8 @@ constant-stabilizer reduction of S-RIGID (`scripts/cas/gauge_class4/fb_sigma.py`
 The reverse three-factor gauge lemma (`exists_rgauge_of_rprod3_eq`) is obtained from
 `GaugeClass.exists_gauge3_of_prod3_eq` by transposition.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.GaugeClass5
 

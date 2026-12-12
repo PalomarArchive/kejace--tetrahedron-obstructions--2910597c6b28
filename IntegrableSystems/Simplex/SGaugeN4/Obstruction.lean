@@ -1,6 +1,8 @@
-import IntegrableSystems.Simplex.GaugeFourSimplex.Claim
-import IntegrableSystems.Simplex.GaugeFourSimplex.Obstruction
-import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
+module
+
+public import IntegrableSystems.Simplex.GaugeFourSimplex.Claim
+public import IntegrableSystems.Simplex.GaugeFourSimplex.Obstruction
+public import IntegrableSystems.Simplex.TrackT.LaxEmbeddingBridge
 
 /-!
 # Structural obstructions for coupled birational `3 × 3` families at `N = 4`
@@ -39,6 +41,8 @@ emb356`, `GaugeFourSimplex.Claim`):
    `r = (t.1, t.2 * (x.1 + 2) / (y.1 + 2))` genuinely depends on `x` and `y` — while satisfying
    the functional 4-simplex equation (`nonInert_fourSimplex`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Simplex.SGaugeN4.Obstruction
 
