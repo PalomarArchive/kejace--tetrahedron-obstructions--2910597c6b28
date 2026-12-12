@@ -35,8 +35,8 @@
 \title{Gauge obstructions to the tetrahedron\\
 and higher simplex equations:\\[4pt]
 {\Large local refactorization, rigidity, and birational classification}}
-\author{Kristoffer Josefsson}
-\date{9 December 2026\\ {\small commit \gitrev}}
+\author{Kristoffer Josefsson\thanks{Email: \href{mailto:kejace@gmail.com}{\texttt{kejace@gmail.com}}. Website: \url{https://kejace.github.io}. Lean~4 formalization: \url{https://github.com/kejace/tetrahedron-obstructions}.}}
+\date{11 December 2026\\ {\small commit \gitrev}}
 
 \begin{document}
 \maketitle
@@ -74,6 +74,10 @@ construct coupled counterexamples. Finally, we eliminate the Bazhanov--Sergeev
 $(\mathbb Z/2)^3$ endpoint sign group on a positive-half-plane branch and
 linearize the finite counterexample to RLL operators failing the quantum
 tetrahedron equation.
+
+\medskip
+\noindent\textbf{MSC 2020:} 16T25 (Primary); 37K10, 37K60, 14E05, 68V20 (Secondary).\\
+\noindent\textbf{Keywords:} tetrahedron equation, $N$-simplex equation, local Yang--Baxter refactorization, gauge torus, birational rigidity, Lean~4 formalization.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -241,7 +245,9 @@ mixed-volume count formula of Theorem~\ref{thm:count} and the
 Bernstein--Kushnirenko bridge in Theorems~\ref{thm:surfaces}
 and~\ref{thm:4d-quotient}, the bijectivity of the formal-series map for
 $\rho\ne1$, and Proposition~\ref{prop:bs-no-section} are given as paper proofs.
-The full Lean~4 development is available in the accompanying repository.
+The standalone Lean~4 development is available at
+\url{https://github.com/kejace/tetrahedron-obstructions} (main target
+\texttt{lake build TetrahedronRefactorization}).
 
 \section{Setting}\label{sec:statements}
 Throughout, $J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$. A
