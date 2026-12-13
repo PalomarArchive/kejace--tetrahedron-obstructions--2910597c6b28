@@ -8,17 +8,15 @@ project:
   description: >-
     Lean 4 / Mathlib formalization accompanying the paper "Gauge obstructions to
     the tetrahedron and higher simplex equations: local refactorization,
-    rigidity, and birational classification". The repository formalizes the
-    gauge-torus holonomy obstruction for local 2x2 matrix refactorization at
+    rigidity, and birational classification". Challenge.lean pins the two exact
+    Newton polytope classifications of Theorem 6.2: every lattice polytope in
+    R^3 of dimension >= 1 whose characteristic mixed volumes for the hyperplane
+    families d = 0 or b = 0 equal (1, 1) is a lattice translate of one of four
+    explicit d = 0 types or four explicit b = 0 types, respectively. The
+    surrounding library also formalizes the gauge-torus holonomy obstruction at
     every simplex level N, abstract group / rank-one / finite-field / formal
-    power-series / birational counterexamples, curve rigidity, and two key
-    foundational engines pinned in Challenge.lean: (1) finite formally etale
-    ring extensions of K[x_1,...,x_n] over an algebraically closed field of
-    characteristic zero are trivial (the algebraic heart of off-hyperplane
-    birational surface rigidity), and (2) the exact classification of all
-    lattice polytopes in R^3 of characteristic mixed volume (1,1) for the
-    hyperplane families d = 0 and b = 0 (yielding the four d = 0 types and four
-    b = 0 types underlying the hyperplane surface classification).
+    power-series / birational counterexamples, curve rigidity, and an
+    independent proof of the classical triviality of finite etale covers of A^n.
   authors: ["Kristoffer Josefsson"]
   responsible_maintainers: ["Kristoffer Josefsson"]
   license: "Apache-2.0"
@@ -32,17 +30,29 @@ sources:
     authors: ["Kristoffer Josefsson"]
     id: "paper/tetrahedron-refactorization.tex (this repository)"
     type: "original-proof"
-    location: "Theorems 6.1, 6.2, and supporting results throughout"
+    location: "Theorem 6.2 (Newton polytope classifications for d = 0 and b = 0)"
     relationship: "other"
     note: >-
       The formalization and companion manuscript were developed together.
-      Challenge.lean pins four flagship algebraic/polytope theorems verified by
-      Comparator; the broader library formalizes the gauge torus, counterexamples,
-      birational classifications, N = 4 hierarchy, Bazhanov-Sergeev branch
-      elimination, and RLL quantum counterexample, while six analytic/geometric
-      bridges explicitly marked (paper proof) in the manuscript remain
-      conventional paper proofs.
+      Challenge.lean pins the two exact Newton polytope classifications of
+      Theorem 6.2 verified by Comparator; the broader library also formalizes
+      the gauge torus, counterexamples, birational classifications, N = 4
+      hierarchy, Bazhanov-Sergeev branch elimination, and RLL quantum
+      counterexample, while six analytic/geometric bridges explicitly marked
+      (paper proof) in the manuscript remain conventional paper proofs.
     author_endorsement: "participated"
+  - title: "Revêtements étales et groupe fondamental (SGA 1)"
+    authors: ["Alexander Grothendieck"]
+    id: "Lecture Notes in Mathematics 224, Springer (1971); arXiv:math/0206203"
+    type: "book"
+    relationship: "background"
+    note: >-
+      Classical triviality of integral finite étale covers of affine space A^n
+      over an algebraically closed field of characteristic zero, invoked in the
+      manuscript's Theorem 6.1 birational rigidity argument. The surrounding
+      library proves this independently in TetrahedronColDirEtale.lean; it is
+      not included among the Comparator targets in Challenge.lean.
+    author_endorsement: "n/a"
   - title: "Tetrahedral Zamolodchikov algebras corresponding to Baxter's L-operators"
     authors: ["I. G. Korepanov"]
     id: "doi:10.1007/BF02099459; arXiv:hep-th/9212108"
@@ -62,35 +72,23 @@ related_formalizations: []
 
 status:
   scope: >-
-    Challenge.lean pins four flagship theorems verified by Comparator:
-    finite_formallyEtale_mvPolynomial_bijective,
-    finite_formallyEtale_affinePlane_bijective, thm_polytopes_d0, and
-    thm_polytopes_b0. The surrounding library (630+ modules) proves the gauge
-    torus obstruction, one-sided rigidity, subquotient descent, finite/group/
-    rank-one/power-series/birational counterexamples, birational curve/three-fold
-    classifications, N = 4 strata, Bazhanov-Sergeev sign elimination, and RLL
-    counterexample with zero sorry and standard axioms only. As transparently
-    marked (paper proof) in paper/tetrahedron-refactorization.tex, six bridges
-    (the normalization/branch-locus step of Theorem 6.1, the mixed-volume count
-    and Bernstein-Kushnirenko bridge in Theorems 6.2 and 7.2, formal-series
+    Challenge.lean pins the two Newton polytope classification theorems of
+    Theorem 6.2 verified by Comparator: thm_polytopes_d0 and thm_polytopes_b0.
+    The surrounding library (630+ modules) proves the gauge torus obstruction,
+    one-sided rigidity, subquotient descent, finite/group/rank-one/power-series/
+    birational counterexamples, birational curve/three-fold classifications,
+    N = 4 strata, Bazhanov-Sergeev sign elimination, RLL counterexample, and an
+    independent proof of finite etale cover triviality for A^n with zero sorry
+    and standard axioms only. As transparently marked (paper proof) in
+    paper/tetrahedron-refactorization.tex, six bridges (the normalization/
+    branch-locus step of Theorem 6.1, the mixed-volume count and
+    Bernstein-Kushnirenko bridge in Theorems 6.2 and 7.2, formal-series
     bijectivity for rho != 1, and Proposition 8.3) remain conventional paper
     proofs and are not claimed as formalized.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
   main_results:
-    - declaration: "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_mvPolynomial_bijective"
-      file: "IntegrableSystems/Simplex/TetrahedronColDirEtale.lean"
-      sorry_count: 0
-      axioms: ["propext", "Classical.choice", "Quot.sound"]
-      comparator_config: "comparator.json"
-      literature_dependencies: []
-    - declaration: "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_affinePlane_bijective"
-      file: "IntegrableSystems/Simplex/TetrahedronColDirEtale.lean"
-      sorry_count: 0
-      axioms: ["propext", "Classical.choice", "Quot.sound"]
-      comparator_config: "comparator.json"
-      literature_dependencies: []
     - declaration: "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_d0"
       file: "IntegrableSystems/Simplex/TetrahedronPolytopes.lean"
       sorry_count: 0
@@ -126,34 +124,23 @@ automation:
 
 fidelity:
   divergences: >-
-    Challenge.lean exposes four self-contained flagship algebraic/convex-geometry
-    theorems (finite formally etale rigidity of affine n-space and the lattice
-    polytope classifications for d = 0 and b = 0) rather than every theorem of
-    the manuscript. The six steps explicitly marked (paper proof) in
-    paper/tetrahedron-refactorization.tex are not formalized.
+    Challenge.lean focuses on the two exact lattice-polytope classification
+    theorems for d = 0 and b = 0 hyperplane surfaces (Theorem 6.2) rather than
+    every theorem of the manuscript. The six steps explicitly marked (paper
+    proof) in paper/tetrahedron-refactorization.tex are not formalized.
 
 review:
   status: "self-assessed"
   reviewers: ["Kristoffer Josefsson"]
   notes: >-
-    Challenge.lean states the four Comparator targets and all supporting
+    Challenge.lean states the two Comparator targets and all supporting
     definitions importing only Mathlib. lake comparator (comparator.json) checks
     Solution.lean against Challenge.lean using Lean's kernel together with
     NanoDa and con-ron under standard axioms only.
 
 alignment:
-  namespace: "IntegrableSystems.Simplex"
+  namespace: "IntegrableSystems.Simplex.TetrahedronPolytopes"
   statements:
-    - source: "Algebraic core of Theorem 6.1 (triviality of finite formally etale covers of A^n)"
-      lean: "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_mvPolynomial_bijective"
-      module: "IntegrableSystems.Simplex.TetrahedronColDirEtale"
-      status: "proved"
-      note: "Core algebraic rigidity theorem; the analytic branch-locus reduction is a paper proof."
-    - source: "Specialization of Theorem 6.1 to A^2"
-      lean: "IntegrableSystems.Simplex.TetrahedronColDirEtale.finite_formallyEtale_affinePlane_bijective"
-      module: "IntegrableSystems.Simplex.TetrahedronColDirEtale"
-      status: "proved"
-      note: "Exact n = 2 specialization used for off-hyperplane birational surfaces."
     - source: "Polytope classification for d = 0 hyperplane surfaces (Theorem 6.2)"
       lean: "IntegrableSystems.Simplex.TetrahedronPolytopes.thm_polytopes_d0"
       module: "IntegrableSystems.Simplex.TetrahedronPolytopes"

@@ -1,10 +1,9 @@
 module
 
-public import IntegrableSystems.Simplex.TetrahedronColDirEtale
 public import IntegrableSystems.Simplex.TetrahedronPolytopes
 
 /-!
-# Comparator solution for Tetrahedron Refactorization
+# Comparator solution for Tetrahedron Refactorization Newton polytope classifications
 
-Imports the formal proofs of the flagship statements in `Challenge.lean`.
+Imports the formal proofs of the Newton polytope classification theorems in `Challenge.lean`.
 -/
