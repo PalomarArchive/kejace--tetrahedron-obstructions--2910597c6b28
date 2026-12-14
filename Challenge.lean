@@ -33,7 +33,7 @@ abbrev R3 := Fin 3 → ℝ
 ### Character matrix triples (`d0F`, `d0R`, `b0F`, `b0R`)
 
 On the coordinate hyperplanes `H_d = {d = 0}` (coordinates `(a, b, c)`) and `H_b = {b = 0}`
-(coordinates `(a, c, d)`), the forward three-factor gauge torus `T_F` of Theorem 3.3 preserves
+(coordinates `(a, c, d)`), the forward three-factor gauge torus `T_F` of Theorem 3.5 preserves
 `A₁₂(A₁) A₁₃(A₂) A₂₃(A₃)` via
 `A₁ ↦ A₁ diag(λ, μ)`, `A₂ ↦ diag(λ⁻¹, 1) A₂ diag(1, ν)`, `A₃ ↦ diag(μ⁻¹, ν⁻¹) A₃`,
 while the reverse gauge torus `T_R` preserves `A₂₃(A₃) A₁₃(A₂) A₁₂(A₁)` via

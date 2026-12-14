@@ -74,6 +74,20 @@ sources:
     relationship: "background"
     note: "3D Bazhanov-Sergeev tetrahedron map whose endpoint sign group is analyzed."
     author_endorsement: "not-contacted"
+  - title: "Systems of equations with a single solution"
+    authors: ["A. Esterov", "G. Gusev"]
+    id: "doi:10.1016/j.jsc.2014.09.007; arXiv:1211.6763"
+    type: "article"
+    relationship: "background"
+    note: "Classifies general tuples of lattice polytopes with normalized mixed volume 1; Theorem 6.8 classifies the simultaneous forward/reverse gauge-torus image problem MV(N B_0, N B_1, N B_2) = 1 for a single polytope N under two coupled character-matrix triples."
+    author_endorsement: "not-contacted"
+  - title: "Classification of triples of lattice polytopes with a given mixed volume"
+    authors: ["G. Averkov", "C. Borger", "I. Soprunov"]
+    id: "doi:10.1007/s00454-020-00263-x; arXiv:1903.00531"
+    type: "article"
+    relationship: "background"
+    note: "Related classification of triples of 3D lattice polytopes of fixed small mixed volume; distinct from the coupled single-polytope forward/reverse character-image problem of Theorem 6.8."
+    author_endorsement: "not-contacted"
 
 related_formalizations: []
 

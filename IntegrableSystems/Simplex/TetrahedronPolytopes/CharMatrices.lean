@@ -9,7 +9,7 @@ public import Mathlib.Tactic
 
 Coordinates are row vectors `(a, b, c)` on `H_d = {d = 0}` and `(a, c, d)` on `H_b = {b = 0}`.
 The three slots have the order `(12, 13, 23)` on both sides. Each triple records the
-three-factor gauge-torus characters (`T_F` for forward, `T_R` for reverse; Theorem 3.3 of
+three-factor gauge-torus characters (`T_F` for forward, `T_R` for reverse; Theorem 3.5 of
 the manuscript) after a unimodular change of torus basis (`U ∈ GL₃(ℤ)`, `|det U| = 1`):
 `d0F` (`U = !![-1,0,-1; 0,-1,0; 0,0,-1]`), `d0R` (`U = !![1,1,0; 0,0,1; 0,1,0]`),
 `b0F` (`U = -1`), and `b0R` (`U = !![1,0,1; 0,1,0; 0,0,1]`).
