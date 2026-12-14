@@ -47,33 +47,31 @@ $A_{12}(u)A_{13}(v)A_{23}(w)=A_{23}(z)A_{13}(y)A_{12}(x)$ has a unique
 solution, defining $R:X^3\to X^3$. On an explicit sharp single-orbit locus
 $\Omega_6$, the six-factor product determines its blocks up to a free torus
 $T_6\cong(K^\times)^8$; the two tetrahedron endpoints differ by one element
-$g(s)\in T_6$, and $R$ is a tetrahedron map if and only if $g(s)=1$
-identically. This gauge lemma extends to every simplex level $N$ with torus
-dimension $2\binom{N+1}{3}$: one-sided rigidity forces $g(s)=1$, whereas a
-Yang--Baxter subquotient criterion supplies a non-rigid mechanism via quotient
-descent and fibre rigidity.
+$g(s)\in T_6$, and $R$ is a tetrahedron map iff $g(s)=1$ identically. This
+gauge lemma extends to every simplex level $N$ with torus dimension
+$2\binom{N+1}{3}$: one-sided rigidity forces $g(s)=1$, whereas a Yang--Baxter
+subquotient criterion supplies a non-rigid mechanism via quotient descent and
+fibre rigidity.
 
-Without rigidity, $g(s)$ can be nontrivial across abstract groups (minimum
-$|X|=2$ in $D_8\times C_2$), rank-one blocks (minimum $|X|=4$), finite
-invertible sets ($12$ triangular blocks over $\F_4$, versus positive
-resolution over $\F_2,\F_3$ and $2$-group-unit obstructions over $\F_9$ and
-Fermat primes), formal power series (failing at $\rho=2$, holding at $\rho=1$),
+Without rigidity, $g(s)$ can be nontrivial across groups (minimum $|X|=2$ in
+$D_8\times C_2$), rank-one blocks (minimum $|X|=4$), finite invertible sets
+($12$ triangular blocks over $\F_4$, versus $\F_2,\F_3$ and $2$-group-unit
+obstructions), formal power series (failing at $\rho=2$, holding at $\rho=1$),
 and birational families on $\mathbb A^3$ and Borel surfaces. Conversely,
 birational curves satisfy the tetrahedron equation in every characteristic (and
 are rigid in characteristic zero). Over algebraically closed fields of
 characteristic zero, off-hyperplane birational surfaces are rigid on both sides
-(while rational column-direction recovery fails in every characteristic $p>0$
+(whereas rational column-direction recovery fails in every characteristic $p>0$
 on $\{\det M=1,\,d=a^{p-1}\}$), hyperplane surfaces reduce by mixed volumes to
-six families with the non-rigid subquotient surfaces $X_g$ as the sole solutions, and birational three-folds reduce to two
-functional classes $B_1,B_4$, all failing both the tetrahedron equation
-($\GL_2$-TE) and its projective form ($\mathrm{PGL}_2$-TE) generically. At $N=4$, we
-establish
+six families with the non-rigid subquotient surfaces $X_g$ as sole solutions,
+and birational three-folds reduce to classes $B_1,B_4$, all failing $\GL_2$-TE
+and $\mathrm{PGL}_2$-TE generically. At $N=4$, we prove
 $\Omega(4)\subsetneq\Omega(4)^{\mathrm{peel}}\subsetneq\Omega(4)^{\mathrm{sharp}}$,
 classify two-sided polynomial zero patterns, analyze block-diagonal lifts, and
 construct coupled counterexamples. Finally, we eliminate the Bazhanov--Sergeev
 $(\mathbb Z/2)^3$ endpoint sign group on a positive-half-plane branch and
-linearize the finite counterexample to RLL operators failing the quantum
-tetrahedron equation.
+linearize the finite failure to RLL operators failing the quantum tetrahedron
+equation.
 
 \medskip
 \noindent\textbf{MSC 2020:} 16T25 (Primary); 37K10, 37K60, 14E05, 68V20 (Secondary).\\
@@ -101,120 +99,99 @@ six factors in $K^4$, both tetrahedron paths preserve the canonical six-factor
 product (Lemma~\ref{lem:product}), so product injectivity forces the
 tetrahedron equation (Corollary~\ref{cor:global}). The \emph{folklore
 principle} replaces six-factor injectivity by three-factor uniqueness:
-\begin{quote}
-\emph{If the local equation has a unique solution, the resulting map
-satisfies the tetrahedron equation.}
-\end{quote}
-This principle is invoked in~\cite[Introduction]{Sergeev1998} and stated at
-every $N$-simplex level ($N=2$ Yang--Baxter, $N=3$ tetrahedron, $N=4$
+\emph{if the local equation has a unique solution, the resulting map satisfies
+the tetrahedron equation.} This principle is invoked
+in~\cite[Introduction]{Sergeev1998} and stated at every $N$-simplex level
+($N=2$ Yang--Baxter, $N=3$ tetrahedron, $N=4$
 Bazhanov--Stroganov~\cite{BazhanovStroganov1982}; higher-Bruhat/algebraic
 context~\cite{DMH2015,DimakisKorepanov2021,BardakovEtAl2024,MihalacheMochida2025})
 in~\cite[Introduction]{CK2024} (noting no proof exists). Sufficient-condition
 replacements via product injectivity appear at
-$N=2$~\cite{KouloukasPapageorgiou2009,KonstantinouRizosKouloukas2026} (see
-also~\cite{Kassotakis2025} for rational Lax refactorization problems of
-quadrirational Yang--Baxter maps) and $N=3$~\cite[Theorem~3.3]{KR2022}
-(see also~\cite{KRKutuzova2025}), and the $N=2$ analogue was refuted
-in~\cite[Counterexample~2.2]{KR2025}.
+$N=2$~\cite{KouloukasPapageorgiou2009,KonstantinouRizosKouloukas2026} (cf.\
+\cite{Kassotakis2025} for quadrirational Yang--Baxter maps) and
+$N=3$~\cite[Theorem~3.3]{KR2022} (cf.\ \cite{KRKutuzova2025}), and the $N=2$
+analogue was refuted in~\cite[Counterexample~2.2]{KR2025}.
 
 \emph{The gap.} Matrix products determine their factors only up to inserted
 diagonal \emph{gauge} matrices~\cite[Lemma~2.1]{Korepanov1995} (fixed by
-row-sum normalization in~\cite[Section~2]{Korepanov1999}); thus
-\cite[\S2.1]{KKS1998} yields the tetrahedron equation on \emph{gauge classes}.
-On a shared family $A$, however, local uniqueness fixes one representative per
-three-factor gauge class, yet the two four-step paths can end at two
-\emph{distinct} representatives in $A(X)$ of the same six-factor gauge class.
-In quantum models, a local RLL relation likewise equates products without
-identifying factor actions absent irreducibility (contrast reduced-word
-constructions~\cite{KO2012,Kuniba2022}); Section~\ref{sec:linearization} gives
-finite RLL permutation operators failing the quantum tetrahedron equation.
+row-sum normalization in~\cite[Section~2]{Korepanov1999}), so
+\cite[\S2.1]{KKS1998} gives the tetrahedron equation on \emph{gauge classes}.
+On a shared family $A$, local uniqueness picks one representative per
+three-factor gauge class, yet the two four-step paths can end at two distinct
+representatives in $A(X)$ of the same six-factor gauge class. In quantum
+models, a local RLL relation likewise equates products without identifying
+factor actions absent irreducibility (contrast~\cite{KO2012,Kuniba2022});
+Section~\ref{sec:linearization} gives finite RLL permutation operators failing
+the quantum tetrahedron equation.
 
 \subsection{Refuted statements and overview of results}\label{sec:refuted}
-For a shared family $A$ with local map $R$, consider four natural assertions:
-\begin{enumerate}[label=\textup{(F\arabic*)},leftmargin=*,itemsep=1pt]
+For a shared family $A$ with local map $R$, four natural assertions are all
+false:
+\begin{enumerate}[label=\textup{(F\arabic*)},leftmargin=*,itemsep=0pt,topsep=3pt]
 \item \emph{Unique local outputs imply the tetrahedron equation}
 (the folklore principle~\cite{Sergeev1998,CK2024}).
 \item \emph{Two-sided birational local maps satisfy the tetrahedron equation.}
-\item \emph{For birational families, the tetrahedron equation forces the
-six-factor product to be injective modulo residual symmetries} (converse
+\item \emph{For birational families, the tetrahedron equation forces six-factor
+product injectivity modulo residual symmetries} (converse
 of~\cite[Theorem~3.3]{KR2022}).
 \item \emph{For birational families, the tetrahedron equation forces one-sided
 rigidity} (converse of Theorem~\ref{thm:rigid}).
 \end{enumerate}
-All four are false: (F1) fails on group, finite, formal-series, and algebraic
-carriers, and (F2) fails on $\mathbb A^3$, a Borel surface, and a Borel
-translate (Table~\ref{tab:overview}), while (F3) and (F4) fail on the
-irreducible surfaces $X_g$ (Theorem~\ref{thm:Xg}, Corollary~\ref{cor:sclassdim}).
-Together with $N=2$~\cite[Counterexample~2.2]{KR2025} and our $N=4$
-constructions (Section~\ref{sec:higher}), the folklore principle fails at
-levels $N=2,3,4$. Conversely, the gauge-class statement of~\cite{KKS1998}, the
-sufficient condition~\cite[Theorem~3.3]{KR2022} (Corollary~\ref{cor:global}),
-and published verified maps (such as Sergeev's one-parameter cases) are
-unaffected.
+Indeed, (F1) fails on group, finite, formal-series, and algebraic carriers,
+(F2) fails on $\mathbb A^3$, a Borel surface, and a Borel translate
+(Table~\ref{tab:overview}), and (F3)--(F4) fail on the irreducible surfaces
+$X_g$ (Theorem~\ref{thm:Xg}, Corollary~\ref{cor:sclassdim}). With
+$N=2$~\cite[Counterexample~2.2]{KR2025} and Section~\ref{sec:higher} ($N=4$),
+the folklore principle fails at levels $N=2,3,4$, whereas the gauge-class
+statement~\cite{KKS1998}, the injectivity criterion~\cite[Theorem~3.3]{KR2022}
+(Corollary~\ref{cor:global}), and verified one-parameter maps remain valid.
 
-Our main results resolve the gauge obstruction across total, algebraic,
-birational, and higher-simplex settings:
-\begin{itemize}[leftmargin=*,itemsep=1pt]
-\item \emph{Gauge torus, rigidity, and subquotients}
-(Section~\ref{sec:recovery}): On the sharp single-orbit locus $\Omega_6$,
-$\mathcal P$ determines its blocks up to a free torus $T_6\cong(K^\times)^8$
-(Theorem~\ref{prop:gauge}), yielding the endpoint obstruction $g(s)\in T_6$
-(Theorem~\ref{thm:endpoint}). One-sided rigidity forces $g(s)=1$
-(Theorem~\ref{thm:rigid}), while a Yang--Baxter subquotient criterion supplies
-a non-rigid mechanism at every level $N$
-(Theorems~\ref{thm:yb-subquotient}--\ref{thm:nsimplex-subquotient}). The gauge
-lemma extends to all $N$ with torus dimension $2\binom{N+1}{3}$
-(Theorem~\ref{thm:nglobal}), sharpened at $N=4$ to
+The paper is organized around four themes (after setting up the framework in
+Section~\ref{sec:statements} and closing with open problems in
+Section~\ref{sec:open}):
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=2pt]
+\item \emph{Gauge torus, rigidity, and subquotients} (Section~\ref{sec:recovery}):
+the sharp torus $T_6\cong(K^\times)^8$ on $\Omega_6$, endpoint obstruction
+$g(s)$, one-sided rigidity, the non-rigid Yang--Baxter subquotient criterion at
+every level $N$, and
 $\Omega(4)\subsetneq\Omega(4)^{\mathrm{peel}}\subsetneq\Omega(4)^{\mathrm{sharp}}$
-(Theorem~\ref{thm:sharp-omega4}).
+(Theorems~\ref{prop:gauge}--\ref{thm:sharp-omega4}).
 \item \emph{Total carriers and finite fields} (Section~\ref{sec:total}):
-Minimum failing carriers $|X|=2$ for groups (in $D_8\times C_2$,
-Theorem~\ref{thm:group}) and $|X|=4$ for top-row rank-one blocks; twisted
-triangular bijections over $\F_q$ whenever $q\ne2^k+1$ ($12$ blocks over $\F_4$,
-Theorem~\ref{thm:twisted}), contrasted with $\F_2,\F_3$ and $2$-group-unit
-obstructions (Theorem~\ref{thm:op4-finite}); formal-series failure at $\rho=2$
-and subquotient resolution at $\rho=1$
-(Theorems~\ref{thm:formal}--\ref{thm:formal-rho-one}); and quantum RLL
-linearization (Proposition~\ref{prop:linearization}).
+minimal failures in $D_8\times C_2$ ($|X|=2$) and rank-one blocks ($|X|=4$),
+twisted triangular bijections over $\F_q$ ($q\ne2^k+1$; $12$ blocks over $\F_4$)
+versus $\F_2,\F_3$ and $2$-group-unit obstructions, formal-series failure at
+$\rho=2$ versus resolution at $\rho=1$, and quantum RLL linearization
+(Theorems~\ref{thm:group}--\ref{thm:formal-rho-one},
+Proposition~\ref{prop:linearization}).
 \item \emph{Birational rigidity and dimension three}
-(Sections~\ref{sec:algebraic}--\ref{sec:rigidity}): Birational curves satisfy
-the tetrahedron equation in every characteristic
-(Theorems~\ref{thm:birational-curves}--\ref{thm:birational-curves-charp}) and
-are rigid in characteristic zero (Theorem~\ref{thm:srigid-curves}). In
-characteristic zero, off-hyperplane birational surfaces are rigid on both sides
-(Theorem~\ref{thm:coldir}, Corollary~\ref{cor:offhyp}; contrast
-Remark~\ref{rem:charp-surfaces} for $p>0$), hyperplane surfaces reduce via
-mixed volumes to six families with the non-rigid subquotient surfaces $X_g$ as
-sole solutions (Theorems~\ref{thm:count}--\ref{thm:surfaces}), and birational
-three-folds reduce to classes $B_1,B_4$, all failing $\GL_2$-TE and
-$\mathrm{PGL}_2$-TE generically
-(Theorems~\ref{thm:4d-quotient}--\ref{thm:threefold-failures}).
+(Sections~\ref{sec:algebraic}--\ref{sec:rigidity}): birational curves in all
+characteristics, off-hyperplane surface rigidity in characteristic zero (versus
+Frobenius covers in $p>0$), hyperplane surface classification via mixed volumes
+with sole solutions $X_g$, and unconditional failure of all birational
+three-folds in classes $B_1,B_4$
+(Theorems~\ref{thm:birational}--\ref{thm:threefold-failures}).
 \item \emph{Bazhanov--Sergeev and $N=4$} (Sections~\ref{sec:bs}--\ref{sec:higher}):
-Elimination of the Bazhanov--Sergeev $(\mathbb Z/2)^3$ endpoint sign group on a
-positive-half-plane branch and non-existence of a rational section
-(Propositions~\ref{prop:bs-signs}--\ref{prop:bs-no-section}); and at $N=4$,
-unconditional two-sided zero-pattern classification, coupled one-sided and
-entwining~\cite{Kassotakis2024} failures, and shared block-diagonal (Shape~A)
-structure (Definition~\ref{def:n4-loci},
+$(\mathbb Z/2)^3$ sign-group elimination on a positive-half-plane branch and
+non-existence of a rational section
+(Propositions~\ref{prop:bs-signs}--\ref{prop:bs-no-section}), two-sided
+$3\times3$ zero-pattern classification, coupled one-sided and
+entwining~\cite{Kassotakis2024} failures, and Shape~A lift structure
+(Definition~\ref{def:n4-loci},
 Theorems~\ref{thm:n4-obstructions}--\ref{thm:n4-shapeA-verdict}).
 \end{itemize}
-
-To our knowledge, the explicit six-factor torus, its sharp locus, the endpoint
-obstruction, the subquotient criterion, and the rigidity and higher-simplex
-classifications are new and do not appear in
-\cite{Korepanov1995,KKS1998,KR2022,CK2024}. Complementary constructions---via
-3D lattice symmetries~\cite{KNPT2019}, Desargues
-lattices~\cite{DoliwaKashaev2020}, modified/group
-refactorizations~\cite{IK2022}, local correspondences~\cite{IK2023},
-cluster/Poisson--Lie mutations and canonical unipotent
+To our knowledge, the sharp locus $\Omega_6$, endpoint obstruction $g(s)$,
+subquotient criterion, and rigidity and $N=4$ classifications are new
+(cf.~\cite{Korepanov1995,KKS1998,KR2022,CK2024}); complementary
+constructions---via 3D lattice symmetries~\cite{KNPT2019}, Desargues
+lattices~\cite{DoliwaKashaev2020}, modified refactorizations~\cite{IK2022},
+correspondences~\cite{IK2023}, cluster/Poisson--Lie and unipotent
 parametrizations~\cite{GSZ2021,SunYagi2023,IKT2024a,IKT2024b,IKSTY2024,ChirkovMikhailovTalalaev2025},
-and monicity in tensor categories~\cite{Shuto2026}---exploit special structural
-hypotheses distinct from general shared families. Section~\ref{sec:statements}
-sets up the framework and Section~\ref{sec:open} collects open problems.
+and monicity in tensor categories~\cite{Shuto2026}---rely on special structural
+hypotheses outside general shared families.
 
 \begin{table}[ht]
 \centering\footnotesize
-\begin{tabular}{@{}p{.21\textwidth}p{.22\textwidth}p{.25\textwidth}p{.24\textwidth}@{}}
+\begin{tabular}{@{}*{4}{>{\raggedright\arraybackslash}p{.228\textwidth}}@{}}
 \toprule
 Construction & Labels & Factors & Feature\\
 \midrule
@@ -235,17 +212,15 @@ The first four have total local maps; the rest have generic input charts.}
 \end{table}
 
 \paragraph{Formal verification.}
-Every theorem, proposition, lemma, and corollary in this paper has been
-formally verified in Lean~4 (with Mathlib, using only the standard axioms),
-except where explicitly marked \textup{(paper proof)} for a conventional
-mathematical proof in the text or \textup{(computation)} for external symbolic
-or numerical evidence. Specifically, the normalization and branch-locus
-argument of Theorem~\ref{thm:coldir} (and Corollary~\ref{cor:offhyp}), the
-mixed-volume count formula of Theorem~\ref{thm:count} and the
-Bernstein--Kushnirenko bridge in Theorems~\ref{thm:surfaces}
-and~\ref{thm:4d-quotient}, the bijectivity of the formal-series map for
-$\rho\ne1$, and Proposition~\ref{prop:bs-no-section} are given as paper proofs.
-The standalone Lean~4 development is available at
+All proved results in this paper have been formally verified in Lean~4 (with
+Mathlib, using only propositional extensionality, classical choice, and
+quotient soundness, with no unproved placeholders), except where marked
+\textup{(paper proof)} or \textup{(computation)}---namely the normalization
+argument of Theorem~\ref{thm:coldir} and Corollary~\ref{cor:offhyp}, the
+mixed-volume count and Bernstein--Kushnirenko bridge in
+Theorems~\ref{thm:count},~\ref{thm:surfaces}, and~\ref{thm:4d-quotient},
+bijectivity of the formal-series map for $\rho\ne1$, and
+Proposition~\ref{prop:bs-no-section}. The Lean~4 development is available at
 \url{https://github.com/kejace/tetrahedron-obstructions}.
 
 \section{Setting}\label{sec:statements}
@@ -306,97 +281,79 @@ products.}
 \subsection{Functional tetrahedron equation and local refactorization}
 \begin{definition}[Functional tetrahedron equation and local refactorization]\label{def:te-local}
 Let $X$ be a set and $R:X^3\to X^3$.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=2pt]
-\item \emph{Functional tetrahedron equation.} On a state $s=(s_0,\dots,s_5)\in X^6$,
-let $R_{ijk}:X^6\to X^6$ replace coordinates $(s_i,s_j,s_k)$ by $R(s_i,s_j,s_k)$
-while fixing the remaining three coordinates. Using zero-based indices and
-right-to-left composition (matching the one-based face triples
-$123,145,246,356$ in Figure~\ref{fig:tetrahedron}), define the two four-step
-paths
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt,topsep=2pt]
+\item \emph{Functional tetrahedron equation.} On $s=(s_0,\dots,s_5)\in X^6$,
+let $R_{ijk}:X^6\to X^6$ apply $R$ to $(s_i,s_j,s_k)$ and fix the remaining
+slots. Using zero-based indices matching Figure~\ref{fig:tetrahedron} and
+right-to-left composition, set
 \begin{equation}\label{eq:paths}
  P_\ell=R_{245}\circ R_{135}\circ R_{034}\circ R_{012},\qquad
  P_r=R_{012}\circ R_{034}\circ R_{135}\circ R_{245}.
 \end{equation}
-The \emph{functional tetrahedron equation}---originating with
-Zamolodchikov~\cite{Zamolodchikov1980,Zamolodchikov1981} and formulated
-functionally by Kashaev, Korepanov, and Sergeev~\cite{KKS1998}---is the
-identity $P_\ell=P_r$ on $X^6$; a map $R$ satisfying it is a \emph{tetrahedron
-map}.
-\item \emph{Group local refactorization.} Given a group $G$ and six maps
-$L_i:X\to G$ ($0\le i<6$) satisfying the disjoint commutation relations
+The \emph{functional tetrahedron equation}~\cite{Zamolodchikov1980,Zamolodchikov1981,KKS1998}
+is $P_\ell=P_r$ on $X^6$, in which case $R$ is a \emph{tetrahedron map}.
+\item \emph{Group local refactorization.} Given a group $G$ and maps
+$L_i:X\to G$ ($0\le i<6$) satisfying
 \begin{equation}\label{eq:commute}
  [L_0(a),L_5(b)]=[L_1(a),L_4(b)]=[L_2(a),L_3(b)]=1\qquad(a,b\in X),
 \end{equation}
 $R$ satisfies the \emph{local refactorization condition} on the four faces
 $(i,j,k)\in\mathcal F=\{(0,1,2),\allowbreak (0,3,4),\allowbreak (1,3,5),\allowbreak (2,4,5)\}$
-if, for all inputs
-$(x,y,z)\in X^3$ and candidate outputs $(u,v,w)\in X^3$,
+if, for all $(x,y,z),(u,v,w)\in X^3$,
 \begin{equation}\label{eq:iff}
  L_k(z)L_j(y)L_i(x)=L_i(u)L_j(v)L_k(w)
  \quad\Longleftrightarrow\quad (u,v,w)=R(x,y,z).
 \end{equation}
-\item \emph{Shared $2\times2$ matrix local refactorization.} Over a field $K$
-and for a family $A:X\to\Mat_2(K)$, let $A_{12},A_{13},A_{23}:X\to\Mat_3(K)$
-act by $A$ on coordinate planes $(1,2),(1,3),(2,3)$ of $K^3$ and by $1$ on the
-remaining coordinate. Following the local Yang--Baxter refactorization
-mechanism of Maillet--Nijhoff~\cite{MailletNijhoff1989} and
-Korepanov~\cite{Korepanov1995}, $R$ satisfies the \emph{shared matrix local
-refactorization condition} if, for all $(x,y,z),(u,v,w)\in X^3$,
+\item \emph{Shared $2\times2$ matrix local refactorization.} For a family
+$A:X\to\Mat_2(K)$ over a field $K$ with plane embeddings
+$A_{12},A_{13},A_{23}:X\to\Mat_3(K)$~\cite{MailletNijhoff1989,Korepanov1995},
+$R$ satisfies the \emph{shared matrix local refactorization condition} if, for
+all $(x,y,z),(u,v,w)\in X^3$,
 \begin{equation}\label{eq:matrix-local}
  A_{12}(u)A_{13}(v)A_{23}(w)
  =A_{23}(z)A_{13}(y)A_{12}(x)
  \quad\Longleftrightarrow\quad (u,v,w)=R(x,y,z).
 \end{equation}
 Embedding $A$ into the six coordinate planes $0=(12),\dots,5=(34)$ of $K^4$
-satisfies~\eqref{eq:commute} and reproduces~\eqref{eq:matrix-local} on all four
-faces of $\mathcal F$.
-\item \emph{Folklore implication variants.} To test the folklore principle across
-increasingly rigid categories, this paper formalizes and evaluates seven
-assertions claiming that local refactorization uniqueness implies $P_\ell=P_r$:
-\begin{itemize}[leftmargin=*,itemsep=1pt]
-\item \textup{T-GROUP}:~\eqref{eq:commute}--\eqref{eq:iff} for arbitrary group
-factors $L_i:X\to G$;
-\item \textup{T-LAX}:~\eqref{eq:matrix-local} for a shared matrix family
-$A:X\to\Mat_2(K)$;
-\item \textup{T-GL2}: \textup{T-LAX} with $\det A(x)\ne0$ for all $x\in X$;
-\item \textup{T-GL2-FIN}: \textup{T-GL2} for a finite subset
-$X\subseteq\GL_2(\F_q)$ with $A=\id$;
-\item \textup{T-REV}: \textup{T-GL2} strengthened by two-sided uniqueness
-(every output triple also has a unique input, making $R$ a bijection of $X^3$);
-\item \textup{T-GL2-ALG}: for an irreducible label variety $X$ (typically
-$\mathbb A^n$ with polynomial blocks) and a rational family
-$A:X\dashrightarrow\GL_2$ over an infinite field (Remark~\ref{rem:charp}),
-generically unique local outputs imply $P_\ell=P_r$ on an explicit nonempty
-Zariski-open domain where all eight calls are regular;
-\item \textup{T-GL2-BIR}: \textup{T-GL2-ALG} strengthened by generically unique
-local inputs (a birational local map $R:X^3\dashrightarrow X^3$).
-\end{itemize}
+satisfies~\eqref{eq:commute} and yields~\eqref{eq:matrix-local} on every face
+of $\mathcal F$.
+\item \emph{Folklore implication variants.} We evaluate seven assertions that
+local uniqueness implies $P_\ell=P_r$:
+\textup{T-GROUP} (\eqref{eq:commute}--\eqref{eq:iff} for $L_i:X\to G$);
+\textup{T-LAX} (\eqref{eq:matrix-local} for $A:X\to\Mat_2(K)$);
+\textup{T-GL2} (\textup{T-LAX} with $\det A(x)\ne0$);
+\textup{T-GL2-FIN} (\textup{T-GL2} for finite $X\subseteq\GL_2(\F_q)$, $A=\id$);
+\textup{T-REV} (\textup{T-GL2} with two-sided uniqueness, so $R$ is a bijection
+of $X^3$);
+\textup{T-GL2-ALG} (for an irreducible variety $X$, typically $\mathbb A^n$,
+and rational $A:X\dashrightarrow\GL_2$ over an infinite field,
+Remark~\ref{rem:charp}, generically unique local outputs imply $P_\ell=P_r$ on
+an explicit nonempty Zariski-open domain where all eight calls are regular);
+and \textup{T-GL2-BIR} (\textup{T-GL2-ALG} with generically unique local
+inputs, i.e.\ birational $R:X^3\dashrightarrow X^3$).
 \end{enumerate}
 \end{definition}
 
 \subsection{One-sided rigidity}\label{sec:generic-assertions}
-To separate families whose local uniqueness propagates globally from those with
-nontrivial endpoint gauge holonomy, we introduce the following single-block
-rigidity property (distinct from global six-factor product injectivity).
 \begin{definition}[One-sided rigidity]\label{def:rigid}
-A family $A:X\to\GL_2(K)$ is \emph{right-rigid} if for all $x,y\in X$ and
-$\alpha,\beta\in K^\times$, the relation $A(y)=A(x)\diag(\alpha,\beta)$ forces
-$\alpha=\beta=1$ (equivalently, each right coset of the diagonal torus in
-$\GL_2(K)$ meets $A(X)$ in at most one point); it is \emph{left-rigid} if
-$A(y)=\diag(\alpha,\beta)A(x)$ forces $\alpha=\beta=1$; and it is
-\emph{one-sidedly rigid} if either holds. On an irreducible variety $X$,
-\emph{generically} right-rigid (resp.\ left-rigid) means this implication holds
-for all $x$ in a nonempty Zariski-open subset of $X$, all $y\in X$, and all
+A family $A:X\to\GL_2(K)$ is \emph{right-rigid} if
+$A(y)=A(x)\diag(\alpha,\beta)$ ($x,y\in X$, $\alpha,\beta\in K^\times$) forces
+$\alpha=\beta=1$ (each right diagonal coset meets $A(X)$ at most once),
+\emph{left-rigid} if $A(y)=\diag(\alpha,\beta)A(x)$ forces $\alpha=\beta=1$,
+and \emph{one-sidedly rigid} if either holds. On an irreducible variety $X$,
+\emph{generic} right- or left-rigidity requires this implication for all $x$ in
+a nonempty Zariski-open subset of $X$, all $y\in X$, and all
 $\alpha,\beta\in K^\times$.
 \end{definition}
 
 \section{Gauge structure of the six-factor product}\label{sec:recovery}
 \subsection{Product comparison}
-For factors $L_i$ as in Section~\ref{sec:statements} (for a shared matrix
-family, $L_i$ embeds $A$ in the $i$-th plane of $K^4$), define the canonical
-product $\mathcal P(s)=L_0(s_0)L_1(s_1)L_2(s_2)L_3(s_3)L_4(s_4)L_5(s_5)$.
+For factors $L_i$ as in Section~\ref{sec:statements} (for shared blocks,
+$L_i$ embeds $A$ in the $i$-th plane of $K^4$), set
+$\mathcal P(s)=L_0(s_0)L_1(s_1)L_2(s_2)L_3(s_3)L_4(s_4)L_5(s_5)$.
 \begin{lemma}[Product comparison]\label{lem:product}
-Local refactorization and disjoint commutation imply $\mathcal P(P_\ell(s))=\mathcal P(P_r(s))$ for every $s$.
+For every state $s$, local refactorization and disjoint commutation imply
+$\mathcal P(P_\ell(s))=\mathcal P(P_r(s))$.
 \end{lemma}
 \begin{proof}
 Starting from the reversed six-factor word in $s$, each path~\eqref{eq:paths}
@@ -404,15 +361,15 @@ replaces decreasing face triples by increasing ones via $R$ while commuting
 disjoint opposite factors, preserving the product at every step.
 \end{proof}
 \begin{corollary}\label{cor:global}
-If $\mathcal P$ is injective on $P_\ell(X^6)\cup P_r(X^6)$, then $R$ satisfies
-the tetrahedron equation.
+If $\mathcal P$ is injective on $P_\ell(X^6)\cup P_r(X^6)$, then $R$ is a
+tetrahedron map.
 \end{corollary}
 \begin{proof}
-Apply injectivity to Lemma~\ref{lem:product}.
+Immediate from Lemma~\ref{lem:product}.
 \end{proof}
 
 \begin{proposition}[One vertex star suffices]\label{prop:star}
-For group factors, if the endpoint labels in slots $0,1,3$ agree for each input
+For group factors, if the endpoint labels agree in slots $0,1,3$ for each input
 state, then local uniqueness forces all six endpoint labels to agree.
 \end{proposition}
 \begin{proof}
@@ -423,37 +380,33 @@ $2,4,5$.
 \end{proof}
 \begin{remark}[Every simplex level]\label{rem:nsimplex}
 Corollary~\ref{cor:global} extends verbatim to the $N$-simplex equation for
-every $N$ (factors on the $N(N+1)/2$ edges of $K_{N+1}$, disjoint commutation,
-local relations on vertex stars): both paths convert the reverse product to the
-canonical one (invariant: an edge pair at a vertex is lexicographic iff that
-vertex has been processed).
+every $N$ (factors on the $\binom{N+1}{2}$ edges of $K_{N+1}$, disjoint
+commutation, local relations on vertex stars): both paths convert the reverse
+product to the canonical lexicographic one.
 \end{remark}
 
 \subsection{The gauge torus}\label{sec:gauge}
-From now on, factors are full $2\times2$ blocks over a field $K$.
+Henceforth factors are full $2\times2$ blocks over a field $K$.
 \begin{theorem}[Three-factor gauge lemma]\label{thm:gauge3}
 Let $(A_1,A_2,A_3)$ and $(A_1',A_2',A_3')$ be invertible blocks with
 $A_{12}(A_1)A_{13}(A_2)A_{23}(A_3)=A_{12}(A_1')A_{13}(A_2')A_{23}(A_3')=M$.
 On an explicit Zariski-open subset of $\GL_3(K)$ defined solely by
-nonvanishing conditions on the entries of $M$, there exist unique
+nonvanishing conditions on entries of $M$, there exist unique
 $\lambda,\mu,\nu\in K^\times$ such that
 \[
  A_1'=A_1\diag(\lambda,\mu),\quad
  A_2'=\diag(\lambda^{-1},1)A_2\diag(1,\nu),\quad
  A_3'=\diag(\mu^{-1},\nu^{-1})A_3 .
 \]
-Conversely, this torus action preserves the product.
-The same holds for the reversed product $A_{23}A_{13}A_{12}$.
+Conversely, this torus action preserves $M$, and the same holds for the
+reversed product $A_{23}A_{13}A_{12}$.
 \end{theorem}
-This is the $2\times2$ case of Korepanov's factorization lemma
-\cite[Lemma~2.1]{Korepanov1995}.
+This is the $2\times2$ case of~\cite[Lemma~2.1]{Korepanov1995}.
 
 \begin{definition}[Six-factor gauge torus and single-orbit locus]\label{def:omega6}
-A six-tuple $s=(s_0,\dots,s_5)$ of $2\times2$ blocks over $K$ lies in
-$\Omega_6$ if every $s_i\in\GL_2(K)$ and the three blocks $s_1,s_3,s_4$ have
-nonzero diagonal entries ($(s_i)_{11}\ne0$ and $(s_i)_{22}\ne0$ for
-$i\in\{1,3,4\}$, six scalar conditions in total). The \emph{six-factor gauge
-torus} $T_6=(K^\times)^4\times(K^\times)^4$, with elements
+A six-tuple $s=(s_0,\dots,s_5)\in\GL_2(K)^6$ lies in $\Omega_6$ if $s_1,s_3,s_4$
+have nonzero diagonal entries ($(s_i)_{11},(s_i)_{22}\ne0$ for $i\in\{1,3,4\}$).
+The \emph{six-factor gauge torus} $T_6=(K^\times)^4\times(K^\times)^4$, with
 $g=(\lambda_0,\dots,\lambda_3;\mu_0,\dots,\mu_3)$, acts on $\GL_2(K)^6$ by
 \begin{align*}
  s_0&\mapsto s_0\diag(\lambda_0,\lambda_1), &
@@ -466,51 +419,41 @@ $g=(\lambda_0,\dots,\lambda_3;\mu_0,\dots,\mu_3)$, acts on $\GL_2(K)^6$ by
 \end{definition}
 \begin{theorem}[Six-factor gauge lemma]\label{prop:gauge}
 Let $K$ be any field.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
 \item The action of $T_6$ preserves $\mathcal P$ and is free. If $s\in\Omega_6$
-and $s'$ is a six-tuple of invertible blocks with $\mathcal P(s')=\mathcal P(s)$,
-then $s'=g\cdot s$ for a unique $g\in T_6$.
-\item $\Omega_6$ is $T_6$-invariant and, for invertible blocks, is a condition on
-$M=\mathcal P(s)$ alone: it depends only on the first column and last row of
-$M$ together with the first row and last column of $M^{-1}$.
-\item $\Omega_6$ is sharp: for a six-tuple $s$ of invertible blocks, the fibre of
-$\mathcal P$ through $s$ is one $T_6$-orbit if and only if $s\in\Omega_6$.
+and $s'\in\GL_2(K)^6$ satisfies $\mathcal P(s')=\mathcal P(s)$, then
+$s'=g\cdot s$ for a unique $g\in T_6$.
+\item $\Omega_6$ is $T_6$-invariant and, on $\GL_2(K)^6$, depends only on the
+first column and last row of $M=\mathcal P(s)$ and the first row and last
+column of $M^{-1}$.
+\item $\Omega_6$ is sharp: for $s\in\GL_2(K)^6$, the $\mathcal P$-fibre through
+$s$ is a single $T_6$-orbit if and only if $s\in\Omega_6$.
 \end{enumerate}
 \end{theorem}
-Here $\dim T_6=8=24-16$. While the $8$-parameter diagonal gauge freedom goes
-back to Korepanov~\cite[Ch.~2]{Korepanov1995} and~\cite[\S2.1]{KKS1998}, the
-explicit locus $\Omega_6$, its product-only characterization~(ii), and its
-exact single-orbit sharpness~(iii) (proved via a lower-unipotent deformation of
-$s_2$ and reversal, verified in Lean~4) are introduced here.
+While the $8$-parameter diagonal freedom ($8=24-16$) goes back
+to~\cite[Ch.~2]{Korepanov1995} and~\cite[\S2.1]{KKS1998}, the explicit locus
+$\Omega_6$, its product-only characterization~(ii), and its sharpness~(iii)
+(via a lower-unipotent deformation of $s_2$ and reversal) are new.
 
 \begin{theorem}[Endpoint gauge element]\label{thm:endpoint}
-Let $A:X\to\Mat_2(K)$ be a shared family and let $R$ choose local solutions on a
-domain $D\subseteq X^3$. Let $s\in X^6$ be a state on which all eight calls of
-both paths lie in $D$, with $A(P_\ell(s))\in\Omega_6$ (slotwise) and
-$A(P_r(s))$ invertible. Then there is a unique $g(s)\in T_6$ with
-$A(P_r(s))=g(s)\cdot A(P_\ell(s))$. If $A$ takes invertible values,
-\eqref{eq:matrix-local} holds for all inputs and candidate outputs, and every
-left endpoint lies in $\Omega_6$, then $R$ is a tetrahedron map if and only if
-$g(s)=1$ for every $s$.
+Let $A:X\to\Mat_2(K)$ be a shared family with local map $R$ on $D\subseteq X^3$.
+If $s\in X^6$ has all eight path calls in $D$, $A(P_\ell(s))\in\Omega_6$
+(slotwise), and $A(P_r(s))\in\GL_2(K)^6$, then there is a unique $g(s)\in T_6$
+with $A(P_r(s))=g(s)\cdot A(P_\ell(s))$. When $A$ is invertible,
+\eqref{eq:matrix-local} holds globally, and every left endpoint lies in
+$\Omega_6$, $R$ is a tetrahedron map if and only if $g(s)=1$ identically.
 \end{theorem}
 \begin{proof}
 Lemma~\ref{lem:product} and Theorem~\ref{prop:gauge} yield $g(s)$; when
-$g(s)=1$,~\eqref{eq:matrix-local} identifies labels having equal blocks.
+$g(s)=1$,~\eqref{eq:matrix-local} identifies labels with equal blocks.
 \end{proof}
 For $X=\GL_2(K)$, $A=\id$, Theorem~\ref{thm:endpoint} recovers the tetrahedron
-equation on gauge classes~\cite{KKS1998}.
-
-Geometrically, Theorem~\ref{prop:gauge}(i),(iii) states precisely that
-$\mathcal P:\Omega_6\to\mathcal P(\Omega_6)$ is a $T_6$-torsor on the
-fibre-product level---that is, the shear map $(g,m)\mapsto(m,g\cdot m)$ defines
-a bijection $T_6\times\Omega_6\xrightarrow{\sim}\Omega_6\times_{\GL_4}\Omega_6$,
-without asserting global triviality of $\mathcal P$ over $\mathcal P(\Omega_6)$.
-Under the global hypotheses of Theorem~\ref{thm:endpoint} (or restricted to the
-admissible domain $U_6\subseteq X^6$), Lemma~\ref{lem:product} gives
-$\mathcal P\circ A^{\times 6}\circ P_\ell=\mathcal P\circ A^{\times 6}\circ P_r$,
-and Theorem~\ref{prop:gauge}(ii) ensures that both endpoints lie in $\Omega_6$;
-the resulting universal map into the fibre product fits into the commutative
-torsor-holonomy diagram
+equation on gauge classes~\cite{KKS1998}. Geometrically,
+Theorem~\ref{prop:gauge}(i),(iii) means that $(g,m)\mapsto(m,g\cdot m)$ is a
+bijection $T_6\times\Omega_6\xrightarrow{\sim}\Omega_6\times_{\GL_4}\Omega_6$
+($\mathcal P:\Omega_6\to\mathcal P(\Omega_6)$ is a $T_6$-torsor on the
+fibre-product level). Lemma~\ref{lem:product} and Theorem~\ref{prop:gauge}(ii)
+then yield the commutative torsor-holonomy diagram
 \[
 \begin{tikzcd}[column sep=3.1em, row sep=2.9em]
 X^6
@@ -528,14 +471,13 @@ X^6
 & T_6
 \end{tikzcd}
 \]
-whose lower composite $X^6\to T_6$ is $s\mapsto g(s)$. Thus $g(s)\in T_6$ is the
-exact obstruction to lifting the identity in the base
-$\Omega_6/T_6\cong\mathcal P(\Omega_6)$ back to $X^6$.
+whose lower composite is $s\mapsto g(s)$, the exact obstruction to lifting the
+identity in $\Omega_6/T_6\cong\mathcal P(\Omega_6)$ back to $X^6$.
 \begin{proposition}[Sharp diagonal criterion]\label{prop:sharp-diagonal}
-Let $s\in\Omega_6$ and let $g\in T_6$ fix the diagonal entries of every block.
-Then $\lambda_0=\lambda_2=\lambda_3=\mu_0=\mu_1=\mu_3=1$. Furthermore,
+If $s\in\Omega_6$ and $g\in T_6$ fixes the diagonal entries of every block,
+then $\lambda_0=\lambda_2=\lambda_3=\mu_0=\mu_1=\mu_3=1$; moreover
 $\lambda_1=1$ if $d_0\ne0$ or $a_2\ne0$, and $\mu_2=1$ if $d_2\ne0$ or
-$a_5\ne0$. Under both conditions, $g=1$.
+$a_5\ne0$, so both conditions force $g=1$.
 \end{proposition}
 \begin{proof}
 Nonzero diagonals of $s_3,s_4,s_1$ successively force
@@ -544,118 +486,106 @@ and $\mu_2$ then enter diagonal entries only via $d_0,a_2$ and $d_2,a_5$.
 \end{proof}
 Both side conditions are sharp: on $s=(J,I,J,I,I,J)\in\Omega_6$,
 $(1,\alpha,1,1;1,1,\beta,1)$ fixes all twelve diagonal entries while moving $s$
-whenever $(\alpha,\beta)\ne(1,1)$.
+for $(\alpha,\beta)\ne(1,1)$.
 \begin{corollary}[Diagonal preservation]\label{cor:sharp-diagonal}
-Under the hypotheses of Theorem~\ref{thm:endpoint}, suppose that
-\eqref{eq:matrix-local} holds, the two endpoints have the same diagonal entries
-slot by slot, and the left endpoint satisfies $(d_0\ne0\text{ or }a_2\ne0)$ and
-$(d_2\ne0\text{ or }a_5\ne0)$. Then the endpoints agree.
-In particular, if all blocks have nonzero diagonal entries and the local map
-preserves these entries slot by slot, then $R$ satisfies the tetrahedron
-equation.
+Under Theorem~\ref{thm:endpoint} with~\eqref{eq:matrix-local}, if both
+endpoints share all diagonal entries slot by slot and the left endpoint
+satisfies $(d_0\ne0\text{ or }a_2\ne0)$ and $(d_2\ne0\text{ or }a_5\ne0)$
+(in particular, if all blocks have nonzero diagonals preserved by $R$), then
+$P_\ell(s)=P_r(s)$.
 \end{corollary}
-Note that product injectivity is not necessary even trivially: the scalar family
-$x\cdot I$ on a subgroup of $K^\times$ without elements of order two (e.g.\
-$\Q_{>0}$, or all of $K^\times$ in characteristic~$2$) has $R=\id$ and
-non-injective $\mathcal P$.
+Product injectivity is not necessary even trivially: $x\cdot I$ on a subgroup
+of $K^\times$ without elements of order two (e.g.\ $\Q_{>0}$, or $K^\times$ in
+characteristic~$2$) has $R=\id$ and non-injective $\mathcal P$.
 
 \subsection{One-sided rigidity}
-Since $T_6$ acts on $s_0$ only on the right and on $s_5$ only on the left,
+Because $T_6$ acts on $s_0$ only on the right and on $s_5$ only on the left,
 one-sided rigidity kills $g(s)$ slot by slot.
 \begin{theorem}[Rigidity criterion]\label{thm:rigid}
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item Let $A:X\to\GL_2(K)$ be right-rigid or left-rigid. Every gauge element
-relating two label tuples in $\Omega_6$ is trivial, and for injective $A$ the
-six-factor product is injective on the states whose labels lie in $\Omega_6$.
-If \eqref{eq:matrix-local} holds for all inputs and candidate outputs and every
-left endpoint lies in $\Omega_6$, then $R$ is a tetrahedron map.
-\item Let $A$ be a polynomial family on $\mathbb A^n$ over a field $K$ with
-$\det A$, $A_{11}$ and $A_{22}$ nonzero polynomials. Suppose that
-\eqref{eq:matrix-local} holds for generic inputs and the four step maps of each
-path are dominant. If $A$ is generically right-rigid or generically left-rigid,
-then $R$ satisfies the tetrahedron equation at a generic state.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
+\item If $A:X\to\GL_2(K)$ is right-rigid or left-rigid, then $T_6$ acts
+trivially on pairs of $A(X)$-tuples in $\Omega_6$ (so $\mathcal P$ is injective
+on such states when $A$ is injective). Under~\eqref{eq:matrix-local} with all
+left endpoints in $\Omega_6$, $R$ is a tetrahedron map.
+\item Let $A$ be a polynomial family on $\mathbb A^n$ over $K$ with
+$\det A,A_{11},A_{22}\not\equiv0$, generically satisfying~\eqref{eq:matrix-local}
+with dominant step maps. If $A$ is generically right- or left-rigid, then $R$
+satisfies the tetrahedron equation generically.
 \end{enumerate}
 \end{theorem}
 \begin{proof}
-For right-rigidity, walking slots $0,1,3,2,4$ successively forces
+Under right-rigidity, walking slots $0,1,3,2,4$ successively forces
 $\lambda_0=\lambda_1=1$, $\mu_0=\lambda_2=1$, $\lambda_3=1$, $\mu_1=\mu_2=1$,
-and $\mu_3=1$; left-rigidity uses the reverse walk $5,4,2,3,1$. Equal blocks
-give equal labels via~\eqref{eq:matrix-local}. For~(ii), dominance ensures
-generic states satisfy all nonvanishing and rigidity conditions (in particular,
-birationality makes every step map $R_{ijk}$ dominant).
+and $\mu_3=1$ (left-rigidity walks $5,4,2,3,1$); equal blocks then give equal
+labels via~\eqref{eq:matrix-local}. For~(ii), dominance puts generic states in
+the nonvanishing and rigidity loci (birationality makes every step map
+dominant).
 \end{proof}
 \begin{corollary}[Monomial surfaces]\label{cor:monomial}
-Let $\kappa,\gamma\ne0$ and $n\ge1$. Every injective family on
-$\{\det A=\kappa,\ a^{n+1}d^n=\gamma\}$ or on
-$\{\det A=\kappa,\ a^nd^{n+1}=\gamma\}$ is right-rigid, its labels always lie in
-$\Omega_6$, its six-factor product is injective on all of $X^6$, and under
-\eqref{eq:matrix-local} its map is a tetrahedron map.
+For $\kappa,\gamma\ne0$ and $n\ge1$, every injective family on
+$\{\det A=\kappa,\ a^{n+1}d^n=\gamma\}$ or
+$\{\det A=\kappa,\ a^nd^{n+1}=\gamma\}$ is right-rigid, lies in $\Omega_6$,
+has injective $\mathcal P$ on $X^6$, and under~\eqref{eq:matrix-local} yields a
+tetrahedron map.
 \end{corollary}
 \begin{remark}[Recovery criteria]\label{rem:recovery}
-Several sufficient conditions for a global family $A:X\to\GL_2(K)$
-satisfying~\eqref{eq:matrix-local} follow from star rigidity and
-Proposition~\ref{prop:star}:
+Star rigidity and Proposition~\ref{prop:star} yield additional sufficient
+conditions for~\eqref{eq:matrix-local} on $A:X\to\GL_2(K)$:
 \textup{(a)}~constant $A_{22}=d\ne0$ with $A_{21}$ determining $A$;
-\textup{(b)}~with $\beta=b/\det A$, $(c,\beta)$ determining $A$ (with
-$a,d\ne0$), or $c$ or $\beta$ alone (with one nonzero diagonal entry), or
-under two-sided uniqueness $b$ alone (via transposition);
-\textup{(c)}~triangular $A$ with nonzero diagonal whose local map preserves
-diagonal pairs $(a,d)$.
-Since the first output's column slope $c/a$ is an affine image of the input's,
-any finite family with $a\ne0$ (or $d\ne0$), $|X|<\operatorname{char}K$, and
-total local outputs must be triangular (though triangularity does not imply
-the tetrahedron equation; Theorem~\ref{thm:twisted}).
+\textup{(b)}~with $\beta=b/\det A$, $(c,\beta)$ determining $A$ ($a,d\ne0$), or
+$c$ or $\beta$ alone (one nonzero diagonal), or under two-sided uniqueness $b$
+alone (via transposition);
+\textup{(c)}~triangular $A$ with nonzero diagonal pairs $(a,d)$ preserved by
+$R$. Since the output column slope $c/a$ is an affine image of the input's, any
+finite family with $a\ne0$ (or $d\ne0$), $|X|<\operatorname{char}K$, and total
+local outputs is triangular (yet need not satisfy the tetrahedron equation;
+Theorem~\ref{thm:twisted}).
 \end{remark}
 
 \subsection{The Yang--Baxter subquotient criterion}\label{sec:yb-subquotient}
-Non-rigid families can still satisfy the tetrahedron equation if a quotient
-carries an autonomous Yang--Baxter map with rigid fibres. Here
-$q=(q_1,q_2,q_3)\in X^3$ denotes one-based local coordinates while
-$s=(s_0,\dots,s_5)\in X^6$ remains zero-based.
+Non-rigid families can still satisfy the tetrahedron equation when a quotient
+carries an autonomous Yang--Baxter map with rigid fibres (using one-based
+local coordinates $q=(q_1,q_2,q_3)\in X^3$ and zero-based $s\in X^6$).
 \begin{definition}[Fibre rigidity and Yang--Baxter descent]\label{def:yb-subquotient}
-Let $A:X\to\GL_2(K)$ have local map $R$ on $D\subseteq X^3$, and let
-$\pi:X\to Z$ and $Y:Z^2\to Z^2$. Recall that $Y$ satisfies the \emph{functional
-Yang--Baxter equation} at $(z_1,z_2,z_3)\in Z^3$ if the two three-step paths
-$Y_{23}Y_{13}Y_{12}$ and $Y_{12}Y_{13}Y_{23}$ agree on $(z_1,z_2,z_3)$. We
-introduce two non-rigid invariants along $\pi$:
-\begin{itemize}[leftmargin=*,itemsep=1pt]
-\item $A$ is \emph{fibre-left-rigid} along $\pi$ at $x\in X$ if for all $y\in X$
-and $\alpha,\beta\in K^\times$, the conditions $\pi(y)=\pi(x)$ and
-$A(y)=\diag(\alpha,\beta)A(x)$ force $\alpha=\beta=1$ (and symmetrically for
-\emph{fibre-right-rigid}).
+Let $A:X\to\GL_2(K)$ have local map $R$ on $D\subseteq X^3$, $\pi:X\to Z$, and
+$Y:Z^2\to Z^2$ (recall that $Y$ satisfies the \emph{functional Yang--Baxter
+equation} at $(z_1,z_2,z_3)$ if $Y_{23}Y_{13}Y_{12}=Y_{12}Y_{13}Y_{23}$ there).
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=2pt]
+\item $A$ is \emph{fibre-left-rigid} along $\pi$ at $x\in X$ if $\pi(y)=\pi(x)$
+and $A(y)=\diag(\alpha,\beta)A(x)$ ($\alpha,\beta\in K^\times$) force
+$\alpha=\beta=1$ (symmetrically \emph{fibre-right-rigid}).
 \item Coordinates $(2,3)$ of $R$ \emph{descend} along $\pi$ to $Y$ on $D$ if
-$(\pi(R(q)_2),\pi(R(q)_3))=Y(\pi(q_2),\pi(q_3))$ for all $q\in D$
-(symmetrically, coordinates $(1,2)$ descend on the left).
+$(\pi(R(q)_2),\pi(R(q)_3))=Y(\pi(q_2),\pi(q_3))$ on $D$ (symmetrically $(1,2)$
+on the left).
 \end{itemize}
 \end{definition}
 \begin{theorem}[Yang--Baxter subquotient criterion]\label{thm:yb-subquotient}
-Let $K$ be any field, $A:X\to\Mat_2(K)$, $R:X^3\to X^3$ satisfying the local
-refactorization equivalence~\eqref{eq:matrix-local} on $D\subseteq X^3$,
-$\pi:X\to Z$ and $Y:Z^2\to Z^2$.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
+Let $K$ be any field, $A:X\to\Mat_2(K)$, $R:X^3\to X^3$
+satisfying~\eqref{eq:matrix-local} on $D\subseteq X^3$, $\pi:X\to Z$, and
+$Y:Z^2\to Z^2$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
 \item \emph{Pointwise form (right descent).} Suppose coordinates $(2,3)$ of $R$
-descend along $\pi$ to $Y$ on $D$. Let $s\in X^6$ have all eight calls of both
-paths in $D$, $A(P_\ell(s))\in\Omega_6$, and $A(P_r(s))$ invertible. If the two
-Yang--Baxter paths of $Y$ agree on $(\pi(s_3),\pi(s_4),\pi(s_5))$ and $A$ is
+descend along $\pi$ to $Y$ on $D$. If $s\in X^6$ has all eight path calls in
+$D$, $A(P_\ell(s))\in\Omega_6$, $A(P_r(s))\in\GL_2(K)^6$, the Yang--Baxter
+paths of $Y$ agree on $(\pi(s_3),\pi(s_4),\pi(s_5))$, and $A$ is
 fibre-left-rigid along $\pi$ at $P_\ell(s)_i$ for $i\in\{3,4,5\}$, then
 $P_\ell(s)=P_r(s)$.
-\item \emph{Generic polynomial form.} Let $A$ be a polynomial family on
-$\mathbb A^n$ with $\det A$, $A_{11}$, $A_{22}$ nonzero polynomials, generic
-unique local refactorization~\eqref{eq:matrix-local}, dominant step maps,
-generic descent of coordinates $(2,3)$ to $Y$, generic fibre left-rigidity
-along $\pi$, and the generic Yang--Baxter identity for $Y$ on
-$(\pi(s_3),\pi(s_4),\pi(s_5))$. Then $R$ satisfies the tetrahedron equation
+\item \emph{Generic polynomial form.} If $A$ is a polynomial family on
+$\mathbb A^n$ with $\det A,A_{11},A_{22}\not\equiv0$, dominant step maps, and
+generic~\eqref{eq:matrix-local}, right descent to $Y$, fibre left-rigidity
+along $\pi$, and Yang--Baxter agreement of $Y$ on
+$(\pi(s_3),\pi(s_4),\pi(s_5))$, then $R$ satisfies the tetrahedron equation
 generically.
 \end{enumerate}
-The mirror statements hold for left descent on coordinates $(1,2)$, triangle
-$(0,1,3)$, and fibre right-rigidity.
+The mirror statements hold for left descent on $(1,2)$, triangle $(0,1,3)$, and
+fibre right-rigidity.
 \end{theorem}
 \begin{proof}
 Right descent of coordinates $(2,3)$ along $\pi$ means that the left square
-below commutes on $D$. Applying this square at the three local updates that
-touch the base face $(3,4,5)$---namely $R_{034}$, $R_{135}$, and $R_{245}$
-(while $R_{012}$ leaves slots $3,4,5$ fixed)---induces the six-slot path
-square on the right (restricted to states whose eight calls lie in $D$):
+below commutes on $D$. Applying this square at the three local updates touching
+the base face $(3,4,5)$---namely $R_{034}$, $R_{135}$, and $R_{245}$ (while
+$R_{012}$ fixes slots $3,4,5$)---induces the six-slot path square on the right
+(on states whose eight calls lie in $D$):
 \[
 \begin{tikzcd}[column sep=2.4em, row sep=2.6em]
 D\subseteq X^3 \arrow[r, "R"] \arrow[d, "\pi^2\circ\mathrm{pr}_{23}"']
@@ -676,143 +606,131 @@ Z^3
 & Z^3
 \end{tikzcd}
 \]
-Set $p:=P_\ell(s)$ and $q:=P_r(s)$. Since the two Yang--Baxter paths of $Y$
-agree on $(\pi(s_3),\pi(s_4),\pi(s_5))$, the right-hand square yields
+Set $p:=P_\ell(s)$ and $q:=P_r(s)$. Since the Yang--Baxter paths of $Y$ agree
+on $(\pi(s_3),\pi(s_4),\pi(s_5))$, the right-hand square yields
 $\pi(q_i)=\pi(p_i)$ for every base-face slot $i\in\{3,4,5\}$.
 
-To lift this equality to all six slots, we filter the endpoint gauge element
+We filter the endpoint gauge element
 $g=(\lambda_0,\dots,\lambda_3;\,\allowbreak\mu_0,\dots,\mu_3)\in T_6$ of
-Theorem~\ref{thm:endpoint} (satisfying $A(q)=g\cdot A(p)$) through the split
-short exact sequence of gauge tori
+Theorem~\ref{thm:endpoint} (with $A(q)=g\cdot A(p)$) through the split short
+exact sequence of gauge tori
 \[
 \begin{tikzcd}[column sep=2.4em]
 1 \arrow[r] & T_3 \arrow[r] & T_6 \arrow[r, "\rho"] & (K^\times)^5 \arrow[r] & 1,
 \end{tikzcd}
 \]
 where $\rho(g)=(\mu_0,\mu_1,\mu_2,\mu_3,\lambda_3)$ records the five parameters
-acting on the base face $(3,4,5)$ and $\ker\rho=T_3\cong(K^\times)^3$ is the
-local three-factor gauge torus on the complementary face $(0,1,2)$. We eliminate
-$\rho(g)$ from slot~$5$ back to slot~$3$ using fibre left-rigidity along $\pi$
+acting on face $(3,4,5)$ and $\ker\rho=T_3\cong(K^\times)^3$ is the local
+three-factor torus on the complementary face $(0,1,2)$. We eliminate $\rho(g)$
+from slot~$5$ back to slot~$3$ using fibre left-rigidity along $\pi$
 (Definition~\ref{def:omega6}):
-\begin{itemize}[leftmargin=*,itemsep=1pt]
-\item On slot~$5$, $A(q_5)=\diag(\mu_2^{-1},\mu_3^{-1})A(p_5)$ with
-$\pi(q_5)=\pi(p_5)$, forcing $\mu_2=\mu_3=1$.
-\item Setting $\mu_3=1$ removes the right scaling on slot~$4$, leaving
-$A(q_4)=\diag(\mu_1^{-1},\lambda_3^{-1})A(p_4)$ with $\pi(q_4)=\pi(p_4)$,
-whence $\mu_1=\lambda_3=1$.
-\item Setting $\lambda_3=1$ likewise leaves $A(q_3)=\diag(\mu_0^{-1},1)A(p_3)$
-with $\pi(q_3)=\pi(p_3)$, forcing $\mu_0=1$.
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=2pt]
+\item Slot~$5$: $A(q_5)=\diag(\mu_2^{-1},\mu_3^{-1})A(p_5)$ with
+$\pi(q_5)=\pi(p_5)$ forces $\mu_2=\mu_3=1$.
+\item Slot~$4$: with $\mu_3=1$, $A(q_4)=\diag(\mu_1^{-1},\lambda_3^{-1})A(p_4)$
+forces $\mu_1=\lambda_3=1$.
+\item Slot~$3$: with $\lambda_3=1$, $A(q_3)=\diag(\mu_0^{-1},1)A(p_3)$ forces
+$\mu_0=1$.
 \end{itemize}
 Thus $\rho(g)=1$, so $g=(\lambda_0,\lambda_1,\lambda_2,1;\,1,1,1,1)\in T_3$
-fixes the blocks $A(p_3),A(p_4),A(p_5)$ and acts on slots $(0,1,2)$ by the
-three-factor gauge torus of Theorem~\ref{thm:gauge3}, preserving their
-three-factor product:
+fixes $A(p_3),A(p_4),A(p_5)$ and acts on $(0,1,2)$ by the three-factor torus of
+Theorem~\ref{thm:gauge3}, preserving their three-factor product:
 \[
  A_{12}(q_0)A_{13}(q_1)A_{23}(q_2)=A_{12}(p_0)A_{13}(p_1)A_{23}(p_2).
 \]
-Because $P_r$ finishes with the update $R_{012}$ on face $(0,1,2)$, local
-uniqueness~\eqref{eq:matrix-local} identifies $(q_0,q_1,q_2)=(p_0,p_1,p_2)$.
-Hence $A(q_i)=A(p_i)$ holds on all six slots (so $g=1$). Applying~\eqref{eq:matrix-local}
-to the final $R_{245}$ step of $P_\ell$ then identifies $(q_2,q_4,q_5)=(p_2,p_4,p_5)$,
-and applying~\eqref{eq:matrix-local} to the $R_{135}$ step of $P_\ell$ (after
-which slot~$3$ is untouched) identifies $q_3=p_3$. Therefore $P_\ell(s)=P_r(s)$.
-Part~(ii) follows by dominance of the step maps, and left descent is symmetric.
+Since $P_r$ finishes with $R_{012}$, local uniqueness~\eqref{eq:matrix-local}
+identifies $(q_0,q_1,q_2)=(p_0,p_1,p_2)$, whence $A(q_i)=A(p_i)$ on all six
+slots ($g=1$). Applying~\eqref{eq:matrix-local} to the final $R_{245}$ step of
+$P_\ell$ identifies $(q_2,q_4,q_5)=(p_2,p_4,p_5)$, and to the $R_{135}$ step of
+$P_\ell$ (after which slot~$3$ is untouched) identifies $q_3=p_3$. Hence
+$P_\ell(s)=P_r(s)$. Part~(ii) follows by dominance, and left descent is
+symmetric.
 \end{proof}
 \begin{theorem}[Arbitrary-$N$ subquotient criterion]\label{thm:nsimplex-subquotient}
 Theorem~\ref{thm:yb-subquotient}(i) extends to every simplex level $N+1$
-($N\ge1$) over any field $K$. If the last $N$ coordinates of an $(N+1)$-simplex
-local map descend along $\pi:X\to Z$ to an $N$-simplex map $Y$ on $Z^N$, the
-$N$-simplex paths of $Y$ agree on the projected base-face labels, the left
-endpoint lies in $\Omega(N+1)$, and the family is fibre-left-rigid along $\pi$
-on the base face, then the two $(N+1)$-simplex paths agree (and symmetrically on
-the left). For $N=3$, this recovers the non-inert block-diagonal (Shape~A;
-Definition~\ref{def:n4-loci}) four-simplex map of
-Theorem~\ref{thm:n4-obstructions}(iv) without path expansion, even though that
-family is neither right-rigid nor left-rigid.
+($N\ge1$) over any field $K$: if the last $N$ coordinates of an $(N+1)$-simplex
+local map descend along $\pi:X\to Z$ to an $N$-simplex map $Y$ agreeing on the
+projected base face, the left endpoint lies in $\Omega(N+1)$, and $A$ is
+fibre-left-rigid along $\pi$ on the base face, then both $(N+1)$-simplex paths
+agree (and symmetrically on the left). At $N=3$, this recovers the non-inert,
+non-rigid Shape~A four-simplex map of Theorem~\ref{thm:n4-obstructions}(iv)
+without path expansion.
 \end{theorem}
-The mechanism at general level $N+1$ is governed by the analogous short exact
-sequence of gauge tori
+The proof uses the exact same filtration
 \[
 \begin{tikzcd}[column sep=2.4em]
 1 \arrow[r] & T_{\mathrm{loc}} \arrow[r] & T(N+1) \arrow[r] & T_{\mathrm{base}} \arrow[r] & 1,
 \end{tikzcd}
 \]
-where $T_{\mathrm{loc}}$ is the local $(N+1)$-factor gauge torus supported on
-the complementary face (fixing all base-face blocks) and $T_{\mathrm{base}}$ is
-the quotient torus acting on the base face: $N$-simplex agreement on the base
-face plus fibre left-rigidity kills the image in $T_{\mathrm{base}}$, after
-which local uniqueness eliminates $T_{\mathrm{loc}}$.
-Unlike algebraic amalgam extensions~\cite{BardakovEtAl2024},
-Theorem~\ref{thm:nsimplex-subquotient} lifts an $N$-simplex map to a shared
-matrix refactorization family whenever quotient fibres are one-sidedly rigid.
+killing $T_{\mathrm{base}}$ via base-face $N$-simplex agreement and fibre
+left-rigidity, then $T_{\mathrm{loc}}$ via local uniqueness (contrasting with
+algebraic amalgam extensions~\cite{BardakovEtAl2024}).
 
 \subsection{Every simplex level and braid holonomy}\label{sec:nsimplex}
-To generalize Definition~\ref{def:omega6} and the string-merging heuristic
-of~\cite[\S2.1]{KKS1998} to arbitrary simplex levels $N\ge2$, we formulate the
-$N$-simplex gauge torus and its single-orbit loci directly on edge-supported
-matrices.
+To make the string-merging heuristic of~\cite[\S2.1]{KKS1998} precise at every
+simplex level $N\ge2$, we define the $N$-simplex gauge torus and its
+single-orbit loci (summarized in Table~\ref{tab:omegaN}).
 \begin{definition}[Higher-simplex gauge torus and single-orbit loci]\label{def:omegaN}
-Let $K$ be a field and $N\ge2$. Index the standard basis of $K^{\binom{N+1}{3}}$
-by triangles $t=\{a<b<c\}$ of the complete graph $K_{N+1}$ on $\{0,\dots,N\}$.
-For each edge $e$ of $K_{N+1}$, a matrix $s_e\in\GL_{\binom{N+1}{3}}(K)$ is
-\emph{supported on $e$} if it acts on the $N-1$ coordinates indexed by
-triangles containing $e$ as an invertible $(N-1)\times(N-1)$ block and as the
-identity on all other coordinates. Write $\mathcal P_N(s)=\prod_e s_e$ for the
-canonical product over all $\binom{N+1}{2}$ edges in lexicographic order
-($N=3$ gives $\mathcal P$).
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
+Let $K$ be a field and $N\ge2$. Index the standard basis of
+$K^{\binom{N+1}{3}}$ by triangles $t=\{a<b<c\}$ of $K_{N+1}$ on $\{0,\dots,N\}$.
+A matrix $s_e\in\GL_{\binom{N+1}{3}}(K)$ is \emph{supported on an edge $e$} if
+it acts as an invertible $(N-1)\times(N-1)$ block on triangles containing $e$
+and as $1$ elsewhere; set $\mathcal P_N(s)=\prod_e s_e$ in lexicographic edge
+order ($\mathcal P_3=\mathcal P$).
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
 \item The \emph{$N$-simplex triangle torus} $T(N)\cong(K^\times)^{2\binom{N+1}{3}}$
-assigns two independent scalars $(\lambda_t,\mu_t)\in(K^\times)^2$ to each
-triangle $t=\{a<b<c\}$, multiplying coordinate $t$ of $s_{ab}$ on the right by
-$\lambda_t$, of $s_{ac}$ on the left by $\lambda_t^{-1}$ and on the right by
-$\mu_t$, and of $s_{bc}$ on the left by $\mu_t^{-1}$, preserving $\mathcal P_N$
-(for $N=3$, $T(3)=T_6\cong(K^\times)^8$; for $N=4$, $T(4)=T_{10}\cong(K^\times)^{20}$).
-\item The \emph{uniform locus} $\Omega(N)$ consists of all edge-supported
-invertible tuples $s$ such that for every triangle $t=\{a<b<c\}$, the $(t,t)$
-diagonal entries of $s_{ac}$, $s_{ac}^{-1}$, $s_{bc}$, and $s_{bc}^{-1}$ are
-nonzero ($4\binom{N+1}{3}$ conditions: $16$ at $N=3$, $40$ at $N=4$).
-\item The \emph{peeling locus} $\Omega(N)^{\mathrm{peel}}$ is obtained from
-$\Omega(N)$ by dropping the $(t,t)$ conditions on $s_{ac},s_{ac}^{-1}$ whenever
-$c=N$ and on $s_{bc},s_{bc}^{-1}$ whenever $(b,c)=(N-1,N)$ ($6$ conditions at
-$N=3$, coinciding with $\Omega_6$; $22$ conditions at $N=4$, leaving edges
-$(0,1),(0,4),(3,4)$ unconstrained).
-\item The \emph{sharp single-orbit locus} $\Omega(N)^{\mathrm{sharp}}$ consists
-of all edge-supported invertible tuples $s$ whose $\mathcal P_N$-fibre among
-edge-supported invertible tuples is a single $T(N)$-orbit.
+assigns $(\lambda_t,\mu_t)\in(K^\times)^2$ to each triangle $t=\{a<b<c\}$,
+scaling coordinate $t$ of $s_{ab}$ on the right by $\lambda_t$, of $s_{ac}$ on
+the left by $\lambda_t^{-1}$ and right by $\mu_t$, and of $s_{bc}$ on the left
+by $\mu_t^{-1}$, preserving $\mathcal P_N$.
+\item The \emph{uniform locus} $\Omega(N)$ requires $(s_{ac})_{t,t}$,
+$(s_{ac}^{-1})_{t,t}$, $(s_{bc})_{t,t}$, and $(s_{bc}^{-1})_{t,t}$ to be
+nonzero for every $t=\{a<b<c\}$.
+\item The \emph{peeling locus} $\Omega(N)^{\mathrm{peel}}$ drops the $(t,t)$
+conditions on $s_{ac},s_{ac}^{-1}$ when $c=N$ and on $s_{bc},s_{bc}^{-1}$ when
+$(b,c)=(N-1,N)$.
+\item The \emph{sharp single-orbit locus} $\Omega(N)^{\mathrm{sharp}}$ is the
+set of edge-supported invertible tuples whose $\mathcal P_N$-fibre is a single
+$T(N)$-orbit.
 \end{enumerate}
 \end{definition}
+\begin{table}[ht]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}cccccc>{\raggedright\arraybackslash}p{.28\textwidth}@{}}
+\toprule
+$N$ & Edges & Block & $\dim T(N)$ & $|\Omega(N)|$ & $|\Omega(N)^{\mathrm{peel}}|$ & Sharp locus $\Omega(N)^{\mathrm{sharp}}$\\
+\midrule
+$2$ & $3$ & $1{\times}1$ & $2$ & $4$ & $0$ & all invertible triples\\[1pt]
+$3$ & $6$ & $2{\times}2$ & $8$ & $16$ & $6$ & $=\Omega_6=\Omega(3)^{\mathrm{peel}}$ (single-block)\\[1pt]
+$4$ & $10$ & $3{\times}3$ & $20$ & $40$ & $22$ & $\supsetneq\Omega(4)^{\mathrm{peel}}$; coupled on $(0,2),(0,3)$\\[1pt]
+$N$ & $\binom{N+1}{2}$ & $(N{-}1){\times}(N{-}1)$ & $2\binom{N+1}{3}$ & $4\binom{N+1}{3}$ & drops $c{=}N,(N{-}1,N)$ & $\Omega(N)\subsetneq\Omega(N)^{\mathrm{peel}}\subseteq\Omega(N)^{\mathrm{sharp}}$\\
+\bottomrule
+\end{tabular}
+\caption{Gauge tori and single-orbit loci across simplex levels (Definition~\ref{def:omegaN}, Theorems~\ref{thm:nglobal}--\ref{thm:sharp-omega4}). At $N=4$, $\Omega(4)^{\mathrm{peel}}$ leaves edges $(0,1),(0,4),(3,4)$ unconstrained; local $4$-factor products carry a $6$-dimensional torus.}
+\label{tab:omegaN}
+\end{table}
 \begin{theorem}[Global gauge lemma, every $N$]\label{thm:nglobal}
-Let $K$ be any field and $N\ge2$. The set $\Omega(N)$ is invariant under
-$T(N)$. If $s\in\Omega(N)$ and $s'$ is an edge-supported invertible tuple with
-$\mathcal P_N(s')=\mathcal P_N(s)$, then $s'$ and $s$ lie in one $T(N)$-orbit.
-Consequently, for a shared family of invertible supported factors satisfying
-the local refactorization equivalence at every vertex star, with left endpoints
-in $\Omega(N)$, the two $N$-simplex endpoints differ by one element of $T(N)$;
-the local map is an $N$-simplex map if and only if every such element is
-trivial; and right- or left-rigidity implies the $N$-simplex equation.
+Let $K$ be a field and $N\ge2$. The locus $\Omega(N)$ is $T(N)$-invariant, and
+any edge-supported invertible tuples $s\in\Omega(N)$ and $s'$ with
+$\mathcal P_N(s')=\mathcal P_N(s)$ lie in one $T(N)$-orbit. Hence for a shared
+invertible family with local refactorization at every vertex star and left
+endpoints in $\Omega(N)$, the two $N$-simplex endpoints differ by one element
+of $T(N)$; the map is an $N$-simplex map iff every such element is trivial; and
+right- or left-rigidity implies the $N$-simplex equation.
 \end{theorem}
-Peeling vertex stars lexicographically makes the string-merging sketch of
-\cite[\S2.1]{KKS1998} precise, while refining the peeling base case yields the
-strict chain $\Omega(N)\subsetneq\Omega(N)^{\mathrm{peel}}$ and, at $N=4$,
-reveals that $\Omega(4)^{\mathrm{sharp}}$ fails to factor over single blocks:
 \begin{theorem}[Peeling locus and sharp $\Omega(4)$]\label{thm:sharp-omega4}
 Let $K$ be any field.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item For every $N\ge3$, the global gauge lemma holds on $\Omega(N)^{\mathrm{peel}}$
-with $\Omega(N)\subsetneq\Omega(N)^{\mathrm{peel}}$, and at $N=3$ one has
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
+\item For every $N\ge3$, Theorem~\ref{thm:nglobal} holds on
+$\Omega(N)^{\mathrm{peel}}\supsetneq\Omega(N)$, with
 $\Omega(3)^{\mathrm{peel}}=\Omega_6$.
-\item For $N=4$, there is an explicit locus $\Omega(4)^{\mathrm{sharp}}$
-characterizing exactly when the ten-factor product fibre of an invertible tuple
-is a single $T_{10}$-orbit, with
+\item At $N=4$, an explicit sharp locus satisfies
 $\Omega(4)\subsetneq\Omega(4)^{\mathrm{peel}}\subsetneq\Omega(4)^{\mathrm{sharp}}$.
 \item Whenever $2\ne0$ in $K$, $\Omega(4)^{\mathrm{sharp}}$ is not a product of
-single-block conditions: there is a cross-block interaction between edges
-$(0,2)$ and $(0,3)$ where swapping a single block moves a tuple outside
-$\Omega(4)^{\mathrm{sharp}}$.
+single-block conditions (swapping one block exhibits cross-block coupling on
+edges $(0,2)$ and $(0,3)$).
 \end{enumerate}
 \end{theorem}
-At $N=4$, ten $3\times3$ factors carry a $20$-dimensional torus (and local
-four-factor products carry a $6$-dimensional torus on an explicit open set).
 
 \paragraph{Braid form and endpoint holonomy.}\label{sec:braid}
 With $w_0$ the longest permutation matrix, right translation by $J$ turns
@@ -829,68 +747,53 @@ Thus the local equation for $A=BJ$ is the braid relation
 $A_{12}(B(u))A_{23}(B(v))A_{12}(B(w))=A_{23}(B(z))A_{12}(B(y))A_{23}(B(x))$.
 \end{lemma}
 \begin{proof}
-Write $A_{ij}(MJ)=A_{ij}(M)P_{ij}$ and push the permutations $P_{ij}$ right:
-conjugating indices gives the stated embeddings with
+Write $A_{ij}(MJ)=A_{ij}(M)P_{ij}$ and push $P_{ij}$ right, using
 $P_{12}P_{13}P_{23}=P_{23}P_{13}P_{12}=w_0$.
 \end{proof}
-In four coordinates,
-\[
- \mathcal P(M_0J,\dots,M_5J)=A_{12}(M_0)A_{23}(M_1)A_{12}(M_2)A_{34}(M_3)A_{23}(M_4)A_{12}(M_5)w_0
-\]
+In $K^4$,
+$\mathcal P(M_0J,\dots,M_5J)=A_{12}(M_0)A_{23}(M_1)A_{12}(M_2)A_{34}(M_3)A_{23}(M_4)A_{12}(M_5)w_0$
 gives the reduced word $121321$ for $w_0\in S_4$.
 
 \begin{remark}[Higher Bruhat order $B(4,2)$ and torsor holonomy]\label{rem:higher-bruhat}
-Under Lemma~\ref{lem:braid}, the local move $R$ implements a Yang--Baxter braid
-move on reduced expressions of $w_0\in S_4$, and the two four-step paths
-$P_\ell$ and $P_r$ trace the two boundary chains of the unique $2$-cell of
-Manin--Schechtman's higher Bruhat order $B(4,2)$---Kapranov--Voevodsky's
-Zamolodchikov coherence octagon~\cite{KV1994} (see
-also~\cite{DMH2015,DimakisKorepanov2021}, and~\cite{MihalacheMochida2025} for
-higher-Bruhat polygon-to-simplex lifts). In the base quotient
-$\Omega_6/T_6\cong\mathcal P(\Omega_6)\subset\GL_4(K)$, Lemma~\ref{lem:product}
-implies that the octagon commutes strictly. When one lifts each $1$-cell along
-a chosen block family $A(X)\subset\GL_2(K)$, the endpoint element $g(s)\in T_6$
-of Theorem~\ref{thm:endpoint} is precisely the $T_6$-torsor holonomy around the
-boundary of the $2$-cell, obstructing $2$-cell coherence on $X^6$. Unlike
-one-parameter Chevalley-generator parametrizations of unipotent and double
-Bruhat cells~\cite{BFZ1996,FZ1999,ChirkovMikhailovTalalaev2025} (and their
-cluster/Poisson--Lie
-extensions~\cite{GSZ2021,SunYagi2023,IKT2024a,IKT2024b,IKSTY2024}), where the
-reduced-word product is generically injective on the cell, full $2\times2$
-blocks carry the $8$-dimensional fibre $T_6$, so unique lifts on $1$-cells do
-not force trivial holonomy around the $2$-cell.
+Under Lemma~\ref{lem:braid}, $P_\ell$ and $P_r$ trace the two boundary chains
+of the unique $2$-cell of Manin--Schechtman's higher Bruhat order
+$B(4,2)$---Kapranov--Voevodsky's coherence octagon~\cite{KV1994}
+(cf.~\cite{DMH2015,DimakisKorepanov2021,MihalacheMochida2025}). The octagon
+commutes in the base $\Omega_6/T_6\cong\mathcal P(\Omega_6)$ by
+Lemma~\ref{lem:product}, and $g(s)\in T_6$ is precisely the $T_6$-torsor
+holonomy obstructing $2$-cell coherence on $X^6$. Unlike one-parameter
+Chevalley/unipotent and cluster/Poisson--Lie parametrizations of Bruhat
+cells~\cite{BFZ1996,FZ1999,ChirkovMikhailovTalalaev2025,GSZ2021,SunYagi2023,IKT2024a,IKT2024b,IKSTY2024},
+full $2\times2$ blocks carry the $8$-dimensional fibre $T_6$, so unique lifts
+on $1$-cells do not force trivial $2$-cell holonomy.
 \end{remark}
 
 \section{Counterexamples on total carriers}\label{sec:total}
-We now construct total-carrier families with nontrivial endpoint gauge element
-$g(s)$ (Theorem~\ref{thm:endpoint}), isolating bidirectional group uniqueness,
-rank-one blocks, finite invertible bijections, and everywhere invertible
-characteristic-zero blocks. Routine coordinatewise multiplications and
-decoders are verified in the accompanying Lean~4 formalization.
+We now construct total-carrier families with nontrivial $g(s)$
+(Theorem~\ref{thm:endpoint}) across abstract groups, rank-one blocks, finite
+invertible bijections, and characteristic-zero formal series.
 
 \subsection{A group counterexample with complete local recovery}\label{sec:group}
 \begin{theorem}\label{thm:group}
-Let $A$ be a nontrivial abelian group annihilated by three.
-There are six injective maps $L_i:A\to\Sym(A)^5$ satisfying
-\eqref{eq:commute}--\eqref{eq:iff} for
+Let $A$ be a nontrivial abelian group annihilated by three. There are six
+injective maps $L_i:A\to\Sym(A)^5$ satisfying~\eqref{eq:commute}--\eqref{eq:iff}
+for
 \begin{equation}\label{eq:rule}
  R(x,y,z)=(-x-z,-y+z,z),
 \end{equation}
-but $R$ fails the tetrahedron equation.
-Moreover, $R^2=\id$, every forward three-factor product is injective,
-and each output has exactly one local input.
+yet $R$ fails the tetrahedron equation. Moreover, $R^2=\id$, every forward
+three-factor product is injective, and every output has a unique local input.
 \end{theorem}
 \begin{proof}[Proof sketch]
-Define $(L_i(x))_r(t)=s_{i,r}t+v_{i,r}x$ ($0\le r<5$) using
-Table~\ref{tab:factors}. Evaluating at $0$ shows injectivity, and
+Define $(L_i(x))_r(t)=s_{i,r}t+v_{i,r}x$ ($0\le r<5$) via
+Table~\ref{tab:factors}. Evaluating at $0$ gives injectivity, and
 $s_iv_j=v_j$, $s_jv_i=v_i$ on opposite pairs gives~\eqref{eq:commute}. On each
 face, forward and reversed products share linear part $s_is_js_k$; using
-$3z=0$,~\eqref{eq:rule} equates their translations while explicit linear
-decoders invert every forward face map globally (verified in Lean~4),
-giving~\eqref{eq:iff} and $R^2=\id$. For $a\ne0$,
-$P_\ell(0,0,0,0,0,a)=(0,-a,-a,a,a,a)\ne(-a,0,-a,0,a,a)=P_r(0,0,0,0,0,a)$;
-the endpoints differ by $(a,-a,0,a,0,0)$ inside the kernel
-$\{(t,-t,0,t,0,0)\}$ of the six-factor translation vector.
+$3z=0$,~\eqref{eq:rule} equates translations while explicit linear decoders
+invert each forward face globally, yielding~\eqref{eq:iff} and $R^2=\id$. For
+$a\ne0$, $P_\ell(0,0,0,0,0,a)=(0,-a,-a,a,a,a)\ne(-a,0,-a,0,a,a)=P_r(0,0,0,0,0,a)$,
+differing by $(a,-a,0,a,0,0)$ in the kernel $\{(t,-t,0,t,0,0)\}$ of the
+six-factor translation map.
 \end{proof}
 
 \begin{table}[ht]
@@ -908,32 +811,26 @@ $i$ & $s_i$ & $v_i$ & $i$ & $s_i$ & $v_i$\\
 \label{tab:factors}
 \end{table}
 
-For $A=\F_3$ this gives three labels in $S_3^5$ (order $7776$), reducible to
-$C_3\times S_3\times S_3$ (order $108$). The exact minimum carrier size for
-\textup{T-GROUP} is $|X|=2$: six injective maps from $\{0,1\}$ into the
-nilpotent $2$-group $D_8\times C_2$ (order $32$, coprime to $3$)
-satisfy~\eqref{eq:commute}--\eqref{eq:iff} and fail the tetrahedron equation,
-ruling out $3$-torsion and non-nilpotency requirements
+For $A=\F_3$ the image reduces to $C_3\times S_3\times S_3$ (order $108$). The
+exact minimum carrier size for \textup{T-GROUP} is $|X|=2$: six injective maps
+from $\{0,1\}$ into the nilpotent $2$-group $D_8\times C_2$ (order $32$,
+coprime to $3$) satisfy~\eqref{eq:commute}--\eqref{eq:iff} and fail the
+tetrahedron equation, ruling out $3$-torsion and non-nilpotency obstructions
 (contrast~\cite{IK2022,BardakovEtAl2024}).
 
 \subsection{A finite singular shared-block counterexample}\label{sec:finite}
-On $X=\mathbb Z/7\mathbb Z$ with $\pi=(0,2,5,1,6,4,3)$ and an element
-$\zeta\in K$ of order $7$ (e.g.\ $\zeta=16\in\F_{29}$ or $e^{2\pi i/7}\in\C$),
-the rank-one family
-$A(x)=\left(\begin{smallmatrix}\zeta^{\pi(x)}&\zeta^x\\0&0\end{smallmatrix}\right)$
-satisfies~\eqref{eq:matrix-local} via the total map
-$w=\delta^{-1}(x+\delta(y))$, $u=y-w$, $v=\pi^{-1}(\pi(x)+\pi(y)-\pi(u))$
-(where $\delta(x)=\pi(x)-x$ is a permutation; $z$ is unused). Already on the
-constant state $(1,\dots,1)$, the two tetrahedron paths end at distinct states
-(first coordinate $5\ne1$, verified in Lean~4).
-
-For top-row rank-one families
-$A(x)=\left(\begin{smallmatrix}a(x)&b(x)\\0&0\end{smallmatrix}\right)$, the
-exact minimum carrier size for a \textup{T-LAX} failure is $|X|=4$: an
-explicit four-label failure exists over any field with a primitive cube root
-of unity (e.g.\ $\F_4,\F_7,\C$), whereas no two-label family
-satisfies~\eqref{eq:matrix-local} and every three-label family
-satisfying~\eqref{eq:matrix-local} is a tetrahedron map.
+On $X=\mathbb Z/7\mathbb Z$ with $\pi=(0,2,5,1,6,4,3)$ and $\zeta\in K$ of
+order $7$ (e.g.\ $\zeta=16\in\F_{29}$ or $e^{2\pi i/7}\in\C$), the rank-one
+family $A(x)=\left(\begin{smallmatrix}\zeta^{\pi(x)}&\zeta^x\\0&0\end{smallmatrix}\right)$
+satisfies~\eqref{eq:matrix-local} via $w=\delta^{-1}(x+\delta(y))$, $u=y-w$,
+$v=\pi^{-1}(\pi(x)+\pi(y)-\pi(u))$ ($\delta(x)=\pi(x)-x$ a permutation; $z$
+unused), yet $P_\ell(1,\dots,1)_0=5\ne1=P_r(1,\dots,1)_0$. Among top-row
+rank-one families
+$\left(\begin{smallmatrix}a(x)&b(x)\\0&0\end{smallmatrix}\right)$, the exact
+minimum carrier size refuting \textup{T-LAX} is $|X|=4$ (realized over any
+field with a primitive cube root of unity, e.g.\ $\F_4,\F_7,\C$; no $2$-label
+family satisfies~\eqref{eq:matrix-local}, and every $3$-label one is a
+tetrahedron map).
 
 \subsection{Finite invertible blocks with two-sided uniqueness}\label{sec:twisted}
 Let $K$ be a field, $G\le K^\times$ a subgroup without elements of order two,
@@ -943,25 +840,21 @@ $G\times K$ define
  A(g,b)=\begin{pmatrix}g&b\\0&g\,\sigma(b)^2\end{pmatrix}.
 \end{equation}
 \begin{theorem}\label{thm:twisted}
-The family \eqref{eq:twisted} satisfies \eqref{eq:matrix-local} for an explicit
-total map $R$, and every output triple has exactly one input, so $R$ is a
-bijection of $(G\times K)^3$ with an explicit inverse. If $\tau\ne1$, then $R$ fails the
-tetrahedron equation. Consequently \textup{T-GL2} and \textup{T-REV} fail over
-every field with a unit $\ne1$ of odd or infinite order, which includes every
-infinite field. For a finite field $\F_q$ with $q$ not of the form $2^k+1$, the
-blocks form a finite set of $|G|\,q$ invertible upper-triangular matrices
-refuting \textup{T-GL2-FIN} and its two-sided form; over $\F_4$ with
-$G=\F_4^\times$ these are the twelve matrices $\lambda I$ and
+The family~\eqref{eq:twisted} satisfies~\eqref{eq:matrix-local} for an explicit
+bijection $R$ of $(G\times K)^3$ with an explicit inverse. If $\tau\ne1$, then
+$R$ fails the tetrahedron equation. Consequently \textup{T-GL2} and
+\textup{T-REV} fail over every field with a unit $\ne1$ of odd or infinite
+order (including every infinite field), and \textup{T-GL2-FIN} (with its
+two-sided form) fails over every finite field $\F_q$ with $q\ne2^k+1$ using
+$|G|\,q$ invertible upper-triangular blocks ($12$ matrices $\lambda I$ and
 $\left(\begin{smallmatrix}\lambda&b\\0&\tau^2\lambda\end{smallmatrix}\right)$,
-$\lambda,b\ne0$.
+$\lambda,b\ne0$, over $\F_4$ with $G=\F_4^\times$).
 \end{theorem}
 \begin{proof}
-Write inputs as $q=((g_1,b_1),\allowbreak(g_2,b_2),\allowbreak(g_3,b_3))$ and
-candidate outputs as $q'=((h_1,B_1),\allowbreak(h_2,B_2),\allowbreak(h_3,B_3))$
-in $(G\times K)^3$, with $\sigma_i=\sigma(b_i)$ and
-$\Sigma_i=\sigma(B_i)\in G\le K^\times$. Expanding both upper-triangular
-$3\times3$ products,~\eqref{eq:matrix-local} is equivalent to the six scalar
-equations
+Write inputs $q=((g_1,b_1),(g_2,b_2),(g_3,b_3))$ and outputs
+$q'=((h_1,B_1),(h_2,B_2),(h_3,B_3))$ in $(G\times K)^3$, with
+$\sigma_i=\sigma(b_i)$ and $\Sigma_i=\sigma(B_i)\in G$. Expanding both
+upper-triangular $3\times3$ products,~\eqref{eq:matrix-local} is equivalent to
 \begin{align*}
  (1)\quad h_1h_2&=g_1g_2, &
  (4)\quad h_1\Sigma_1^2h_3&=g_1\sigma_1^2g_3,\\
@@ -971,75 +864,40 @@ equations
  (6)\quad h_2\Sigma_2^2h_3\Sigma_3^2&=g_2\sigma_2^2g_3\sigma_3^2.
 \end{align*}
 
-\emph{Forward bijection.} Suppose $(1)$--$(6)$ hold. Because
-$h_3,g_2,h_1\Sigma_1^2,g_2\sigma_2^2\in K^\times$, equations $(2)$ and $(5)$
-force the outer off-diagonals to preserve vanishing:
-$B_1=0\iff b_1=0$ and $B_3=0\iff b_3=0$, so $\Sigma_1=\sigma_1$ and
-$\Sigma_3=\sigma_3$. Cancelling $\Sigma_1^2=\sigma_1^2$ from $(4)$, and
-multiplying $(2)$ by $(5)$ to eliminate $h_1h_3$, yields
-\[
- (4')\quad h_1h_3=g_1g_3, \qquad
- B_1B_3=\frac{g_2^2\sigma_2^2}{g_1g_3\sigma_1^2}\,b_1b_3.
-\]
-Substituting both identities (together with $\Sigma_3=\sigma_3$) into $(3)$
-solves directly for $B_2$:
+\emph{Forward and reverse bijections.} Since the multipliers in $(2)$ and $(5)$
+are nonzero, $B_1=0\iff b_1=0$ and $B_3=0\iff b_3=0$, so $\Sigma_1=\sigma_1$
+and $\Sigma_3=\sigma_3$. Cancelling $\Sigma_1^2$ from $(4)$ gives
+$(4')\;h_1h_3=g_1g_3$; multiplying $(2)$ by $(5)$ and substituting into $(3)$
+then yields
 \[
  B_2=(g_1g_3\sigma_3^2)^{-1}\,r, \qquad
- r:=b_2-\frac{g_2^2\sigma_2^2}{g_1g_3\sigma_1^2}\,b_1b_3.
+ r:=b_2-\frac{g_2^2\sigma_2^2}{g_1g_3\sigma_1^2}\,b_1b_3,
 \]
-Since $g_1g_3\sigma_3^2\in K^\times$, this forces $B_2=0\iff r=0$, hence
-$\Sigma_2=\sigma(r)$. Cancelling $\Sigma_3^2=\sigma_3^2$ from $(6)$ gives
-$(6')\;h_2h_3\sigma(r)^2=g_2g_3\sigma_2^2$. Dividing the product
-$(1)\cdot(4')$, namely $h_1^2h_2h_3=g_1^2g_2g_3$, by $(6')$ isolates $h_1$ as a
-square in $G$:
-\[
- \left(\frac{h_1\sigma_2}{g_1\sigma(r)}\right)^2=1.
-\]
-Because $G$ has no element of order two, this forces $h_1=g_1k$ with
-$k:=\sigma(r)/\sigma_2\in G$. Back-substituting into $(1)$, $(4')$, $(2)$, and
-$(5)$ uniquely determines
+whence $B_2=0\iff r=0$ and $\Sigma_2=\sigma(r)$. Cancelling $\Sigma_3^2$ from
+$(6)$ gives $(6')\;h_2h_3\sigma(r)^2=g_2g_3\sigma_2^2$, and dividing
+$(1)\cdot(4')$ by $(6')$ yields $(h_1\sigma_2/(g_1\sigma(r)))^2=1$ in $G$.
+Because $G$ has no element of order two, $h_1=g_1k$ with
+$k:=\sigma(r)/\sigma_2\in G$, uniquely determining
 $(h_1,h_2,h_3)=(g_1k,\,g_2k^{-1},\,g_3k^{-1})$ and
 \[
  B_1=kg_2g_3^{-1}b_1,\qquad
  B_2=(g_1g_3\sigma_3^2)^{-1}r,\qquad
  B_3=(kg_1\sigma_1^2)^{-1}g_2\sigma_2^2b_3.
 \]
-Conversely, defining $R(q)=((h_1,B_1),(h_2,B_2),(h_3,B_3))$ by these formulas,
-each scalar scaling $b_1,r,b_3$ lies in $G\le K^\times$, so
-$\Sigma_1=\sigma_1$, $\Sigma_2=\sigma(r)$, $\Sigma_3=\sigma_3$, and direct
-substitution verifies $(1)$--$(6)$; hence~\eqref{eq:matrix-local} holds iff
-$q'=R(q)$.
-
-\emph{Reverse bijection.} By the symmetric elimination from $(1)$--$(6)$ given
-$q'$---reading $b_2$ directly from $(3)$ to obtain $\sigma_2=\sigma(b_2)$ and
-dividing $(1)\cdot(4')$ by $(6')$ to get $(g_1\Sigma_2/(h_1\sigma(b_2)))^2=1$
-in $G$---the unique input is
+Conversely, these formulas keep $B_1,B_2,B_3$ scaled by units in $G$,
+preserving $\Sigma_1=\sigma_1$, $\Sigma_2=\sigma(r)$, $\Sigma_3=\sigma_3$, and
+direct substitution checks $(1)$--$(6)$. Symmetrically, given $q'$, $(3)$ gives
+$b_2$ and hence $\sigma_2=\sigma(b_2)$, and $(1)\cdot(4')/(6')$ forces
 $(g_1,g_2,g_3)=(h_1k',\,h_2k'^{-1},\,h_3k'^{-1})$ with
-$k':=\sigma(b_2)/\Sigma_2\in G$ and
-\[
- b_1=k'h_3h_2^{-1}B_1,\qquad
- b_2=B_1B_3+h_1h_3\Sigma_3^2B_2,\qquad
- b_3=k'h_1\Sigma_1^2(h_2\sigma(b_2)^2)^{-1}B_3.
-\]
-Direct substitution again verifies $\sigma_1=\Sigma_1$, $\sigma_3=\Sigma_3$,
-and $(1)$--$(6)$, defining $R^{-1}$ such that~\eqref{eq:matrix-local} holds iff
-$q=R^{-1}(q')$; thus $R$ and $R^{-1}$ are mutually inverse bijections of
-$(G\times K)^3$.
+$k':=\sigma(b_2)/\Sigma_2\in G$, $b_1=k'h_3h_2^{-1}B_1$, and
+$b_3=k'h_1\Sigma_1^2(h_2\sigma(b_2)^2)^{-1}B_3$, defining $R^{-1}$.
 
-\emph{Failure for $\tau\ne1$.} Under $R$, outer off-diagonals preserve
-vanishing ($B_1=0\iff b_1=0$ and $B_3=0\iff b_3=0$). Whenever the middle
-off-diagonal vanishes ($b_2=0$), we have
-$r=-(g_1g_3\sigma_1^2)^{-1}g_2^2b_1b_3$, so
-\[
- B_2\ne0 \iff b_1b_3\ne0, \qquad\text{and}\qquad
- k=\begin{cases}\tau&\text{if }b_1b_3\ne0,\\ 1&\text{if }b_1b_3=0,\end{cases}
-\]
-with the first output slot always multiplying its diagonal label by $k$. Take
-the state $s$ with all $g_i=1$ and off-diagonals
-$(b_0,\dots,b_5)=(1,0,1,0,0,1)$. Writing $\ast$ for a nonzero off-diagonal
-entry, the two paths $P_\ell=R_{245}R_{135}R_{034}R_{012}$ and
-$P_r=R_{012}R_{034}R_{135}R_{245}$ evolve the off-diagonal support and the
-slot-$0$ diagonal label as follows:
+\emph{Failure for $\tau\ne1$.} When $b_2=0$, $r=-(g_1g_3\sigma_1^2)^{-1}g_2^2b_1b_3$,
+so $B_2\ne0\iff b_1b_3\ne0$ and $k=\tau$ if $b_1b_3\ne0$ (else $k=1$), while
+slot~$1$ multiplies its diagonal label by $k$. On the state $s$ with all
+$g_i=1$ and off-diagonals $(1,0,1,0,0,1)$ (writing $\ast$ for nonzero entries),
+the two paths evolve slot~$0$'s diagonal label as follows (on $P_r$, $R_{245}$
+makes slots $2,4$ nonzero and $R_{135}$ leaves slots $1,3$ zero):
 \begin{center}\small
 \begin{tabular}{@{}lccl@{\qquad}lccl@{}}
 \toprule
@@ -1053,162 +911,131 @@ $R_{245}$ & \emph{(off slot~$0$)} & --- & $\tau$ & $R_{012}$ & $(\ast,0,\ast)$ &
 \bottomrule
 \end{tabular}
 \end{center}
-(On $P_r$, $R_{245}$ puts nonzero off-diagonals into slots $2,4$ and $R_{135}$
-leaves slots $1,3$ zero, feeding $(\ast,0,\ast)$ into both $R_{034}$ and
-$R_{012}$.) Thus slot~$0$ ends at diagonal label $\tau$ under $P_\ell$ versus
-$\tau^2\ne\tau$ under $P_r$, so $P_\ell(s)\ne P_r(s)$.
+Hence slot~$0$ ends at $\tau\ne\tau^2$, so $P_\ell(s)\ne P_r(s)$.
 
-\emph{Field consequences.} Distinct labels give distinct invertible matrices
-($\det A(g,b)=g^2\sigma(b)^2\ne0$), forming a set of $|G|\,q$ matrices over
-$\F_q$. If $K^\times$ has a unit $u\ne1$ of odd or infinite order, then
-$G=\langle u\rangle$ has no element of order two and $\tau=u\ne1$ refutes
-\textup{T-GL2} and \textup{T-REV}. Every infinite field $K$ has such a unit:
-$2$ if $\operatorname{char}K=0$; any transcendental element if $K$ is
-transcendental over $\F_p$; and if $K$ is infinite algebraic over $\F_p$, then
-since $x^{p^2}=x$ has at most $p^2$ roots, some $\alpha\in K$ has
-$n:=[\F_p(\alpha):\F_p]\ge3$, giving $\F_{p^n}\subset K$. Here $p^n-1$ is never
-a power of two (for $p=2$, $2^n-1\ge7$ is odd; for odd $p$ and odd $n$,
-$(p^n-1)/(p-1)=1+p+\dots+p^{n-1}>1$ is odd; for odd $p$ and even $n=2m\ge4$,
-$p^n-1=(p^m-1)(p^m+1)$ is a product of two consecutive even integers $>2$,
-which cannot both be powers of two), so $\F_{p^n}^\times\le K^\times$ contains
-a unit of odd prime order. For finite $\F_q$, $|\F_q^\times|=q-1$ has an odd
-prime divisor iff $q\ne2^k+1$; over $\F_4$ with $G=\F_4^\times=\langle\tau\rangle$,
-this yields the twelve displayed matrices.
+\emph{Field consequences.} Distinct labels give $|G|\,q$ invertible matrices
+over $\F_q$ ($\det A=g^2\sigma(b)^2\ne0$). Any unit $u\ne1$ of odd or infinite
+order gives $G=\langle u\rangle$ with $\tau=u\ne1$. Every infinite field $K$
+has one: $2$ if $\operatorname{char}K=0$; any transcendental element if
+transcendental over $\F_p$; and if infinite algebraic over $\F_p$, then some
+$\alpha\in K$ has $n=[\F_p(\alpha):\F_p]\ge3$, so $\F_{p^n}^\times\le K^\times$
+has order $p^n-1$, which is never a power of two ($2^n-1\ge7$ is odd; for odd
+$p$, $(p^n-1)/(p-1)>1$ is odd if $n$ is odd, while for $n=2m\ge4$,
+$p^n-1=(p^m-1)(p^m+1)$ is a product of two consecutive even integers $>2$).
+For finite $\F_q$, $q-1$ has an odd prime divisor iff $q\ne2^k+1$.
 \end{proof}
 
-Exhaustive search over subsets of $\GL_2(\F_q)$ for $q\le5$ finds only
-triangular families and the swap matrix satisfying~\eqref{eq:matrix-local},
-with the twelve twisted $\F_4$ families as the sole failures (computation).
-Fields with $2$-group unit groups ($\F_2$, $\F_9$, and Fermat primes $\F_p$)
-lack odd-order units; the two smallest are resolved positively:
+Exhaustive search over $\GL_2(\F_q)$ ($q\le5$) finds only triangular families
+and the swap matrix satisfying~\eqref{eq:matrix-local}, with the twelve $\F_4$
+families as sole failures (computation). Fields with $2$-group unit groups
+($\F_2,\F_9$, Fermat primes $\F_p$) lack odd-order units:
 \begin{theorem}[Finite fields with $2$-group units]\label{thm:op4-finite}
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item \textup{T-GL2-FIN} holds over $\F_2$ and over $\F_3$ (covering all
-$2^{48}$ subsets of $\GL_2(\F_3)$ via an algebraic reduction).
-\item Over any finite field $K$ whose unit group $K^\times$ is a $2$-group
-(covering $\F_2$, $\F_9$, and every Fermat prime $\F_p$), every subset
-$X\subseteq\GL_2(K)$ satisfying \eqref{eq:matrix-local} obeys the following
-restrictions: any subset containing the swap matrix gives a tetrahedron map; no
-sign flip lies in $X$; the upper-triangular zero-off-diagonal slice has size
-strictly less than $|K^\times|$ (by a Hall--Paige/Wilson obstruction, since the
-product of all elements of a cyclic $2$-group of even order is $-1\ne1$);
-neither homomorphic twists nor even twists can satisfy \eqref{eq:matrix-local};
-and any antidiagonal subset satisfying \eqref{eq:matrix-local} gives a
-tetrahedron map.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
+\item \textup{T-GL2-FIN} holds over $\F_2$ and $\F_3$ (all $2^{48}$ subsets of
+$\GL_2(\F_3)$ via algebraic reduction).
+\item Over any finite field $K$ with $2$-group unit group $K^\times$, every
+$X\subseteq\GL_2(K)$ satisfying~\eqref{eq:matrix-local} obeys: containing $J$
+or being antidiagonal forces a tetrahedron map; no sign flip lies in $X$; the
+zero-off-diagonal upper-triangular slice has size $<|K^\times|$ (Hall--Paige/Wilson
+obstruction, as the product of a cyclic $2$-group of even order is $-1\ne1$);
+and neither homomorphic nor even twists satisfy~\eqref{eq:matrix-local}.
 \end{enumerate}
 \end{theorem}
-Cyclicity of $K^\times$ is essential to the obstruction (pointwise rigidity
-fails in $C_2\times C_2$; computation). Full \textup{T-GL2-FIN} over $\F_9$
-and Fermat primes $p\ge5$ remains open (open problem~\ref{op:finite}).
+Cyclicity of $K^\times$ is essential (pointwise rigidity fails in $C_2\times C_2$;
+computation); full \textup{T-GL2-FIN} over $\F_9$ and Fermat primes $p\ge5$ is
+open (open problem~\ref{op:finite}).
 
 \subsection{Everywhere invertible blocks in characteristic zero}\label{sec:formal}
-Let $k$ be a field with $6\ne0$, $S=k[[t]]$, $K=\Frac(S)$ and $X=S^3$, with
+Let $k$ be a field with $6\ne0$, $S=k[[t]]$, $K=\Frac(S)$, $X=S^3$, and
 \[
  A(a,b,c)=\begin{pmatrix}1+ta&tb\\tc&1+2ta\end{pmatrix},\qquad
  \det A=1+3ta+t^2(2a^2-bc)\in S^\times.
 \]
 \begin{theorem}\label{thm:formal}
-There is a total map $R:X^3\to X^3$ satisfying \eqref{eq:matrix-local} over
-$K$ for every input and candidate output, and $R$ fails the tetrahedron
-equation. Hence \textup{T-GL2} fails over $\Frac(\Q[[t]])$.
+There is a total map $R:X^3\to X^3$ satisfying~\eqref{eq:matrix-local} over $K$
+globally, yet $R$ fails the tetrahedron equation. Hence \textup{T-GL2} fails
+over $\Frac(\Q[[t]])$.
 \end{theorem}
-Writing the embedded factors as $I+tB_i$, the local equation at a fixed input
-is a fixed-point equation $p=q+t\mathcal L^{-1}(\cdots)$, where $\mathcal L$,
-the first-order part of the three-factor product, is invertible because its
-diagonal part has determinant $-6$; the factor $t$ makes this a
-coefficientwise contraction with exactly one fixed point in $S^9$. (The same
-argument on the input side makes $R$ a bijection of $X^3$; paper proof.) Starting from
-$((0,0,0),(0,0,3),(0,3,0),(0,3,0),(0,0,3),(3,0,0))$, eight degree-four
-polynomial approximations of the eight calls have product residuals divisible
-by $t^6$, and the contraction transports them to exact outputs modulo $t^5$.
-The $a$-coordinates of the endpoints differ by $27t^4(0,-1,1,1,-1,0)\bmod t^5$,
-supported on the four-edge circuit $(13),(23),(24),(14)$ inside the
-two-dimensional kernel of the linearized six-factor diagonal map (whereas the
-three-factor linearization is invertible). Replacing $2$ by $\rho$ gives
-leading defect $243t^4(\rho-1)(\rho+1)^{-2}(0,-1,1,1,-1,0)$ (computation),
-which vanishes at $\rho=1$, where the tetrahedron equation holds identically:
+Writing embedded factors as $I+tB_i$, the local equation becomes a
+coefficientwise contraction $p=q+t\mathcal L^{-1}(\cdots)$ on $S^9$ (its
+diagonal linearization has determinant $-6$), yielding a unique fixed point
+(and symmetrically a bijection of $X^3$; paper proof). Starting from
+$((0,0,0),(0,0,3),(0,3,0),\allowbreak(0,3,0),(0,0,3),(3,0,0))$, degree-$4$
+approximations
+with $t^6$-divisible residuals transport to exact outputs modulo $t^5$, where
+the endpoint $a$-coordinates differ by $27t^4(0,-1,1,1,-1,0)\bmod t^5$ (in the
+$2$-dimensional kernel of the linearized six-factor diagonal map). Replacing
+$2$ by $\rho$ scales this leading defect by $9(\rho-1)(\rho+1)^{-2}$
+(computation), vanishing at $\rho=1$, where the tetrahedron equation holds:
 \begin{theorem}[Positive resolution at $\rho=1$]\label{thm:formal-rho-one}
-Let $k$ be any field with $2\ne0$, $S=k[[t]]$, $K=\Frac(S)$, and $X=S^3$ with
+Let $k$ be a field ($2\ne0$), $S=k[[t]]$, $K=\Frac(S)$, and $X=S^3$ with
 $A(a,b,c)=\left(\begin{smallmatrix}1+ta&tb\\tc&1+ta\end{smallmatrix}\right)$.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item \emph{Equal-diagonal determinant conservation:} over any field, every
-local solution among equal-diagonal matrices $A_{ij}$ preserves determinants
-slot by slot ($\det u=\det x$, $\det v=\det y$, $\det w=\det z$).
-\item The family satisfies \eqref{eq:matrix-local} for a unique bijective
-total map $R:X^3\to X^3$ (uniqueness in both directions).
-\item $R$ satisfies the functional tetrahedron equation on all of $X^6$, proved
-directly from Theorem~\ref{thm:yb-subquotient}(i) with quotient $\pi=\det$ and
-$Y=\id$.
-\end{enumerate}
+Then: \textup{(i)}~over any field, every local solution among equal-diagonal
+blocks conserves determinants slotwise ($\det u=\det x$, $\det v=\det y$,
+$\det w=\det z$); \textup{(ii)}~\eqref{eq:matrix-local} holds for a unique
+total bijection $R:X^3\to X^3$; and \textup{(iii)}~$R$ satisfies the
+tetrahedron equation on $X^6$ by Theorem~\ref{thm:yb-subquotient}(i) with
+$\pi=\det$, $Y=\id$.
 \end{theorem}
 
 \subsection{Linearization and quantum counterexamples}\label{sec:linearization}
 For finite $X$, $V=KX$ with basis $e_x$, and $A:X\to\GL_2(K)$, set
 $L_{ij}=\sum_x A_{ij}(x)\otimes E_{xx}$ acting on $K^3$ and distinct copies of
-$V$. For a local map $R$ and weights $c:X^3\to K$, define
+$V$. Given a local map $R$ and weights $c:X^3\to K$, define
 $\mathcal R^c e_q=c(q)e_{R(q)}$ and $\mathcal R=\mathcal R^1$.
 \begin{proposition}[Linearization]\label{prop:linearization}
-Suppose $R$ chooses solutions of the local equation.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
+Suppose $R$ chooses local solutions.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
 \item Every $\mathcal R^c$ satisfies
-$L_{12,1}L_{13,2}L_{23,3}\mathcal R^c=\mathcal R^c L_{23,3}L_{13,2}L_{12,1}$.
-If the local outputs are unique, every linear operator satisfying this
-RLL relation has this form.
-\item The operator $\mathcal R$ satisfies the quantum tetrahedron
-equation if and only if $R$ satisfies the functional tetrahedron equation.
-If $R$ fails, every everywhere-nonzero weighting $c$ also fails.
+$L_{12,1}L_{13,2}L_{23,3}\mathcal R^c=\mathcal R^c L_{23,3}L_{13,2}L_{12,1}$;
+under local uniqueness, every linear solution of this RLL relation has this
+form.
+\item $\mathcal R$ satisfies the quantum tetrahedron equation iff $R$ satisfies
+the functional tetrahedron equation; if $R$ fails, every nowhere-zero weighting
+$c$ also fails.
 \end{enumerate}
 \end{proposition}
 \begin{proof}
 The $(p,q)$ coefficient of RLL is
 $r_{p,q}(A_{12}(p_1)A_{13}(p_2)A_{23}(p_3)-A_{23}(q_3)A_{13}(q_2)A_{12}(q_1))=0$,
 forcing $p=R(q)$ under uniqueness and giving~(i). For~(ii), the two quantum
-tetrahedron words send $e_s$ to nonzero multiples of $e_{P_\ell(s)}$ and
-$e_{P_r(s)}$, which cannot agree when $P_\ell(s)\ne P_r(s)$.
+words send $e_s$ to nonzero multiples of $e_{P_\ell(s)}$ and $e_{P_r(s)}$.
 \end{proof}
-This extends the permutation and cocycle-twist
-framework~\cite{Hietarinta1997,Korepanov2014}: applying
-Proposition~\ref{prop:linearization} to Section~\ref{sec:twisted} yields an
-invertible permutation operator on $(\F_4^{12})^{\otimes3}$ (and over any
-extension of $\F_4$) satisfying RLL yet failing the quantum tetrahedron
-equation. Since $L$-entries act diagonally on $V$, their algebra is reducible
-and provides no Schur irreducibility hypothesis.
+Extending~\cite{Hietarinta1997,Korepanov2014}, applying
+Proposition~\ref{prop:linearization} to Section~\ref{sec:twisted} produces an
+invertible RLL permutation operator on $(\F_4^{12})^{\otimes3}$ failing the
+quantum tetrahedron equation (the diagonal $L$-action on $V$ is reducible, so
+Schur irreducibility is absent).
 
 \section{Rational and birational families}\label{sec:algebraic}
 Unless stated otherwise, $\operatorname{char}K=0$ in this section. Each
-rational counterexample below follows one pattern (verified in Lean~4):
-explicit rational local maps off polynomial guards, a rational witness state
-where all eight calls are regular and the endpoints differ, and propagation to
-a nonempty principal open subset of $X^6$ by clearing denominators over an
-infinite field.
+rational failure below follows one pattern (summarized in
+Table~\ref{tab:rational-witnesses}): explicit rational local maps off
+polynomial guards, a regular rational witness state with unequal endpoints, and
+propagation to a nonempty Zariski-open subset of $X^6$ by clearing denominators
+over an infinite field.
 
 \begin{remark}[Affine-linear families]\label{rem:affine}
 The families
 $A_2(a,d)=\left(\begin{smallmatrix}a&a-1\\0&d\end{smallmatrix}\right)$ on
 $\mathbb A^2$ and
 $A_3(a,c,d)=\left(\begin{smallmatrix}a&a-1\\c&d\end{smallmatrix}\right)$ on
-$\mathbb A^3$ already refute \textup{T-GL2-ALG} over $\Q$ and $\C$: each has a
-generically unique rational output among all candidates in $X^3$ (with
-invertible blocks) and unequal tetrahedron endpoints on a nonempty open set.
-Moreover, $A_3$ has no common invariant line over $\overline K$ (it contains
-$\diag(1,2)$, $\left(\begin{smallmatrix}1&0\\1&1\end{smallmatrix}\right)$, and
+$\mathbb A^3$ already refute \textup{T-GL2-ALG} over $\Q$ and $\C$ (and $A_3$
+has no common invariant line over $\overline K$, containing $\diag(1,2)$,
+$\left(\begin{smallmatrix}1&0\\1&1\end{smallmatrix}\right)$, and
 $\left(\begin{smallmatrix}2&1\\0&1\end{smallmatrix}\right)$). Neither is
-birational, because every reversed product satisfies
-$-m_{11}+m_{12}+m_{13}+1=0$.
+birational, as every reversed product obeys $-m_{11}+m_{12}+m_{13}+1=0$.
 \end{remark}
 
 \begin{remark}[Every infinite field]\label{rem:charp}
-The local rational formulas hold over any field; only the witnesses depend on
-characteristic. Rational witnesses reduce modulo every prime avoiding their
-denominators, guards, and discrepant coordinate; for exceptional primes
-($p\in\{2,3,5,7\}$), integer witnesses or $\F_p(t)$-curve witnesses evaluated
-in the infinite field $K$ cover every characteristic (for $A_2$, using
-$\left(\begin{smallmatrix}a&\gamma(1-a)\\0&d\end{smallmatrix}\right)$ with
-$\gamma=t\notin\F_2$ when $\operatorname{char}K=2$, whereas $\gamma=1$ showed
-no discrepancy numerically; computation). Thus \textup{T-GL2-ALG} fails on
+The rational local formulas hold over any field; rational witnesses reduce
+modulo every good prime, while integer or $\F_p(t)$-curve witnesses cover
+exceptional primes $p\in\{2,3,5,7\}$ (for $A_2$ in characteristic~$2$, replacing
+$a-1$ by $t(1-a)$ with $t\notin\F_2$, whereas $t=1$ showed no discrepancy
+numerically; computation). Thus \textup{T-GL2-ALG} fails on
 $\mathbb A^2,\mathbb A^3$ and \textup{T-GL2-BIR} fails on $\mathbb A^3$ over
-every infinite field (with $A_3$ covered for $\operatorname{char}K\ne2,3$).
-Over finite fields generic claims hold vacuously via $X^q-X=0$.
+every infinite field ($A_3$ for $\operatorname{char}K\ne2,3$). Over finite
+fields generic claims hold vacuously via $X^q-X=0$.
 \end{remark}
 
 \subsection{A birational family}\label{sec:birational}
@@ -1219,374 +1046,302 @@ $(b,c,d)$, set
 \end{equation}
 the hyperplane $a=b+c$ of $\Mat_2$.
 \begin{theorem}[Birational failure]\label{thm:birational}
-Over every field $K$ of characteristic zero the family \eqref{eq:birational}
-has, for generic input, exactly one output of \eqref{eq:matrix-local} among
-all candidate outputs in $K^9$, and, for generic output, exactly one input
-among all candidate inputs, with all six blocks invertible. Both maps are
-given by explicit rational formulas and are mutually inverse, so $R$ is
-birational. At a generic state all eight local steps are regular and the two
-tetrahedron paths end at different states.
+Over every field $K$ of characteristic zero,~\eqref{eq:birational} has a
+generically unique output and a generically unique input for~\eqref{eq:matrix-local}
+(among all candidates in $K^9$, with invertible blocks), given by mutually
+inverse explicit rational maps, so $R$ is birational. At a generic state all
+eight calls are regular and $P_\ell\ne P_r$.
 \end{theorem}
 \begin{proof}[Proof sketch]
 The hyperplane $a=b+c$ meets a generic three-factor gauge orbit
-(Theorem~\ref{thm:gauge3}) in a unique point, giving an explicit rational
-forward map off one guard polynomial (verified in Lean~4). Since
-$A(c,b,d)=A(b,c,d)^{\mathsf T}$ and transposition exchanges the two sides
-of~\eqref{eq:matrix-local}, the inverse is $R^{-1}=s\circ R\circ s$, where $s$
-swaps $b$ and $c$. At an explicit regular rational witness state (verified in
-Lean~4), the two tetrahedron endpoints in slot~$0$ differ by the nontrivial
-scalar factor $\tfrac13$, and clearing denominators propagates the discrepancy
-to a nonempty Zariski-open locus.
+(Theorem~\ref{thm:gauge3}) uniquely, giving a rational forward map; since
+$A(c,b,d)=A(b,c,d)^{\mathsf T}$ and transposition swaps the two sides
+of~\eqref{eq:matrix-local}, $R^{-1}=s\circ R\circ s$ where $s$ swaps $b,c$.
+Endpoint failure follows from the regular rational witness in
+Table~\ref{tab:rational-witnesses}.
 \end{proof}
-Because $a=b+c$ is a cone, $A$ is rigid on neither side and $\mathcal P$ has
-two-dimensional fibres ($18-16$); local gauge fixing does not give global gauge
-fixing. More generally, every hyperplane $a=\beta b+\gamma c$ ($\beta\gamma\ne0$)
-is birational (with inverse swapping $\beta,\gamma$) and fails the tetrahedron
-equation generically over every characteristic-zero field (verified in Lean~4
-via parametric witnesses covering the degeneration loci of the guard
-polynomials). By contrast, the affine hyperplane $a=b+c+1$
-has local degree two in both directions (computation).
+Being a cone, $A$ is rigid on neither side and $\mathcal P$ has $2$-dimensional
+fibres ($18-16$). Every hyperplane $a=\beta b+\gamma c$ ($\beta\gamma\ne0$) is
+likewise birational (inverse swaps $\beta,\gamma$) and fails generically in
+characteristic zero, whereas $a=b+c+1$ has local degree two in both directions
+(computation).
 
 \subsection{Birational failure on surfaces}
-Both triple products of Borel blocks $B_2$ lie in the six-dimensional group
-$B_3$, matching $\dim X^3=6$ for a surface $X$.
+Both triple products of $B_2$ lie in the $6$-dimensional group $B_3$, matching
+$\dim X^3=6$ for a surface $X$.
 \begin{theorem}[Birational failure on a Borel surface]\label{thm:birational-surface}
-Over every field $K$ of characteristic zero the family
-\[
- A(t,d)=\begin{pmatrix}1+t+td&td\\0&d\end{pmatrix}\qquad\text{on }\mathbb A^2,
-\]
-which parametrizes the surface $ad=bd+b+d$ in $B_2$, has for generic input
-exactly one output and for generic output exactly one input, among all
-candidates and with all blocks invertible. Its tetrahedron paths differ at a
-generic state.
+Over every field $K$ of characteristic zero, the family
+$A(t,d)=\left(\begin{smallmatrix}1+t+td&td\\0&d\end{smallmatrix}\right)$ on
+$\mathbb A^2$ (parametrizing $ad=bd+b+d$ in $B_2$) has generically unique
+outputs and inputs with invertible blocks, yet $P_\ell\ne P_r$ generically.
 \end{theorem}
-\begin{proof}[Proof sketch]
-The six upper-triangular entry equations solve rationally in both directions
-off a guard polynomial (verified in Lean~4). At an explicit regular rational
-witness state (verified in Lean~4), the two tetrahedron paths end at distinct
-diagonal entries in slot~$1$ (rescaled by a factor of~$4$), propagating failure
-to a nonempty Zariski-open subset of $(\mathbb A^2)^6$.
-\end{proof}
 This surface is closed under matrix inversion; by Remark~\ref{rem:recovery}(c)
-its local map rescales rather than preserves diagonals. Failure also persists
-outside conjugates of $B_2$:
+its local map rescales diagonals. Failure persists outside conjugates of $B_2$:
 \begin{theorem}[Birational failure on a Borel translate]\label{thm:translate}
-Let $K$ be an infinite field with $2\ne0$. The linear family
-\[
- A(p,q)=\begin{pmatrix}p&p-q\\q&0\end{pmatrix}=\begin{pmatrix}p-q&p\\0&q\end{pmatrix}J,
- \qquad J=\begin{pmatrix}0&1\\1&0\end{pmatrix},
-\]
-on $\mathbb A^2$ lies in no conjugate of $B_2$. It has a unique output for
-generic input and a unique input for generic output, with all blocks
-invertible, and its tetrahedron paths differ at a generic state.
+Over any infinite field $K$ with $2\ne0$, the family
+$A(p,q)=\left(\begin{smallmatrix}p&p-q\\q&0\end{smallmatrix}\right)
+=\left(\begin{smallmatrix}p-q&p\\0&q\end{smallmatrix}\right)J$ on $\mathbb A^2$
+lies in no conjugate of $B_2$, has generically unique outputs and inputs with
+invertible blocks, and satisfies $P_\ell\ne P_r$ generically.
 \end{theorem}
-Here both triple products lie in the coset $B_3w_0$ (cf.\
-Lemma~\ref{lem:braid}). Witnesses over $\Q$, $\mathbb Z$, $\F_3(t)$, and (for
-characteristic~$2$, where $(1,1)$ becomes a common eigenvector but the
-birational failure persists) $\F_2[t]$ show that \textup{T-GL2-BIR} fails on
-$\mathbb A^2$ over every infinite field. Notice that both failing surfaces lie
-in coordinate hyperplanes ($\{c=0\}$ and $\{d=0\}$); Section~\ref{sec:rigidity}
-shows this is forced.
+Here triple products lie in $B_3w_0$ (cf.\ Lemma~\ref{lem:braid}). Witnesses
+over $\Q,\mathbb Z,\F_3(t),\F_2[t]$ show that \textup{T-GL2-BIR} fails on
+$\mathbb A^2$ over every infinite field (in characteristic~$2$, $(1,1)$ is a
+common eigenvector but birational failure persists). Both failing surfaces lie
+in coordinate hyperplanes ($\{c=0\},\{d=0\}$), which Section~\ref{sec:rigidity}
+shows is forced.
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.21\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}>{\raggedright\arraybackslash}p{.23\textwidth}>{\raggedright\arraybackslash}p{.32\textwidth}@{}}
+\toprule
+Family & Domain / char & Local map & Witness / obstruction\\
+\midrule
+$A_2=\left(\begin{smallmatrix}a&a-1\\0&d\end{smallmatrix}\right)$ & $\mathbb A^2$, infinite & One-sided rational (Rem.~\ref{rem:affine}) & Explicit guard-free witness; $t(1-a)$ in char~$2$\\[2pt]
+$A_3=\left(\begin{smallmatrix}a&a-1\\c&d\end{smallmatrix}\right)$ & $\mathbb A^3$, $\operatorname{char}\ne2,3$ & One-sided; no invariant line & Non-dominant ($-m_{11}+m_{12}+m_{13}+1=0$)\\[2pt]
+$a=\beta b+\gamma c$ ($\beta\gamma\ne0$) & $\mathbb A^3$, $\operatorname{char}=0$ & Birational; $R^{-1}=sRs$ ($\beta=\gamma$) & Cone; slot~$0$ rescales by $\tfrac13$ at witness (Thm.~\ref{thm:birational})\\[2pt]
+$A(t,d)=\left(\begin{smallmatrix}1+t+td&td\\0&d\end{smallmatrix}\right)$ & $\mathbb A^2\subset B_2$, $\operatorname{char}=0$ & Birational; closed under $(\cdot)^{-1}$ & Slot~$1$ diagonal rescales by $4$ at witness (Thm.~\ref{thm:birational-surface})\\[2pt]
+$A(p,q)=\left(\begin{smallmatrix}p&p-q\\q&0\end{smallmatrix}\right)$ & $\mathbb A^2$, $2\ne0$ & Birational in $B_3w_0$; $\not\subset gB_2g^{-1}$ & $\Q,\mathbb Z,\F_3(t),\F_2[t]$ witnesses cover all infinite $K$ (Thm.~\ref{thm:translate})\\
+\bottomrule
+\end{tabular}
+\caption{Summary of rational and birational counterexample families in Section~\ref{sec:algebraic}.}
+\label{tab:rational-witnesses}
+\end{table}
 
 \subsection{Birational curves}\label{sec:curves}
 By star recovery (Remark~\ref{rem:recovery}(b)), every curve
 $\left(\begin{smallmatrix}a(t)&b(t)\\t&d(t)\end{smallmatrix}\right)$ with a
 nowhere-zero diagonal entry, every two-sidedly unique line $M_0+\tau M_1$, and
-Sergeev's birational one-parameter cases~\cite{Sergeev1998} are tetrahedron
-maps; in generic form, star recovery reduces the identity to dominance of the
-four step maps, covering every polynomial curve over an infinite field with
-$a,d\not\equiv0$ and one off-diagonal entry of degree~$1$. Over an
-algebraically closed field of characteristic zero, Chevalley's theorem and the
-Nullstellensatz imply that a generically unique solution of a polynomial system
-over $K[y]$ is rational in $y$, forcing $\deg b\le1$, $\deg c\le1$, and not
-both $a,d\equiv0$ (unlike over $\mathbb R$, where
-$\left(\begin{smallmatrix}1&0\\t^3&1\end{smallmatrix}\right)$ has
-$v=\sqrt[3]{y^3+x^3z^3}$ and is conjugate via $t\mapsto t^3$ to a linear
-tetrahedron map).
+Sergeev's one-parameter cases~\cite{Sergeev1998} are tetrahedron maps (and
+generically, any polynomial curve over an infinite field with $a,d\not\equiv0$
+and one linear off-diagonal entry). Over an algebraically closed field of
+characteristic zero, generic uniqueness forces $\deg b,\deg c\le1$ and not both
+$a,d\equiv0$ (contrast $\left(\begin{smallmatrix}1&0\\t^3&1\end{smallmatrix}\right)$
+over $\mathbb R$, conjugate via $t\mapsto t^3$ to a linear map):
 \begin{theorem}[Birational curves]\label{thm:birational-curves}
 Let $K$ be algebraically closed of characteristic zero and let
-$A:\mathbb A^1\to\Mat_2(K)$ be polynomial with $\det A\not\equiv0$. If the
-local equation~\eqref{eq:matrix-local} has a unique output for generic input
-and a unique input for generic output, then its local map satisfies the
-tetrahedron equation at a generic state.
+$A:\mathbb A^1\to\Mat_2(K)$ be polynomial with $\det A\not\equiv0$. If~\eqref{eq:matrix-local}
+has a unique output for generic input and a unique input for generic output,
+then its local map satisfies the tetrahedron equation generically.
 \end{theorem}
 \begin{proof}
 Write $A(t)=\left(\begin{smallmatrix}a(t)&b(t)\\c(t)&d(t)\end{smallmatrix}\right)$
-with $a,b,c,d\in K[t]$ and $\det A=ad-bc\ne0$. Let $U=\{H\ne0\}\subset\mathbb A^3_K$
-and $U'=\{H'\ne0\}\subset\mathbb A^3_K$ ($H,H'\in K[x,y,z]\setminus\{0\}$) be
-nonempty open sets on which~\eqref{eq:matrix-local} has a unique output $R(q)$
-and a unique input $R'(q')$, respectively.
+with $a,b,c,d\in K[t]$, $\det A\ne0$, and let $U=\{H\ne0\}$, $U'=\{H'\ne0\}$ in
+$\mathbb A^3_K$ be nonempty open loci on which~\eqref{eq:matrix-local} has a
+unique output $R(q)$ and unique input $R'(q')$.
 
 \emph{Step~1: Rationality.} Let $F\subset K[q][V]$ ($q=(x,y,z)$, $V=(u,v,w)$)
-be the nine polynomial equations of~\eqref{eq:matrix-local}, and put $I=(F)$.
-Any polynomial $P\in I\cap K[q]$ vanishes throughout $U$, hence $P=0$; thus
-$I\cdot K(q)[V]$ is a proper ideal. Pick a maximal ideal
-$\mathfrak m\supset I\cdot K(q)[V]$; by Zariski's lemma,
-$E=K(q)[V]/\mathfrak m$ is a finite field extension of $K(q)$. To see that
-$[E:K(q)]=1$, consider for each $j\in\{1,2,3\}$ the doubled ideal
+be the nine equations of~\eqref{eq:matrix-local} and $I=(F)$. Any
+$P\in I\cap K[q]$ vanishes on $U$, hence $P=0$; thus $I\cdot K(q)[V]$ is proper
+and sits in a maximal ideal $\mathfrak m$, giving a finite extension
+$E=K(q)[V]/\mathfrak m$ by Zariski's lemma. For each $j\in\{1,2,3\}$, every
+zero of the doubled ideal
 \[
- J_j=\bigl(F(q,V),\,F(q,W),\,(V_j-W_j)T-1\bigr)\subset K[q,V,W,T].
+ J_j=\bigl(F(q,V),\,F(q,W),\,(V_j-W_j)T-1\bigr)\subset K[q,V,W,T]
 \]
-Any zero of $J_j$ with $q\in U$ would produce two solutions of~\eqref{eq:matrix-local}
-differing in coordinate~$j$, contradicting uniqueness on $U$. Hence $H$ vanishes
-on $Z(J_j)$. Because $K$ is algebraically closed, Hilbert's Nullstellensatz
-gives $H^N\in J_j$ for some $N\ge1$, whence $1\in J_j\cdot K(q)[V,W,T]$.
-Therefore any two $K(q)$-embeddings $E\hookrightarrow\overline{K(q)}$ must agree
-on every generator $V_j\bmod\mathfrak m$, hence coincide. In characteristic zero
-$E/K(q)$ is separable, so $[E:K(q)]=1$ and $E=K(q)$, yielding a rational map
-$\widetilde R=(U_1,V_1,W_1)\in K(q)^3$ solving~\eqref{eq:matrix-local}
-identically. Wherever $q\in U$ avoids the poles of $\widetilde R$, uniqueness
-gives $R(q)=\widetilde R(q)$. Symmetrically, $R'$ agrees generically with a
-rational map $\widetilde R'\in K(u,v,w)^3$.
+with $q\in U$ would yield two distinct outputs, so $H$ vanishes on $Z(J_j)$.
+By Hilbert's Nullstellensatz, $H^N\in J_j$ for some $N\ge1$, whence
+$1\in J_j\cdot K(q)[V,W,T]$. Thus any two $K(q)$-embeddings
+$E\hookrightarrow\overline{K(q)}$ agree on every $V_j\bmod\mathfrak m$ and
+coincide; by separability in characteristic zero, $E=K(q)$, giving a rational
+solution $\widetilde R=(U_1,V_1,W_1)\in K(q)^3$ agreeing with $R$ generically
+(and symmetrically $\widetilde R'\in K(u,v,w)^3$ for $R'$).
 
-\emph{Step~2: Not both $a,d\equiv0$.} Suppose $a\equiv d\equiv0$; then
-$b,c\not\equiv0$, and~\eqref{eq:matrix-local} reduces to the three equations
-\[
- b(u)b(w)=b(y),\qquad
- c(v)=c(x)c(z),\qquad
- b(v)c(u)c(w)=b(x)b(z)c(y),
-\]
-which are symmetric in $u$ and $w$. Generic uniqueness forces $u=w$, hence
-$b(U_1(x,y,z))^2=b(y)$ in $K(x,y,z)$. Specializing to generic $(x_0,z_0)$ gives
-$U_0(y):=U_1(x_0,y,z_0)\in K(y)$ satisfying $b(U_0(y))^2=b(y)$. Since $K[y]$ is
-integrally closed in $K(y)$, $P:=b(U_0)$ lies in $K[y]$; if $\deg b\ge1$, then
-$U_0$ is a root of the monic polynomial
-$\operatorname{lc}(b)^{-1}(b(T)-P(y))\in K[y][T]$, forcing $U_0\in K[y]$, and
-comparing degrees yields $2\deg b\cdot\deg U_0=\deg b$, impossible. Thus
-$b\equiv b_0\in K^\times$, so $b_0^2=b_0$ gives $b\equiv1$. Entry $(2,2)$ then
-reads $c(U_0(y))^2=c(y)$, similarly forcing $c\equiv1$. Hence $A$ is constant,
-contradicting generic uniqueness.
+\emph{Step~2: Not both $a,d\equiv0$.} If $a\equiv d\equiv0$, then
+$b,c\not\equiv0$ and~\eqref{eq:matrix-local} reduces to $b(u)b(w)=b(y)$,
+$c(v)=c(x)c(z)$, $b(v)c(u)c(w)=b(x)b(z)c(y)$. Symmetry in $u,w$ forces $u=w$,
+so specializing to generic $(x_0,z_0)$ gives $U_0(y)\in K(y)$ with
+$b(U_0(y))^2=b(y)$. Integral closedness of $K[y]$ yields $P:=b(U_0)\in K[y]$;
+if $\deg b\ge1$, $U_0$ is integral over $K[y]$ via $b(T)-P(y)=0$, forcing
+$U_0\in K[y]$ and the impossible degree balance $2\deg b\cdot\deg U_0=\deg b$.
+Hence $b\equiv1$ (as $b_0^2=b_0\ne0$), and entry $(2,2)$ likewise forces
+$c\equiv1$, contradicting generic uniqueness.
 
 \emph{Step~3: Affine composition lemma and $\deg b,\deg c\le1$.} We claim that
-if $p\in K[t]$ has $m:=\deg p\ge2$ and $W\in K(y)$ satisfies an affine relation
+if $p\in K[t]$ has $m:=\deg p\ge2$ and $W\in K(y)$ satisfies
+$p(W(y))=\alpha\,p(y)+\beta$ ($\alpha\in K^\times$, $\beta\in K$), then
 \[
- p(W(y))=\alpha\,p(y)+\beta \qquad (\alpha\in K^\times,\ \beta\in K),
+ \beta=p(t_0)(1-\alpha),\qquad t_0:=-\frac{p_{m-1}}{m\,p_m}.
 \]
-then the constant term $\beta$ is rigidly determined by $\alpha$ and the
-intrinsic shift of $p$:
-\[
- \beta=p(t_0)(1-\alpha), \qquad\text{where}\quad t_0:=-\frac{p_{m-1}}{m\,p_m}.
-\]
-Indeed, integral closedness of $K[y]$ gives $W\in K[y]$ (as in Step~2), and
-comparing degrees forces $W(y)=\lambda y+\mu$ with $\lambda\in K^\times$.
-Shifting by $t_0$ kills the degree-$(m-1)$ term of
-$\tilde p(s):=p(s+t_0)=p_ms^m+O(s^{m-2})$. Expanding
-$\tilde p(\lambda s+W(t_0)-t_0)=\alpha\tilde p(s)+\beta$ and comparing
-coefficients of $s^{m-1}$ (using $m\ge2$ and $\operatorname{char}K=0$) gives
-$mp_m\lambda^{m-1}(W(t_0)-t_0)=0$, so $W(t_0)=t_0$; evaluating at $y=t_0$ then
-yields $\beta=p(t_0)(1-\alpha)$.
+Indeed, integral closedness forces $W(y)=\lambda y+\mu\in K[y]$
+($\lambda\in K^\times$). Shifting by $t_0$ kills the degree-$(m-1)$ term of
+$\tilde p(s):=p(s+t_0)$; comparing $s^{m-1}$-coefficients in
+$\tilde p(\lambda s+W(t_0)-t_0)=\alpha\tilde p(s)+\beta$ (using $m\ge2$ and
+$\operatorname{char}K=0$) forces $W(t_0)=t_0$, and evaluating at $y=t_0$ gives
+$\beta=p(t_0)(1-\alpha)$.
 
-To bound $\deg c$, expand entries $(3,1)$, $(2,1)$, and $(3,2)$
-of~\eqref{eq:matrix-local}:
+Now expand entries $(3,1)$, $(2,1)$, and $(3,2)$ of~\eqref{eq:matrix-local}:
 \begin{align*}
- \text{entry }(3,1):&\quad c(v)=a(x)d(z)c(y)+c(x)c(z),\\
- \text{entry }(2,1):&\quad a(v)c(u)=a(x)b(z)c(y)+a(z)c(x),\\
- \text{entry }(3,2):&\quad d(v)c(w)=b(x)c(y)d(z)+c(z)d(x).
+ (3,1):&\quad c(v)=a(x)d(z)c(y)+c(x)c(z),\\
+ (2,1):&\quad a(v)c(u)=a(x)b(z)c(y)+a(z)c(x),\\
+ (3,2):&\quad d(v)c(w)=b(x)c(y)d(z)+c(z)d(x).
 \end{align*}
-Suppose for contradiction that $\deg c\ge2$, with shift $t_0$ for $c$. By
-Step~2, at least one of $a,d$ is nonzero, leaving three cases:
-\begin{itemize}[leftmargin=*,itemsep=2pt]
-\item If $a,d\not\equiv0$, specializing $V_1(x,y,z)$ at generic $(x,z)$ with
-$a(x)d(z)\ne0$ and applying the claim to entry $(3,1)$ yields
-$c(x)c(z)=c(t_0)(1-a(x)d(z))$ in $K[x,z]$. Since $c\not\equiv0$, we have
-$c(t_0)\ne0$; evaluating at a root $r\in K$ of $c$ gives $a(r)d(z)=1$ and
-$a(x)d(r)=1$, so $a,d$ and hence $c(x)c(z)$ are constant, contradicting
-$\deg c\ge2$.
-\item If $a\equiv0$ and $d\not\equiv0$ (so $b\not\equiv0$), entry $(3,1)$
-simplifies to $c(v)=c(x)c(z)$. Varying $x$ at generic $(y,z)$ with $c(z)\ne0$
-applies the claim with $\alpha=c(z)$ and $\beta=0$, forcing
-$c(t_0)(1-c(z))=0$ and hence $c(t_0)=0$. Next, varying $y$ at generic $(x,z)$,
-$c(V_1(x,y,z))=c(x)c(z)\in K$ makes $V_1$ algebraic over $K$ and thus constant
-in $y$, say $v_0\in K$, with $d(v_0)\ne0$ generically (as $c(v_0)=c(x)c(z)$ is
-nonconstant). Entry $(3,2)$ then reads $c(W_1(x,y,z))=\alpha c(y)+\beta$ with
-$\alpha=b(x)d(z)/d(v_0)\ne0$ and $\beta=c(z)d(x)/d(v_0)\ne0$, contradicting
-$\beta=c(t_0)(1-\alpha)=0$.
-\item If $d\equiv0$ and $a\not\equiv0$, the symmetric argument using entry
-$(2,1)$, namely $a(v_0)c(u)=a(x)b(z)c(y)+a(z)c(x)$, likewise yields a
+Suppose $\deg c\ge2$ with shift $t_0$. By Step~2, $a$ and $d$ do not both
+vanish:
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+\item If $a,d\not\equiv0$, applying the claim to $(3,1)$ in $y$ at generic
+$(x,z)$ gives $c(x)c(z)=c(t_0)(1-a(x)d(z))$, so $c(t_0)\ne0$; evaluating at a
+root $r$ of $c$ forces $a(r)d(z)=a(x)d(r)=1$, making $a,d,c$ constant,
 contradiction.
+\item If $a\equiv0,d\not\equiv0$ ($b\not\equiv0$), $(3,1)$ reads
+$c(v)=c(x)c(z)$. Varying $x$ applies the claim with $\beta=0$, forcing
+$c(t_0)=0$. Varying $y$ makes $V_1(x,y,z)=v_0\in K$ independent of $y$ (with
+$d(v_0)\ne0$ generically), so $(3,2)$ reads
+$c(W_1)=\alpha c(y)+\beta$ with $\alpha=b(x)d(z)/d(v_0)\ne0$ and
+$\beta=c(z)d(x)/d(v_0)\ne0$, contradicting $\beta=c(t_0)(1-\alpha)=0$.
+\item If $d\equiv0,a\not\equiv0$, the symmetric argument on $(2,1)$ yields the
+same contradiction.
 \end{itemize}
-Hence $\deg c\le1$. Transposing $A\mapsto A^{\mathsf T}$ exchanges $b,c$ and
-swaps the two sides of~\eqref{eq:matrix-local}, so the same argument gives
-$\deg b\le1$.
+Thus $\deg c\le1$, and transposition $A\mapsto A^{\mathsf T}$ gives $\deg b\le1$.
 
-\emph{Step~4: Case analysis.} Direct expansion gives the first column and last
-row of the six-factor product $\mathcal P(s')$:
+\emph{Step~4: Case analysis and star recovery.} Expanding $\mathcal P(s')$
+yields
 \begin{align*}
- \operatorname{col}_1\bigl(\mathcal P(s')\bigr)
+ \operatorname{col}_1(\mathcal P(s'))
   &=\bigl(a(s'_0)a(s'_1)a(s'_3),\;c(s'_0)a(s'_1)a(s'_3),\;c(s'_1)a(s'_3),\;c(s'_3)\bigr)^{\mathsf T},\\
- \operatorname{row}_4\bigl(\mathcal P(s')\bigr)
+ \operatorname{row}_4(\mathcal P(s'))
   &=\bigl(c(s'_3),\;d(s'_3)c(s'_4),\;d(s'_3)d(s'_4)c(s'_5),\;d(s'_3)d(s'_4)d(s'_5)\bigr).
 \end{align*}
-We now treat the remaining degree cases for $(b,c)$.
+In \emph{Case~A} ($\deg c=1$, so $c:K\to K$ is bijective) with $a,d\not\equiv0$,
+entries $(3,1),(2,1),(3,2)$ solve for $(u,v,w)$ as a rational map $R_{\mathrm{ex}}$
+off the output-only denominator $a(v)d(v)=0$. For generic $q'\in U'$ avoiding
+$a(v)d(v)=0$ and poles of $\widetilde R'$, $R_{\mathrm{ex}}(\widetilde R'(q'))=q'$;
+hence $\widetilde R=R_{\mathrm{ex}}$, $\widetilde R\circ\widetilde R'=\id$
+generically, and every step map $R_{ijk}$ is dominant. For generic
+$s\in\mathbb A^6$, $\mathcal P(P_\ell(s))=\mathcal P(P_r(s))$
+(Lemma~\ref{lem:product}) allows $\operatorname{col}_1(\mathcal P(s'))$ to
+recover $c(s'_3),c(s'_1),c(s'_0)$ and hence slots $0,1,3$;
+Proposition~\ref{prop:star} then gives $P_\ell(s)=P_r(s)$.
 
-\emph{Case~A ($\deg c=1$, so $c:K\to K$ is bijective).}
-If $a,d\not\equiv0$, the displayed entry equations $(3,1)$, $(2,1)$, and $(3,2)$
-determine $(u,v,w)$ as an explicit rational map $R_{\mathrm{ex}}$ off the
-output-only denominator $a(v)d(v)=0$. For every $q'=(u,v,w)\in U'$ avoiding
-$a(v)d(v)=0$ and the poles of $\widetilde R'$, $q=\widetilde R'(q')$
-solves~\eqref{eq:matrix-local}, so $R_{\mathrm{ex}}(\widetilde R'(q'))=q'$.
-Thus $a(v)d(v)\not\equiv0$ on $\mathbb A^3$, $\widetilde R=R_{\mathrm{ex}}$, and
-$\widetilde R\circ\widetilde R'=\id$ generically; hence $R$ and all four step
-maps $R_{ijk}$ on $\mathbb A^6$ are dominant. For a generic state
-$s\in\mathbb A^6$, all eight calls lie in $U$ and both endpoints have invertible
-blocks with $a\ne0$. By Lemma~\ref{lem:product}, $\mathcal P(P_\ell(s))=\mathcal P(P_r(s))$;
-comparing $\operatorname{col}_1(\mathcal P(s'))$ successively recovers
-$c(s'_3)$, $c(s'_1)$, $c(s'_0)$ and hence slots $0,1,3$, after which
-Proposition~\ref{prop:star} yields $P_\ell(s)=P_r(s)$.
-
-If $a\equiv0$ and $d\not\equiv0$ (so $b\not\equiv0$), entries $(3,1)$, $(3,2)$,
-and $(2,2)$ read
-\[
- c(v)=c(x)c(z),\qquad
- d(v)c(w)=b(x)c(y)d(z)+c(z)d(x),\qquad
- b(v)c(u)c(w)=b(x)b(z)c(y),
-\]
-solving off the output-only denominator $b(v)d(v)c(w)=0$. Again
-$\widetilde R\circ\widetilde R'=\id$ generically gives dominant step maps,
-$\operatorname{row}_4(\mathcal P(s'))$ recovers slots $3,4,5$, and cancelling
-slots $3,4,5$ on the right identifies $(0,1,2)$ via the final $R_{012}$ step of
-$P_r$. The case $d\equiv0,a\not\equiv0$ is symmetric via entries
-$(3,1),(2,1),(2,2)$ (denominator $a(v)b(v)c(u)$), $\operatorname{col}_1(\mathcal P(s'))$,
-and Proposition~\ref{prop:star}.
-
-\emph{Case~B ($\deg c=0,\ \deg b=1$).} Applying Case~A to $A^{\mathsf T}$
-shows that $R'$ has dominant step maps, is birational with inverse $R$, and
-satisfies $P_\ell(R')=P_r(R')$ generically; since $P_\ell(R')$ and $P_r(R')$
-are the generic inverses of $P_r(R)$ and $P_\ell(R)$, we obtain
-$P_\ell(R)=P_r(R)$ generically.
-
-\emph{Case~C ($b\equiv b_0,\ c\equiv c_0$ constant).} Entries $(3,1)$ and $(1,3)$
-read $c_0=c_0a(x)d(z)+c_0^2$ and $b_0=b_0a(u)d(w)+b_0^2$ generically. If
-$b_0=c_0=0$, every block is diagonal, so every triple solves its own local
-equation and $R=\id$ generically, giving $P_\ell=P_r$. If $a,d\not\equiv0$ and
-$(b_0,c_0)\ne(0,0)$, then $a(x)d(z)$ is constant, forcing $a,d$ and hence $A$
-to be constant, contradicting generic uniqueness. If $a\equiv0$ and
-$d\not\equiv0$, then $\det A=-b_0c_0\ne0$ forces $b_0,c_0\ne0$, whence
-$c_0=c_0^2$ and $b_0=b_0^2$ give $b_0=c_0=1$, so
-$A(t)=\left(\begin{smallmatrix}0&1\\1&d(t)\end{smallmatrix}\right)$. Entries
-$(3,2)$, $(3,3)$, and $(2,3)$ then simplify to
-\[
- d(v)=d(x)+d(z),\qquad
- d(v)d(w)=d(y)d(z),\qquad
- d(u)+d(w)=d(y).
-\]
-Here $\deg d=0$ makes $A$ constant, while $\deg d\ge2$ is ruled out by the
-affine composition claim in Step~3 applied to $d(V_1(x,y,z))=d(x)+d(z)$
-($\alpha=1$, $\beta=d(z)\ne0$). Thus $\deg d=1$, so $d$ is bijective and the
-displayed formulas define an explicit birational involution off
-$d(x)+d(z)=0$; $\operatorname{row}_4(\mathcal P(s'))$ becomes
-$(1,\,d(s'_3),\,d(s'_3)d(s'_4),\,d(s'_3)d(s'_4)d(s'_5))$, recovering slots
-$3,4,5$ generically and hence $(0,1,2)$ via the final $R_{012}$ step of $P_r$.
-The case $d\equiv0,a\not\equiv0$ is symmetric: $b_0=c_0=1$, $\deg a=1$, entries
-$(2,1),(1,1),(1,2)$ give an explicit birational involution, and
-$\operatorname{col}_1(\mathcal P(s'))$ plus Proposition~\ref{prop:star} give
-$P_\ell(s)=P_r(s)$.
+In \emph{Case~C} ($b\equiv b_0,c\equiv c_0$ constant), entries $(3,1)$ and
+$(1,3)$ read $c_0=c_0a(x)d(z)+c_0^2$ and $b_0=b_0a(u)d(w)+b_0^2$. If
+$b_0=c_0=0$, diagonal blocks give $R=\id$ generically; if $a,d\not\equiv0$ and
+$(b_0,c_0)\ne(0,0)$, then $a(x)d(z)$ and hence $A$ are constant, impossible.
+If $a\equiv0,d\not\equiv0$, then $\det A=-b_0c_0\ne0$ forces $b_0=c_0=1$ and
+entries $(3,2),(3,3),(2,3)$ reduce to
+$d(v)=d(x)+d(z)$, $d(v)d(w)=d(y)d(z)$, $d(u)+d(w)=d(y)$; Step~3 applied to
+$d(V_1)=d(x)+d(z)$ ($\alpha=1,\beta=d(z)\ne0$) forces $\deg d=1$, giving a
+birational involution off $d(x)+d(z)=0$, and
+$\operatorname{row}_4(\mathcal P(s'))=(1,d(s'_3),d(s'_3)d(s'_4),d(s'_3)d(s'_4)d(s'_5))$
+recovers slots $3,4,5$ (and then $(0,1,2)$ via the final $R_{012}$ step of
+$P_r$). All remaining subcases---including \emph{Case~B} ($\deg c=0,\deg b=1$,
+reduced to Case~A via $A^{\mathsf T}$, whose paths $P_\ell(R'),P_r(R')$ invert
+$P_r(R),P_\ell(R)$)---follow identically using the data in
+Table~\ref{tab:curve-cases}.
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.22\textwidth}>{\raggedright\arraybackslash}p{.31\textwidth}>{\raggedright\arraybackslash}p{.16\textwidth}>{\raggedright\arraybackslash}p{.23\textwidth}@{}}
+\toprule
+Subcase & Elimination entries & Output denom. & Star recovery\\
+\midrule
+Case~A, $a,d\not\equiv0$ & $(3,1),(2,1),(3,2)$ & $a(v)d(v)$ & $\operatorname{col}_1$, slots $0,1,3$ (Prop.~\ref{prop:star})\\[1pt]
+Case~A, $a\equiv0,d\not\equiv0$ & $(3,1),(3,2),(2,2)$ & $b(v)d(v)c(w)$ & $\operatorname{row}_4$, slots $3,4,5$ + $R_{012}$\\[1pt]
+Case~A, $d\equiv0,a\not\equiv0$ & $(3,1),(2,1),(2,2)$ & $a(v)b(v)c(u)$ & $\operatorname{col}_1$, slots $0,1,3$ (Prop.~\ref{prop:star})\\[1pt]
+Case~B ($\deg c=0,\deg b=1$) & Apply Case~A to $A^{\mathsf T}$ & inverted $P_\ell,P_r$ & duality $P_\ell(R')=P_r(R')$\\[1pt]
+Case~C, $a\equiv0,d\not\equiv0$ & $b_0=c_0=1$, $\deg d=1$; $(3,2),(3,3),(2,3)$ & $d(x)+d(z)$ & $\operatorname{row}_4$, slots $3,4,5$ + $R_{012}$\\[1pt]
+Case~C, $d\equiv0,a\not\equiv0$ & $b_0=c_0=1$, $\deg a=1$; $(2,1),(1,1),(1,2)$ & $a(x)+a(z)$ & $\operatorname{col}_1$, slots $0,1,3$ (Prop.~\ref{prop:star})\\
+\bottomrule
+\end{tabular}
+\caption{Rational elimination and star recovery in Step~4 of Theorem~\ref{thm:birational-curves}.}
+\label{tab:curve-cases}
+\end{table}
 \end{proof}
-In positive characteristic, purely inseparable Frobenius powers bypass the
-degree-$1$ bound, yet the tetrahedron equation still holds:
+In positive characteristic, Frobenius powers bypass $\deg\le1$ while preserving
+the tetrahedron equation:
 \begin{theorem}[Birational curves in positive characteristic]\label{thm:birational-curves-charp}
-Let $K$ be an algebraically closed field of prime characteristic $p>0$, and let
-$A:\mathbb A^1\to\Mat_2(K)$ be polynomial with $\det A\not\equiv0$. If the
-local equation~\eqref{eq:matrix-local} has a unique output for generic input
-and a unique input for generic output, then every non-constant off-diagonal
-entry is Frobenius-linear of the form $\alpha t^{p^e}+\beta$ ($\alpha\ne0$),
-and the local map satisfies the tetrahedron equation at a generic state.
+Let $K$ be algebraically closed of prime characteristic $p>0$, and let
+$A:\mathbb A^1\to\Mat_2(K)$ be polynomial with $\det A\not\equiv0$. If~\eqref{eq:matrix-local}
+is generically bijective, then every non-constant off-diagonal entry has the
+Frobenius-linear form $\alpha t^{p^e}+\beta$ ($\alpha\ne0$), and $R$ satisfies
+the tetrahedron equation generically.
 \end{theorem}
-This bound is sharp:
-$\left(\begin{smallmatrix}1&0\\t^p&1\end{smallmatrix}\right)$ is a birational
-tetrahedron map with $\deg c=p$. Over non-closed characteristic-zero fields,
-$\left(\begin{smallmatrix}1&0\\t^3&1\end{smallmatrix}\right)$ is a birational
-tetrahedron map over $\mathbb R$, fails generic uniqueness over $\C$, and fails
-generic solvability over $\Q$.
+This is sharp on $\left(\begin{smallmatrix}1&0\\t^p&1\end{smallmatrix}\right)$
+($\deg c=p$); over non-closed characteristic-zero fields,
+$\left(\begin{smallmatrix}1&0\\t^3&1\end{smallmatrix}\right)$ is birational
+over $\mathbb R$, non-unique over $\C$, and generically unsolvable over $\Q$.
 
 \section{Rigidity and the birational question}\label{sec:rigidity}
 One-sided rigidity suffices for the tetrahedron equation
-(Theorem~\ref{thm:rigid}), and computations suggested it might also be
-necessary for birational families: every birational tetrahedron family tested
-was rigid on both sides, while the birational failures of
-Section~\ref{sec:algebraic} are rigid on neither (computation).
+(Theorem~\ref{thm:rigid}), while every birational failure in
+Section~\ref{sec:algebraic} is rigid on neither side (computation), motivating:
 \begin{question}[Necessity of one-sided rigidity]\label{q:srigid}
 Let $K$ be algebraically closed of characteristic zero, $X$ an irreducible
-variety and $A:X\dashrightarrow\GL_2$ a family whose local map $R$ is
+variety, and $A:X\dashrightarrow\GL_2$ a family whose local map $R$ is
 birational. Does $R$ satisfy the tetrahedron equation generically if and only
 if $A$ is generically one-sidedly rigid?
 \end{question}
 We answer Question~\ref{q:srigid} positively for curves and off-hyperplane
-surfaces, negatively for hyperplane surfaces, and vacuously in dimension three.
+surfaces, negatively inside coordinate hyperplanes, and vacuously in dimension
+three.
 
 \subsection{Curves, irreducibility, and torus orbits}
 \begin{theorem}[Birational curves are rigid]\label{thm:srigid-curves}
 Let $K$ be algebraically closed of characteristic zero. Every polynomial family
-on $\mathbb A^1$ with $\det A\not\equiv0$ and a birational local map is generically
-right-rigid or generically left-rigid. With
-Theorem~\ref{thm:birational-curves}, Question~\ref{q:srigid} has a positive
-answer on $\mathbb A^1$, in both directions.
+on $\mathbb A^1$ with $\det A\not\equiv0$ and a birational local map is
+generically right- or left-rigid. Combined with
+Theorem~\ref{thm:birational-curves}, Question~\ref{q:srigid} holds on
+$\mathbb A^1$ in both directions.
 \end{theorem}
-Diagonal curves are the only curves with a nontrivial global stabilizer and
-are never birational (local degree $pq(p+q)\ge2$; computation).
-
-Irreducibility is essential in Question~\ref{q:srigid}: for $2,3\ne0$, the
-two-component surface $X=\{(d-1)(d-2)=0,\ \det A=d+1\}\subset\GL_2$ has a
-component-preserving birational tetrahedron map (conjugate on each component
-to the rigid surface $\left(\begin{smallmatrix}1+bc&b\\c&1\end{smallmatrix}\right)$),
-yet is rigid on neither side (right relation sets $\{1,(\tfrac34,2)\}$ and
-$\{1,(\tfrac43,\tfrac12)\}$). Irreducible two-dimensional left-right diagonal
-subtorus orbits are likewise non-rigid, but never birational: the forward and
-reverse torus character determinants are never both $\pm1$, giving a nontrivial
-root-of-unity fibre point.
+Diagonal curves have nontrivial global stabilizer and local degree
+$pq(p+q)\ge2$ (never birational; computation). Irreducibility is essential in
+Question~\ref{q:srigid}: for $2,3\ne0$, the two-component surface
+$X=\{(d-1)(d-2)=0,\ \det A=d+1\}\subset\GL_2$ has a component-preserving
+birational tetrahedron map (conjugate on each component to
+$\left(\begin{smallmatrix}1+bc&b\\c&1\end{smallmatrix}\right)$), yet is rigid on
+neither side (right relation sets $\{1,(\tfrac34,2)\}$ and
+$\{1,(\tfrac43,\tfrac12)\}$). Irreducible $2$-dimensional left-right diagonal
+subtorus orbits are likewise non-rigid but never birational, as their forward
+and reverse torus character determinants are never both $\pm1$.
 
 \subsection{Surfaces outside the coordinate hyperplanes}
-Let $X\subset\GL_2$ be an irreducible surface and let $A$ be the inclusion. The
-\emph{column-direction map} is
+For an irreducible surface $X\subset\GL_2$ ($A=\id$), define the
+\emph{column-direction map}
 \[
  \gamma=(\eta,\sigma):X\dashrightarrow\mathbb A^2,\qquad
  \eta=c/a,\quad \sigma=b/d .
 \]
-Its fibre through a generic $M$ is $X\cap M\cdot\{\diag(\alpha,\beta)\}$, so
-$\gamma$ is generically injective if and only if $X$ is generically
-right-rigid.
-For a local solution with reversed product $M=(m_{ij})$, the first output block
-has columns proportional to $(m_{11},m_{21})$ and to
-$(m_{12}m_{33}-m_{13}m_{32},\,m_{22}m_{33}-m_{23}m_{32})$. This gives the
-transport law $\gamma(u)=g_{y,z}(\gamma(x))$ with $g_{y,z}\in\mathrm{Aff}(1)^2$:
+Its generic fibre is $X\cap M\cdot\{\diag(\alpha,\beta)\}$, so $\gamma$ is
+generically injective iff $X$ is generically right-rigid. In a local solution
+with reversed product $M=(m_{ij})$, the columns of $u$ are proportional to
+$(m_{11},m_{21})$ and $(m_{12}m_{33}-m_{13}m_{32},\,m_{22}m_{33}-m_{23}m_{32})$,
+giving $\gamma(u)=g_{y,z}(\gamma(x))$ with $g_{y,z}\in\mathrm{Aff}(1)^2$:
 \[
  \eta\mapsto\frac{a_z}{a_y}\,\eta+\frac{b_zc_y}{a_y},\qquad
  \sigma\mapsto\frac{d_z\Delta_y}{d_y\Delta_z}\,\sigma-\frac{b_yc_z}{d_y\Delta_z},
+ \qquad(\Delta=\det).
 \]
-where $\Delta=\det$. For $y=z$ it is the translation by
-$t(y)=bc\,(1/a,\,-1/(d\Delta))$ evaluated at $y$.
+At $y=z$ this is translation by $t(y)=bc\,(1/a,\,-1/(d\Delta))$.
 \begin{theorem}[Column-direction theorem; paper proof]\label{thm:coldir}
-Let $K$ be algebraically closed of characteristic zero and let $X\subset\GL_2$ be
-an irreducible surface contained in none of the hyperplanes $\{a=0\}$,
-$\{b=0\}$, $\{c=0\}$, $\{d=0\}$, with $A$ the inclusion.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+Let $K$ be algebraically closed of characteristic zero and let $X\subset\GL_2$
+be an irreducible surface contained in none of $\{a=0\},\{b=0\},\{c=0\},\{d=0\}$,
+with $A=\id$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
 \item If generic inputs have at least one output, $\gamma$ is dominant.
-\item If generic inputs have exactly one output, $\gamma$ is birational onto
+\item If generic inputs have a unique output, $\gamma$ is birational onto
 $\mathbb A^2$; equivalently, $X$ is generically right-rigid.
-\item If generic outputs have exactly one input, $X$ is generically left-rigid.
+\item If generic outputs have a unique input, $X$ is generically left-rigid.
 \end{enumerate}
 \end{theorem}
 \begin{proof}
-First, $\gamma(u)$ is defined: by the cleared transport identities, for inputs
-with $a_xa_yd_xd_y\ne0$, $a_u=0$ forces $c_u=0$ and $d_u=0$ forces $b_u=0$, and
-either would make $u$ singular. The map $(y,z)\mapsto g_{y,z}$ is a morphism into $\mathrm{Aff}(\mathbb A^2)$ on
-the dense open set $U=\{a_yd_ya_zd_z\ne0\}\subset X\times X$, which contains the
-diagonal points $(y,y)$ with $a_yd_y\ne0$.
+First, $\gamma(u)$ is defined: by the cleared transport identities, for
+$a_xa_yd_xd_y\ne0$, $a_u=0$ forces $c_u=0$ and $d_u=0$ forces $b_u=0$, both
+impossible since $u\in\GL_2$. Thus $(y,z)\mapsto g_{y,z}$ is a morphism into
+$\mathrm{Aff}(\mathbb A^2)$ on the dense open set
+$U=\{a_yd_ya_zd_z\ne0\}\subset X\times X$, which contains the diagonal points
+$(y,y)$ with $a_yd_y\ne0$.
 
-For (ii), exactly one component of the incidence variety of the local equation
-dominates $X^3$, and its projection is generically injective, hence of degree
-one in characteristic zero; so the output $u$ is a rational function of the
-input. For generic fixed $(y,z)$ the map $f_{y,z}:x\mapsto u$ is a rational
-self-map of $X$ with $\gamma\circ f_{y,z}=g_{y,z}\circ\gamma$. If $\gamma$ has
-degree $\delta$, then $\deg f_{y,z}\cdot\delta=\delta$, so $f_{y,z}$ is
-birational and $f_{y,z}^*$ is an automorphism of $K(X)$ extending $g_{y,z}^*$.
-Let $\pi:X^\nu\to\mathbb A^2$ be the normalization of $\mathbb A^2$ in $K(X)$
-and $B\subset\mathbb A^2$ the image of the non-étale locus of $\pi$, a proper
-closed subset in characteristic zero. (Since $X^\nu$ is normal of dimension
-two, it is Cohen--Macaulay and hence flat over $\mathbb A^2$, so $B$ is also
-the image of the ramification locus.) Every $g_{y,z}$ that lifts preserves $K[\eta,\sigma]$, so it induces an
-automorphism $\tilde f_{y,z}$ of $X^\nu$ fitting into the equivariant finite
-flat cover diagram
+For~(ii), one component of the local incidence variety dominates $X^3$ with
+generically injective projection, hence degree~$1$ in characteristic zero, so
+$u$ is rational in $(x,y,z)$. For generic $(y,z)$, $f_{y,z}:x\mapsto u$ is a
+rational self-map of $X$ with $\gamma\circ f_{y,z}=g_{y,z}\circ\gamma$; hence
+$\deg f_{y,z}=1$, so $f_{y,z}^*$ is an automorphism of $K(X)$ extending
+$g_{y,z}^*$. Let $\pi:X^\nu\to\mathbb A^2$ be the normalization of
+$\mathbb A^2$ in $K(X)$ and $B\subset\mathbb A^2$ the image of the non-étale
+locus of $\pi$, a proper closed subset in characteristic zero (since $X^\nu$ is
+normal of dimension~$2$, it is Cohen--Macaulay and flat over $\mathbb A^2$).
+Every lifting $g_{y,z}$ preserves $K[\eta,\sigma]$ and induces an automorphism
+$\tilde f_{y,z}$ of $X^\nu$ fitting into the equivariant finite flat cover
+diagram
 \[
 \begin{tikzcd}[column sep=3.4em, row sep=2.2em]
 X^\nu \arrow[r, "\tilde f_{y,z}", "\sim"'] \arrow[d, "\pi"']
@@ -1597,176 +1352,125 @@ B \arrow[u, hook] \arrow[r, "\sim"]
 & B \arrow[u, hook]
 \end{tikzcd}
 \]
-and hence preserves the branch locus $B\subset\mathbb A^2$. The stabilizer of
-$B$ is a closed subgroup of $\mathrm{Aff}(\mathbb A^2)$.
-Its preimage under $(y,z)\mapsto g_{y,z}$ is closed in $U$ and contains the
-dense set of pairs where a lift exists, so it is all of $U$: the stabilizer
-contains every $g_{y,z}$ with $(y,z)\in U$, including the diagonal ones, where
-no lift was constructed directly. In particular it contains the translations
-$t(y)$, which are nonzero for generic $y$ since $bc\not\equiv0$.
+and hence preserves $B$. The stabilizer of $B$ in $\mathrm{Aff}(\mathbb A^2)$
+is closed, so its preimage in $U$ (containing the dense lifting locus) is all
+of $U$, including the diagonal translations $t(y)$ (nonzero for generic $y$ as
+$bc\not\equiv0$).
 
 Closed subgroups of $\mathbb G_a^2$ in characteristic zero are linear subspaces
-$L$. If $L=K^2$, then $B$ is translation-invariant and proper, so $B=\emptyset$.
-If $L$ is a line of slope $\lambda$, then $B$ is a finite union of lines of
-slope $\lambda$; if $B$ is nonempty, every $g_{y,z}$ must preserve this slope,
-which forces $X=\{a=r_0d,\ \Delta=\Delta_0\}$ (the Bazhanov--Sergeev surface
-$S_{\ell,m}$ of Section~\ref{sec:bs}). On that surface, choosing pairs $(y,z)$
-with $d_z=d_y$ (hence $a_z=a_y$ and $b_zc_z=b_yc_y=r_0d_y^2-\Delta_0$) makes
-both multipliers of $g_{y,z}$ equal to~$1$ and yields the pure translations
-$(\mu u_0,\mu^{-1}v_0)$ with $u_0=b_yc_y/a_y\ne0$,
-$v_0=-b_yc_y/(d_y\Delta_0)\ne0$, and $\mu=b_z/b_y\in K^\times$. Since
-$\mu^{-1}v_0-\lambda\mu u_0$ is nonconstant in $\mu$, these translations shift
-any line of slope $\lambda$ by a nonzero amount, so again $B=\emptyset$.
-Hence $X^\nu\to\mathbb A^2$ is finite étale, and $X^\nu$ is connected because
-$X$ is irreducible. In characteristic zero $\pi_1^{\text{\'et}}(\mathbb A^2_K)=1$,
-so $\mathbb A^2$ has no nontrivial connected finite étale cover and $\delta=1$.
+$L$. If $L=K^2$, translation-invariance forces $B=\emptyset$. If $L$ is a line
+of slope $\lambda$ and $B\ne\emptyset$, every $g_{y,z}$ preserves slope
+$\lambda$, forcing $X=\{a=r_0d,\ \Delta=\Delta_0\}$ (the Bazhanov--Sergeev
+surface $S_{\ell,m}$ of Section~\ref{sec:bs}). Choosing $(y,z)$ on $S_{\ell,m}$
+with $d_z=d_y$ (so $a_z=a_y$, $b_zc_z=b_yc_y=r_0d_y^2-\Delta_0$) gives pure
+translations $(\mu u_0,\mu^{-1}v_0)$ with $u_0=b_yc_y/a_y\ne0$,
+$v_0=-b_yc_y/(d_y\Delta_0)\ne0$, and $\mu=b_z/b_y\in K^\times$; since
+$\mu^{-1}v_0-\lambda\mu u_0$ varies with $\mu$, no line of slope $\lambda$ is
+preserved, so again $B=\emptyset$. Thus $\pi:X^\nu\to\mathbb A^2$ is connected
+finite étale, and $\pi_1^{\text{\'et}}(\mathbb A^2_K)=1$ in characteristic zero
+forces $\deg\pi=1$.
 
-For (i), if $\gamma$ is not dominant, the closure $\Gamma$ of $\gamma(X)$ is
-mapped into itself by $g_{y,z}$ for generic, hence (by the same closedness
-argument) for all $(y,z)\in U$, so it is invariant under the nonzero
-translations $t(y)$. A point is fixed by no nonzero translation; a curve
-invariant under them is a line, and the same exceptional surface
-$S_{\ell,m}$ gives a contradiction. Part (iii) is (ii) for the transposed
-surface, since transposition exchanges the two sides of \eqref{eq:matrix-local}.
+For~(i), if $\gamma$ is not dominant, $\Gamma=\overline{\gamma(X)}$ is
+invariant under all $g_{y,z}$ ($(y,z)\in U$), hence under the nonzero
+translations $t(y)$; it cannot be a point, and a line leads to the same
+contradiction on $S_{\ell,m}$. Part~(iii) follows by applying~(ii) to
+$X^{\mathsf T}$.
 \end{proof}
-The two-component family above is consistent with the theorem: there $\gamma$ is
-two-to-one but injective on each component, and the cover is the trivial
-disconnected one.
+(In the two-component family above, $\gamma$ is $2$-to-$1$ via a trivial
+disconnected cover.)
 \begin{corollary}[paper proof]\label{cor:offhyp}
 Let $K$ be algebraically closed of characteristic zero. Every irreducible
-surface $X\subset\GL_2$ in no coordinate hyperplane whose local map is
-birational is generically rigid on both sides, and its local map satisfies the
-tetrahedron equation generically. If an irreducible surface in no coordinate
-hyperplane is invariant under $M\mapsto\zeta M$ for some $\zeta\ne1$, its
-outputs are not unique.
+surface $X\subset\GL_2$ in no coordinate hyperplane with a birational local map
+is generically rigid on both sides and satisfies the tetrahedron equation
+generically. If such a surface is invariant under $M\mapsto\zeta M$
+($\zeta\ne1$), its outputs are not unique.
 \end{corollary}
 \begin{proof}
-Theorem~\ref{thm:coldir}(ii) and~(iii) give generic rigidity on both sides and
-show that $\gamma:X\dashrightarrow\mathbb A^2$ is birational; in particular $X$
-is rational. Transporting the inclusion $A$ and the birational local map $R_X$
-along $\gamma$ yields a rational family $A'=\gamma^{-1}:\mathbb A^2\dashrightarrow\GL_2$
-and a birational local map $R'=\gamma^3\circ R_X\circ(\gamma^{-1})^3$ on
-$(\mathbb A^2)^3$. Because $R'$ is birational, all four coordinate step maps of
-each tetrahedron path on $(\mathbb A^2)^6$ are birational and hence dominant.
-On a nonempty Zariski-open subset $V\subset(\mathbb A^2)^6$, all eight steps of
-both paths avoid the pole locus of $\gamma^{-1}$, the non-regular locus of
-$\gamma$, the singular locus, and the vanishing-diagonal loci, and every left
-endpoint block lies in the generically right-rigid locus of
-Theorem~\ref{thm:coldir}(ii) (and hence in $\Omega_6$). For every $s\in V$,
-Theorem~\ref{thm:endpoint} supplies a gauge element $g(s)\in T_6$ relating the
-two endpoint block tuples, and the right-rigidity walk of
-Theorem~\ref{thm:rigid}(i) forces $g(s)=1$. Since $\gamma\circ\gamma^{-1}=\id$
-at the generic endpoints, we conclude that $P_\ell(s)=P_r(s)$ on $V$, so $R_X$
-satisfies the tetrahedron equation generically. For the last claim, $\gamma$ is
-invariant under scalar multiplication, so it cannot be generically injective.
+Theorem~\ref{thm:coldir}(ii),(iii) give generic two-sided rigidity and show
+$\gamma:X\dashrightarrow\mathbb A^2$ is birational. Transporting $A$ and $R_X$
+via $\gamma$ yields $A'=\gamma^{-1}:\mathbb A^2\dashrightarrow\GL_2$ and a
+birational map $R'=\gamma^3\circ R_X\circ(\gamma^{-1})^3$ whose step maps on
+$(\mathbb A^2)^6$ are dominant. On a nonempty open $V\subset(\mathbb A^2)^6$,
+all eight calls avoid poles, singularities, and vanishing diagonals, and left
+endpoints lie in the right-rigid locus of Theorem~\ref{thm:coldir}(ii) (hence
+in $\Omega_6$); Theorem~\ref{thm:endpoint} and the right-rigidity walk of
+Theorem~\ref{thm:rigid}(i) then force $g(s)=1$ and $P_\ell=P_r$ on $V$. For the
+last claim, scalar invariance prevents generic injectivity of $\gamma$.
 \end{proof}
-For example, the monomial surfaces of Corollary~\ref{cor:monomial} lie in no
-coordinate hyperplane. So does the surface
-$Y_\kappa=\{d=1,\det A=\kappa\}$, parametrized by
-$\left(\begin{smallmatrix}\kappa+bc&b\\c&1\end{smallmatrix}\right)$, the case $n=0$;
-for every $\kappa\ne0$ it is birational, with an explicit rational local map
-and inverse $s\circ R\circ s$ where $s$ swaps $b$ and $c$, and it satisfies the
-tetrahedron equation at a generic state over every infinite field; it is
-right-rigid, so this follows from the rigidity criterion without
-Corollary~\ref{cor:offhyp}.
+For instance, Corollary~\ref{cor:monomial} and the $n=0$ surface
+$Y_\kappa=\{d=1,\det A=\kappa\}$
+($\left(\begin{smallmatrix}\kappa+bc&b\\c&1\end{smallmatrix}\right)$,
+$\kappa\ne0$, birational with inverse swapping $b,c$) are right-rigid
+off-hyperplane tetrahedron maps over every infinite field directly by
+Theorem~\ref{thm:rigid}.
 
 \begin{remark}[Positive characteristic]\label{rem:charp-surfaces}
-The proof of Theorem~\ref{thm:coldir} uses three facts that fail in
-characteristic $p$: generic étaleness, linearity of closed subgroups of
-$\mathbb G_a^2$, and the triviality of $\pi_1^{\text{\'et}}(\mathbb A^2_K)$
-(which in characteristic $p$ escapes via nontrivial finite étale
-Artin--Schreier covers and purely inseparable Frobenius maps). Question~\ref{q:srigid} itself fails in characteristic two: the
-scalar family $x\cdot1$ on $K^\times$ is birational there, gives a tetrahedron
-map (Section~\ref{sec:gauge}), and is rigid on neither side, since
-$y\cdot1=(x\cdot1)\diag(y/x,y/x)$.
-Moreover, the birationality conclusion of Theorem~\ref{thm:coldir}(ii)
-fails in \emph{every} positive characteristic $p>0$: over an algebraically
-closed field of characteristic $p$, the smooth irreducible non-hyperplane
-surface $X_p=\{M\in\GL_2:\det M=1,\ d=a^{p-1}\}$ has a bijective local map that
-satisfies the tetrahedron equation, while its column-direction map $\gamma$ has
-purely inseparable degree $p$. Nevertheless this surface is pointwise
-right- and left-rigid: Frobenius is injective on field-valued points.
-It refutes rational recovery from column directions, not pointwise rigidity;
-the equivalence in Theorem~\ref{thm:coldir}(ii) uses characteristic zero. In
-characteristic two, the hyperplane monomial surface
-$\{b=0,\,a^2d=1\}$ is likewise a birational tetrahedron map, refuting the
-characteristic-zero obstruction for monomial surfaces in coordinate hyperplanes.
+Theorem~\ref{thm:coldir} relies on generic étaleness, linearity of closed
+subgroups of $\mathbb G_a^2$, and $\pi_1^{\text{\'et}}(\mathbb A^2_K)=1$, all
+failing in characteristic $p>0$ (via Artin--Schreier covers and Frobenius).
+Question~\ref{q:srigid} fails in characteristic~$2$ on the non-rigid scalar
+family $x\cdot1$ on $K^\times$ (Section~\ref{sec:gauge}), and the hyperplane
+monomial surface $\{b=0,a^2d=1\}$ is a birational tetrahedron map in
+characteristic~$2$. Moreover, rational recovery from $\gamma$ fails in
+\emph{every} characteristic $p>0$: on
+$X_p=\{M\in\GL_2:\det M=1,\ d=a^{p-1}\}$, the local map is a bijective
+tetrahedron map and $X_p$ is pointwise two-sidedly rigid (Frobenius is
+injective on points), yet $\gamma$ has purely inseparable degree~$p$.
 \end{remark}
 
 \subsection{Surfaces inside a coordinate hyperplane}\label{sec:rigidity-hyperplanes}
-Transposition ($X\mapsto X^{\mathsf T}$), $J$-conjugation ($X\mapsto JXJ$),
-and matrix inversion ($X\mapsto X^{-1}$, replacing $R$ by $R^{-1}$ and swapping
-left/right rigidity) preserve birationality and the tetrahedron equation. It
-therefore suffices to treat the two hyperplanes
-$H_b=\{b=0\}$ with coordinates $(a,c,d)$ and $H_d=\{d=0\}$ with coordinates
-$(a,b,c)$. Surfaces in two coordinate hyperplanes (diagonal/antidiagonal tori)
-are not birational; otherwise $X=\{h=0\}$ for an irreducible Laurent polynomial
-$h$, with scaling symmetry $(a,c,d)\mapsto(la,c,d/l)$ on $H_b$ and
+Transposition ($X^{\mathsf T}$), $J$-conjugation ($JXJ$), and inversion
+($X^{-1}$, swapping $R,R^{-1}$ and left/right rigidity) preserve birationality
+and the tetrahedron equation, reducing coordinate-hyperplane surfaces to
+$H_b=\{b=0\}$ (coordinates $(a,c,d)$) and $H_d=\{d=0\}$ ($(a,b,c)$). Surfaces
+in two hyperplanes are not birational; otherwise $X=\{h=0\}$ for an irreducible
+Laurent polynomial $h$, with scaling $(a,c,d)\mapsto(la,c,d/l)$ on $H_b$ and
 $a\mapsto la$ on $H_d$.
 
 \begin{proposition}[No rigid surface in a hyperplane]\label{prop:hyp-nonrigid}
-Let $K$ be algebraically closed, $m_{ij}=0$ a coordinate hyperplane and $h$ a
-polynomial, and let $X=\{M\in\GL_2: m_{ij}=0,\ h(M)=0\}$. No point of $X$ is
-right-rigid or left-rigid. In particular no surface contained in a coordinate
-hyperplane is generically right- or left-rigid.
+Let $K$ be algebraically closed, $m_{ij}=0$ a coordinate hyperplane, and
+$X=\{M\in\GL_2: m_{ij}=0,\ h(M)=0\}$. No point of $X$ is right- or left-rigid;
+in particular, no hyperplane surface is generically one-sidedly rigid.
 \end{proposition}
 \begin{proof}
-Right multiplication by $\diag(\alpha,\beta)$ preserves $m_{ij}=0$, so
-$p(\alpha,\beta)=h(M\diag(\alpha,\beta))$ vanishes at $(1,1)$ and hence has a
-root $(\alpha,\beta)\ne(1,1)$ with $\alpha\beta\ne0$ over an algebraically
-closed field; left multiplication is symmetric.
+Right scaling by $\diag(\alpha,\beta)$ preserves $m_{ij}=0$, so
+$h(M\diag(\alpha,\beta))=0$ passes through $(1,1)$ and hence has a root
+$(\alpha,\beta)\ne(1,1)$ with $\alpha\beta\ne0$ over $K$; left scaling is
+symmetric.
 \end{proof}
-Inside the hyperplanes, Question~\ref{q:srigid} thus asks whether any
-birational surface satisfies the tetrahedron equation.
 
 \paragraph{Birationality and mixed volumes.}
-On $H_b$ or $H_d$, with nonzero remaining entries, two output triples with the
-same forward product differ by an element of the forward torus
-\[
- u\mapsto u\diag(e_1,e_2),\quad
- v\mapsto\diag(e_1^{-1},1)\,v\diag(1,f),\quad
- w\mapsto\diag(e_2^{-1},f^{-1})\,w,
-\]
-and conversely. In coordinates the forward and reverse tori are rank-three
-subtori $T_F$, $T_R$ of the nine-dimensional torus of label triples. Let
-$B_u,B_v,B_w$ be the $3\times3$ integer matrices of the characters of $T_F$
-pulled back to the three slots, and for a lattice polytope $N\subset\mathbb R^3$
-put $\MV_F(N)=\MV(NB_u,NB_v,NB_w)$; define $\MV_R$ with $T_R$.
+On $H_b$ or $H_d$ with remaining entries nonzero, two output (resp.\ input)
+triples sharing a product differ by the three-factor torus of
+Theorem~\ref{thm:gauge3}, acting as rank-$3$ subtori $T_F,T_R$ of the
+$9$-dimensional label-triple torus. Let $B_u,B_v,B_w$ be the $3\times3$
+character matrices of $T_F$ on the three slots, and for a lattice polytope
+$N\subset\mathbb R^3$ set $\MV_F(N)=\MV(NB_u,NB_v,NB_w)$ (and $\MV_R$ via
+$T_R$).
 \begin{theorem}[Count formula; paper proof]\label{thm:count}
 Let $K$ be algebraically closed of characteristic zero and $X=\{h=0\}$ a surface
-in $H_b$ or $H_d$ as above, with Newton polytope $N=\Newt(h)$. If the input product map
-on $X^3$ is dominant, a generic input has exactly $\MV_F(N)$ outputs; if the
-output product map is dominant, a generic output has exactly $\MV_R(N)$ inputs.
-Hence $X$ is birational if and only if both product maps are dominant and
-$\MV_F(N)=\MV_R(N)=1$.
+in $H_b$ or $H_d$ with $N=\Newt(h)$. If the input (resp.\ output) product map
+on $X^3$ is dominant, a generic input has $\MV_F(N)$ outputs (resp.\ a generic
+output has $\MV_R(N)$ inputs). Hence $X$ is birational iff both product maps
+are dominant and $\MV_F(N)=\MV_R(N)=1$.
 \end{theorem}
-Dominance depends on the coefficients of $h$, so birationality is not a
-function of $N$ alone, but the necessary condition $\MV_F(N)=\MV_R(N)=1$ is. The
-outputs of an input that lie in the torus of label triples are the points of
-one $T_F$-coset in $X^3$. Outputs outside it have a block with $c=0$ ($H_b$) or
-$a=0$ ($H_d$); such triples form a set of dimension at most five, whose image
-under the output product has dimension at most five, and the product of a
-generic input avoids it when the input product map is dominant. For a generic
-input the coset is a generic translate $c\cdot T_F$, so by Kleiman transversality
-for the torus action in characteristic zero the intersection is transverse,
-and by the Bernstein--Kushnirenko theorem~\cite{Bernstein1975,Kouchnirenko1976}
-and tropical intersection theory~\cite{FultonSturmfels1997,OssermanPayne2013}
-its cardinality equals the stable intersection of the tropicalization of $X^3$
-with the linear space $\operatorname{Trop}(T_F)$, namely $\MV_F(N)$. The
-genericity concerns the translate, not the coefficients. If the input product
-map is not dominant, generic outputs have infinitely many inputs and $X$ is not
-birational. The formula agrees with every Gröbner-basis count over $\Q$ that we
-made, including $16$ random surfaces with counts up to $34$ (computation). For a segment
-in direction $(i,j,k)$ the mixed volumes are
+Indeed, boundary triples with $c=0$ ($H_b$) or $a=0$ ($H_d$) have dimension
+$\le5$ and are avoided generically under dominance. The torus outputs of a
+generic input form a generic translate $c\cdot T_F\cap X^3$, which is
+transverse by Kleiman transversality in characteristic zero; by the
+Bernstein--Kushnirenko theorem~\cite{Bernstein1975,Kouchnirenko1976} and
+tropical intersection theory~\cite{FultonSturmfels1997,OssermanPayne2013}, its
+cardinality is $\MV_F(N)$ (matching $16$ Gröbner-basis checks over $\Q$ with
+counts up to $34$; computation). For a segment in direction $(i,j,k)$,
 \[
  H_b:\ \MV_F=|ik(i-k)|,\ \MV_R=|(i+j)(i-k)(j+k)|;\qquad
- H_d:\ \MV_F=|ij(i+j)|,\ \MV_R=|ik(i+k)|.
+ H_d:\ \MV_F=|ij(i+j)|,\ \MV_R=|ik(i+k)|,
 \]
-These are never $1$, so torus cosets inside a hyperplane are never birational.
+which are never $1$, ruling out torus cosets in hyperplanes.
 
 \begin{theorem}[Classification of Newton polytopes]\label{thm:polytopes}
-A lattice polytope $N$ of dimension at least one has $\MV_F(N)=\MV_R(N)=1$ if and
-only if, up to translation, it is one of the following:
+A lattice polytope $N$ of dimension $\ge1$ satisfies $\MV_F(N)=\MV_R(N)=1$ if
+and only if, up to translation, it is one of the eight polytopes
 \begin{align*}
  H_d:\ &T=\operatorname{conv}\{(1,0,0),(0,1,0),(0,0,1)\},\enskip -T,\\
  &D_2=\operatorname{conv}\{(0,0,1),(0,1,1),(1,0,0),(1,0,1)\},\enskip
@@ -1779,20 +1483,17 @@ only if, up to translation, it is one of the following:
 \end{theorem}
 \begin{proof}[Proof sketch]
 By monotonicity of mixed volumes, every difference of lattice points of $N$
-must lie in the zero set $Z$ of the segment form (a plane $\Pi$ and four
-non-coplanar lines outside $\Pi$). Polygons parallel to $\Pi$ have mixed volume
-$\ge2$ and $\dim N=1$ is impossible, so any non-collinear triple spans a plane
-$W\ne\Pi$ meeting $Z$ in at most three lines, exactly one in $\Pi$. This rules
-out three collinear lattice points, makes every difference primitive, and
-forces pairs with difference in $\Pi$ to form a matching; hence $|N\cap\mathbb
-Z^3|\in\{3,4\}$. This reduces the classification to finitely many primitive
-three- and four-point lattice configurations per hyperplane, whose mixed volumes
-are evaluated in Lean~4 (and confirmed independently by symbolic enumeration;
-computation), leaving exactly the eight listed polytopes.
+lies in the zero locus $Z$ of the segment form (a plane $\Pi$ and four
+non-coplanar lines outside $\Pi$). Since $\dim N\ge2$ and polygons parallel to
+$\Pi$ have $\MV\ge2$, every non-collinear triple spans a plane meeting $Z$ in
+at most three lines (one in $\Pi$). Thus no three lattice points are collinear,
+all differences are primitive, and pairs with difference in $\Pi$ form a
+matching, forcing $|N\cap\mathbb Z^3|\in\{3,4\}$. Finite evaluation of the
+remaining primitive configurations (confirmed symbolically; computation) leaves
+only the eight polytopes above.
 \end{proof}
-Normalizing coefficients by the scaling symmetry yields the six birational
-families of Table~\ref{tab:hyperfamilies} (each with explicit rational local
-maps in both directions on $\mathbb A^2$).
+Scaling normalization yields the six birational families of
+Table~\ref{tab:hyperfamilies} (each explicitly birational on $\mathbb A^2$).
 
 \begin{table}[ht]
 \centering\small
@@ -1815,78 +1516,64 @@ bQ at $g=e=1$ is the transpose of Theorem~\ref{thm:birational-surface}).}
 \end{table}
 
 \begin{theorem}[An irreducible non-rigid tetrahedron family]\label{thm:Xg}
-Let $K$ be algebraically closed of characteristic zero, let $g\in K\setminus\{0,-1\}$,
-and let
+Let $K$ be algebraically closed of characteristic zero, $g\in K\setminus\{0,-1\}$,
+and
 \[
- X_g=\Bigl\{\begin{pmatrix}a&0\\c&d\end{pmatrix}: ad=d+gc-(1+g)cd\Bigr\},
+ X_g=\Bigl\{\begin{pmatrix}a&0\\c&d\end{pmatrix}: ad=d+gc-(1+g)cd\Bigr\}
 \]
-with $A$ the inclusion. This is the member $e=-1-g$ of bQ.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item $X_g$ is an irreducible surface in $\{b=0\}$, and its local map is birational:
-generic inputs have exactly one output and generic outputs exactly one input,
-in the polynomial chart
+(member $e=-1-g$ of bQ, $A=\id$).
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
+\item $X_g$ is an irreducible surface in $\{b=0\}$ with birational local map
+and dominant step maps in the polynomial chart
 $(t,d)\mapsto\left(\begin{smallmatrix}1+gt-(1+g)td&0\\td&d\end{smallmatrix}\right)$
-on $\mathbb A^2$, with explicit rational maps in both directions and dominant
-step maps.
-\item $X_g$ is rigid on neither side: for $M\in X_g$ with the displayed
-denominators nonzero,
+on $\mathbb A^2$.
+\item $X_g$ is rigid on neither side: where denominators are nonzero,
 \[
  M\diag\Bigl(\frac{2d}{2d+gc},\,2\Bigr)\in X_g,\qquad
  \diag\Bigl(2,\,2-\frac{d+gc}{(1+g)cd}\Bigr)M\in X_g .
 \]
-\item The local map satisfies the tetrahedron equation at every state whose
-eight local calls lie in an explicit open domain, over every field and for
-every $g$, hence at a generic state (Remark~\ref{rem:Xg-status}).
+\item The local map satisfies the tetrahedron equation on an explicit open
+domain over every field and for every $g$, hence generically
+(Remark~\ref{rem:Xg-status}).
 \end{enumerate}
 \end{theorem}
-The Borel transpose $X_g^{\mathsf T}$ shares the Newton polytope of the failing
-Borel surface of Theorem~\ref{thm:birational-surface}, so the Newton polytope
-alone does not decide the tetrahedron equation. Setting $a=x,c=1-x,d=1$ shows
-that every $X_g$ contains Sergeev's case $(\gamma)$~\cite[Case~$(\gamma)$]{Sergeev1998},
-giving a new one-parameter family of non-rigid two-dimensional extensions
-(distinct from 3D lattice-symmetry extensions~\cite{KNPT2019}, the
-non-triangular column-stochastic KP plane $\{(1,1)A=(1,1)\}$
-of~\cite{DMH2019,KR2023}, and the correspondence method of~\cite{IK2023}).
+Thus the Newton polytope alone does not decide the tetrahedron equation
+($X_g^{\mathsf T}$ shares the polytope of Theorem~\ref{thm:birational-surface}).
+Setting $a=x,c=1-x,d=1$ embeds Sergeev's case~$(\gamma)$~\cite{Sergeev1998} in
+every $X_g$, giving a new non-rigid two-dimensional extension distinct
+from~\cite{KNPT2019,DMH2019,KR2023,IK2023}.
 
 \begin{remark}[Yang--Baxter subquotient proof for $X_g$]\label{rem:Xg-status}
-Avoiding brute-force rational path expansion, Theorem~\ref{thm:Xg}(iii) follows
-directly from Theorem~\ref{thm:yb-subquotient}:
-in the chart $(t,d)$, coordinates $(2,3)$ descend along $\pi(t,d)=d$ to the
-autonomous Yang--Baxter map
+Theorem~\ref{thm:Xg}(iii) follows directly from
+Theorem~\ref{thm:yb-subquotient} without path expansion: in chart $(t,d)$,
+coordinates $(2,3)$ descend along $\pi(t,d)=d$ to the autonomous Yang--Baxter
+map
 \[
  Y_g(x,y)=\Bigl(\frac{gxy}{g+(1+g)x(y-1)},\;\frac{g+(1+g)x(y-1)}{g}\Bigr),
 \]
-and every invertible block of $X_g$ is fibre-left-rigid along $d$. Direct
-symbolic composition over $\mathbb Z[g,t_0,\dots,d_5]$ independently confirms
-equality of all twelve endpoint coordinates (computation).
+and invertible blocks of $X_g$ are fibre-left-rigid along $d$ (independently
+confirmed over $\mathbb Z[g,t_0,\dots,d_5]$; computation).
 \end{remark}
 
 \begin{corollary}[Injectivity of the product is not necessary]\label{cor:sclassdim}
-$X_g$ is a birational family on an
-irreducible surface whose local map satisfies the tetrahedron equation
-generically, while its six-factor product is not generically injective on
-$X_g^6$, even modulo the subgroup of $T_6$ that preserves $A(X_g)$.
+$X_g$ is an irreducible birational tetrahedron surface whose six-factor product
+is not generically injective on $X_g^6$, even modulo the subgroup of $T_6$
+preserving $A(X_g)$.
 \end{corollary}
 \begin{proof}
-Since $X_g$ is lower triangular, $\mathcal P(X_g^6)$ lies in the
-$10$-dimensional lower-triangular subgroup of $\GL_4$, whereas $\dim X_g^6=12$,
-so nonempty fibres have dimension $\ge2$. Moreover, $X_g\diag(\alpha,\beta)=X_g$
-forces $\alpha=\beta=1$ (comparing the scalings $\alpha\beta,\beta,\alpha,\alpha\beta$
-of $ad,d,c,cd$), and the slot walk of Theorem~\ref{thm:rigid} shows that the
-subgroup of $T_6$ preserving $A(X_g)^6$ is trivial. Thus injectivity modulo
-residual symmetries reduces to ordinary injectivity and fails.
+$\mathcal P(X_g^6)$ lies in the $10$-dimensional lower-triangular subgroup of
+$\GL_4$ while $\dim X_g^6=12$, so fibres have dimension $\ge2$. Moreover
+$X_g\diag(\alpha,\beta)=X_g$ forces $\alpha=\beta=1$ (comparing scalings of
+$ad,d,c,cd$), and the slot walk of Theorem~\ref{thm:rigid} makes the residual
+$T_6$-stabilizer trivial.
 \end{proof}
-This refutes (F3) (the sharpened converse of Corollary~\ref{cor:global}) and
-shows that birational surfaces in a Borel subgroup need not fail.
+This refutes (F3) (the converse of Corollary~\ref{cor:global}).
 
 \subsection{Classification for surfaces}\label{sec:surface-picture}
-Combining the off-hyperplane rigidity of Corollary~\ref{cor:offhyp} (paper
-proof) with the hyperplane non-rigidity (Proposition~\ref{prop:hyp-nonrigid}),
-mixed-volume count (Theorem~\ref{thm:count}, paper proof), polytope
-classification (Theorem~\ref{thm:polytopes}, Table~\ref{tab:hyperfamilies}),
-and Theorem~\ref{thm:Xg} gives a complete classification of birational surfaces
-in characteristic zero (answering Question~\ref{q:srigid} positively off the
-coordinate hyperplanes and negatively inside them):
+Combining Corollary~\ref{cor:offhyp}, Proposition~\ref{prop:hyp-nonrigid},
+Theorems~\ref{thm:count}--\ref{thm:polytopes} (Table~\ref{tab:hyperfamilies}),
+and Theorem~\ref{thm:Xg} classifies all birational surfaces in characteristic
+zero:
 \begin{theorem}[Birational surfaces; paper proof]\label{thm:surfaces}
 Let $K$ be algebraically closed of characteristic zero and $X\subset\GL_2$ a
 birational irreducible surface. The local map is a tetrahedron map if and only
@@ -1895,269 +1582,216 @@ symmetries.
 \end{theorem}
 
 \subsection{Three-folds in \texorpdfstring{$\GL_2$}{GL2} and projective rigidity}\label{sec:threefolds}
-For irreducible label hypersurfaces $X=\{h(a,b,c,d)=0\}\subset\GL_2$, the
-local equation retains $\GL_2$-scaling $(a,b,c,d)\mapsto(\ell a,b,c,d/\ell)$,
-and the proof of Proposition~\ref{prop:hyp-nonrigid} eliminates one-sided
-rigidity entirely:
+For hypersurfaces $X=\{h(a,b,c,d)=0\}\subset\GL_2$, the proof of
+Proposition~\ref{prop:hyp-nonrigid} eliminates one-sided rigidity outright:
 \begin{proposition}[No rigid hypersurface in $\GL_2$]\label{prop:hypersurface-nonrigid}
 Let $K$ be algebraically closed and $h\in K[a,b,c,d]$. No point of
 $X=\{M\in\GL_2(K):h(M)=0\}$ is right-rigid or left-rigid.
 \end{proposition}
-Birationality of three-folds reduces via a four-dimensional mixed-volume
-quotient to Theorem~\ref{thm:polytopes}:
+Birationality of three-folds reduces via a 4D mixed-volume quotient to
+Theorem~\ref{thm:polytopes}:
 \begin{theorem}[4D quotient theorem]\label{thm:4d-quotient}
-The cross-ratio vector $v_{\det}=(1,-1,-1,1)\in\mathbb Z^4$ (corresponding to
-$\rho=bc/(ad)$) lies in the common left kernel of all six $4\times3$ forward
-and reverse torus character matrices
-$B_{u,F},B_{v,F},B_{w,F},B_{u,R},B_{v,R},B_{w,R}$ on $\GL_2$. Via the split
+The cross-ratio vector $v_{\det}=(1,-1,-1,1)\in\mathbb Z^4$ (for
+$\rho=bc/(ad)$) lies in the common left kernel of all six $4\times3$ torus
+character matrices $B_{u,F},\dots,B_{w,R}$ on $\GL_2$. Under the split
 surjection $\pi_b(i,j,k,l)=(i+j,k-j,l+j)$, every lattice polytope
 $N\subset\mathbb R^4$ satisfies
-\[
- \MV_F^{\GL_2}(N)=\MV_F^{H_b}(\pi_b(N)),\qquad
- \MV_R^{\GL_2}(N)=\MV_R^{H_b}(\pi_b(N)).
-\]
-Consequently $\MV_F^{\GL_2}(N)=\MV_R^{\GL_2}(N)=1$ if and only if $\pi_b(N)$ is
-a lattice translate of $B_1,B_2,B_3$ or $B_4$ from Theorem~\ref{thm:polytopes}.
-Up to transpose $T$, $J$-conjugation and $\GL_2$-scaling, every polynomial
-equation with $\MV_F^{\GL_2}(N)=\MV_R^{\GL_2}(N)=1$ (and hence every birational
-irreducible three-fold in $\GL_2$, via the Bernstein--Kushnirenko
-theorem~\cite{Bernstein1975,Kouchnirenko1976}; paper proof) belongs to one of
-two $\rho$-parametrized functional classes ($F_r\in K(\rho)^\times$):
+$\MV_F^{\GL_2}(N)=\MV_F^{H_b}(\pi_b(N))$ and
+$\MV_R^{\GL_2}(N)=\MV_R^{H_b}(\pi_b(N))$,
+so $\MV_F^{\GL_2}(N)=\MV_R^{\GL_2}(N)=1$ iff $\pi_b(N)$ translates to
+$B_1,B_2,B_3,$ or $B_4$ from Theorem~\ref{thm:polytopes}. Up to transposition,
+$J$-conjugation, and $\GL_2$-scaling $(a,b,c,d)\mapsto(\ell a,b,c,d/\ell)$,
+every such equation (and hence every birational irreducible three-fold in
+$\GL_2$, via~\cite{Bernstein1975,Kouchnirenko1976}; paper proof) belongs to one
+of two $\rho$-parametrized classes ($F_r\in K(\rho)^\times$):
 \begin{align*}
  \text{Class }B_1:&\quad F_0(\rho)d+F_1(\rho)c+F_2(\rho)cd+F_3(\rho)ad=0,\\
  \text{Class }B_4:&\quad F_1(\rho)a+F_2(\rho)b+F_3(\rho)c=0\quad\text{(homogeneous cones)}.
 \end{align*}
 \end{theorem}
-Every irreducible member of Class~$B_1$ or Class~$B_4$ with nonzero $F_r$ is
-automatically rational and birational (paper proof). Among multiaffine
-three-folds, transposition, $J$-conjugation, and $\GL_2$-scaling yield six
-orbits: two in Class~$B_4$ ($a+\beta b+\gamma c=0$ and
-$\alpha ad+\beta bc+\gamma bd+\delta cd=0$) and four in Class~$B_1$
-($d+gc+ecd+fbc=0$, the $b$-free $X_g$-cylinder $ad=d+gc+ecd$,
-$ad=d+gc+ecd+fbc$, and $bd+bcd+abd+ad+bc=0$, which merges with the preceding
-orbit under matrix inversion).
+Every irreducible member with nonzero $F_r$ is rational and birational (paper
+proof); the six multiaffine orbits are summarized in Table~\ref{tab:threefolds}.
 
-Write \emph{$\GL_2$-TE} for exact endpoint equality $P_\ell=P_r$ in $\GL_2^6$,
-and \emph{$\mathrm{PGL}_2$-TE} for projective endpoint agreement (slotwise
-equality in $\mathrm{PGL}_2^6$, i.e.\ up to a scalar multiple on each slot). A
-family $A$ is \emph{projectively right-rigid} if $A(y)=A(x)\diag(\alpha,\beta)$
-forces $\alpha=\beta$ (a pure scalar), and symmetrically \emph{projectively
-left-rigid}. Although Class~$B_4$ cones are scalar-invariant, projective
-tetrahedron agreement also fails:
+Write \emph{$\GL_2$-TE} for exact equality $P_\ell=P_r$ in $\GL_2^6$, and
+\emph{$\mathrm{PGL}_2$-TE} for slotwise projective equality in
+$\mathrm{PGL}_2^6$. A family $A$ is \emph{projectively right-rigid} if
+$A(y)=A(x)\diag(\alpha,\beta)$ forces $\alpha=\beta$ (symmetrically on the
+left). Even projective agreement fails for all birational three-folds:
 \begin{theorem}[Projective rigidity and no-scalar $\mathrm{PGL}_2$-TE]\label{thm:proj-rigid}
 Over any field $K$:
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item Every Class~$B_4$ cone $F_1(\rho)a+F_2(\rho)b+F_3(\rho)c=0$ is
-projectively right-rigid and projectively left-rigid, forcing slots $0$ and $5$
-of $P_\ell(s)$ and $P_r(s)$ to differ by pure scalars.
-\item If $g\in T_6$ acts by pure scalars on slots $1,2,3,4$ of a state whose
-entries are nonzero, then $g=1$. Hence, off coordinate hyperplanes,
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
+\item Every Class~$B_4$ cone is projectively right- and left-rigid, forcing
+slots $0$ and $5$ of $P_\ell(s)$ and $P_r(s)$ to differ by pure scalars.
+\item If $g\in T_6$ acts by pure scalars on slots $1,2,3,4$ of a state with
+nonzero entries, then $g=1$; thus off coordinate hyperplanes,
 $\mathrm{PGL}_2$-TE is strictly equivalent to $\GL_2$-TE.
 \end{enumerate}
 \end{theorem}
-\begin{theorem}[Unconditional arbitrary-degree birational three-fold failures]\label{thm:threefold-failures}
-Over every field $K$ of characteristic zero:
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item \emph{Class $B_4$ (arbitrary degree and all valuations):} for
-\emph{every} triple of nonzero rational functions
-$F_1,F_2,F_3\in K(\rho)^\times$ of arbitrary degree and every valuation triple
-$(v_1,v_2,v_3)\in\mathbb Z^3$, the Class~$B_4$ cone
-$F_1(\rho)a+F_2(\rho)b+F_3(\rho)c=0$ fails both $\GL_2$-TE and
-$\mathrm{PGL}_2$-TE generically. In particular, the quadratic cone
-$ad+\beta bc+\gamma bd+\delta cd=0$ is birational for every $\beta$ and
-$\gamma,\delta\ne0$ and fails both $\GL_2$-TE and $\mathrm{PGL}_2$-TE
-generically, with slot~$1$ explicitly non-scalar while slot~$0$ is scalar.
-\item \emph{Class $B_1$ (arbitrary degree and all valuations):} for
-\emph{every} quadruple of nonzero rational functions
-$F_0,F_1,F_2,F_3\in K(\rho)^\times$ of arbitrary degree and \emph{every}
-valuation quadruple $(v_0,v_1,v_2,v_3)\in\mathbb Z^4$, the Class~$B_1$
-three-fold $F_0(\rho)d+F_1(\rho)c+F_2(\rho)cd+F_3(\rho)ad=0$ fails both
-$\GL_2$-TE and $\mathrm{PGL}_2$-TE generically directly over $K(\rho)$. In
-particular, the $X_g$-cylinder $ad=d+gc+ecd$ is birational and fails the
-tetrahedron equation for every $g,e\ne0$.
-\end{enumerate}
+\begin{theorem}[Arbitrary-degree birational three-fold failures]\label{thm:threefold-failures}
+Over every characteristic-zero field $K$, every Class~$B_4$ cone
+($F_1,F_2,F_3\in K(\rho)^\times$) and every Class~$B_1$ three-fold
+($F_0,\dots,F_3\in K(\rho)^\times$), of arbitrary degree and for every
+$\rho$-adic valuation tuple in $\mathbb Z^3$ or $\mathbb Z^4$, fails both
+$\GL_2$-TE and $\mathrm{PGL}_2$-TE generically over $K(\rho)$. In particular,
+the quadratic cone $ad+\beta bc+\gamma bd+\delta cd=0$ ($\gamma,\delta\ne0$;
+slot~$0$ scalar, slot~$1$ non-scalar) and the $X_g$-cylinder $ad=d+gc+ecd$
+($g,e\ne0$) fail generically.
 \end{theorem}
 \begin{proof}[Proof sketch]
-Working over the rational function field $K(\rho)$ equipped with the $\rho$-adic
-valuation, expanding both tetrahedron paths at leading valuation order
-partitions the valuation lattice $\mathbb Z^3$ (Class~$B_4$) or $\mathbb Z^4$
-(Class~$B_1$, normalized by scaling) into finitely many polyhedral valuation
-chambers. On every chamber, an explicit parametric witness state over $K(\rho)$
-produces endpoints differing in a non-scalar interior slot, refuting both
-$\GL_2$-TE and $\mathrm{PGL}_2$-TE (via Theorem~\ref{thm:proj-rigid}); the
-finite chamber decomposition and witness verifications are carried out in
-Lean~4.
+Expanding both tetrahedron paths at leading $\rho$-adic valuation order
+partitions $\mathbb Z^3$ (Class~$B_4$) or normalized $\mathbb Z^4$ (Class~$B_1$)
+into finitely many polyhedral valuation chambers; on each chamber, an explicit
+parametric witness over $K(\rho)$ yields a non-scalar interior discrepancy,
+refuting both $\GL_2$-TE and $\mathrm{PGL}_2$-TE (Theorem~\ref{thm:proj-rigid}).
 \end{proof}
-Together with Theorem~\ref{thm:4d-quotient} (and its Bernstein--Kushnirenko
-bridge; paper proof) and Proposition~\ref{prop:hypersurface-nonrigid}, no
-birational irreducible three-fold in $\GL_2$ over an algebraically closed field
-of characteristic zero satisfies $\GL_2$-TE or $\mathrm{PGL}_2$-TE generically;
-Question~\ref{q:srigid} holds vacuously in dimension three.
+\begin{table}[ht]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.25\textwidth}>{\raggedright\arraybackslash}p{.35\textwidth}>{\raggedright\arraybackslash}p{.28\textwidth}@{}}
+\toprule
+Class & Multiaffine orbits ($T,J,\GL_2$-scale) & General $\rho$-family ($F_r\in K(\rho)^\times$) & Obstruction (Thms.~\ref{thm:proj-rigid}--\ref{thm:threefold-failures})\\
+\midrule
+$B_4$ & $a+\beta b+\gamma c=0$;\; $\alpha ad+\beta bc+\gamma bd+\delta cd=0$ & $F_1(\rho)a+F_2(\rho)b+F_3(\rho)c=0$ & Proj.\ rigid on slots $0,5$; non-scalar interior defect on all $\mathbb Z^3$ chambers\\[2pt]
+$B_1$ & $d+gc+ecd+fbc=0$;\; $ad=d+gc+ecd$;\; $ad=d+gc+ecd+fbc$;\; $bd+bcd+abd+ad+bc=0$ & $F_0(\rho)d+F_1(\rho)c+F_2(\rho)cd+F_3(\rho)ad=0$ & Non-scalar interior defect on all $\mathbb Z^4$ chambers (last two merge under $(\cdot)^{-1}$)\\
+\bottomrule
+\end{tabular}
+\caption{Birational irreducible three-folds in $\GL_2$ ($\operatorname{char}K=0$): all fail $\GL_2$-TE and $\mathrm{PGL}_2$-TE generically.}
+\label{tab:threefolds}
+\end{table}
+Hence no birational irreducible three-fold in $\GL_2$ over an algebraically
+closed characteristic-zero field satisfies $\GL_2$-TE or $\mathrm{PGL}_2$-TE
+generically, so Question~\ref{q:srigid} holds vacuously in dimension three.
 
 \input{tetrahedron-bazhanov-sergeev}
 
 \section{Gauge-fixing sections at higher simplex levels}\label{sec:higher}
-We now specialize the higher-simplex framework of Definition~\ref{def:omegaN}
-to level $N=4$ (the Bazhanov--Stroganov four-simplex
-equation~\cite{BazhanovStroganov1982} in its local $3\times3$ matrix
-formulation~\cite{CK2024}) and map the structural boundary between decoupled
-and coupled $3\times3$ families (all results in this section are verified in
-Lean~4).
+We now specialize Definition~\ref{def:omegaN} to level $N=4$ (the
+Bazhanov--Stroganov four-simplex equation~\cite{BazhanovStroganov1982} in its
+local $3\times3$ form~\cite{CK2024}) and map the boundary between decoupled and
+coupled $3\times3$ families.
 
-\begin{definition}[Four-simplex gauge torus, single-orbit loci, and block shapes]\label{def:n4-loci}
+\begin{definition}[Local four-simplex equation and block shapes]\label{def:n4-loci}
 Let $K$ be a field.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item \emph{Local four-simplex equation and gauge torus $T_{10}$.} For a family
-$A:X\to\Mat_3(K)$, let $A_{ijk}(x)\in\Mat_6(K)$ embed $A(x)$ on coordinates
-$(i,j,k)$ of $K^6$ and act as $1$ elsewhere. The \emph{local tetrahedron
-(four-simplex) equation}~\cite{CK2024} is
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
+\item For $A:X\to\Mat_3(K)$, let $A_{ijk}(x)\in\Mat_6(K)$ embed $A(x)$ on
+coordinates $(i,j,k)$ of $K^6$ and act as $1$ elsewhere. The \emph{local
+tetrahedron (four-simplex) equation}~\cite{CK2024} is
 \begin{equation}\label{eq:local-4simplex}
  A_{123}(u)A_{145}(v)A_{246}(w)A_{356}(r)
  =A_{356}(t)A_{246}(z)A_{145}(y)A_{123}(x).
 \end{equation}
-Globally on $K^{10}$ (coordinates indexed by the $10$ triangles of $K_5$), ten
-invertible edge-supported $3\times3$ blocks $s=(s_e)_{e\in E(K_5)}$ form the
-canonical lexicographic product $\mathcal P_4(s)$ and carry the free
-$20$-dimensional \emph{four-simplex gauge torus}
-$T_{10}:=T(4)\cong(K^\times)^{20}$ of Definition~\ref{def:omegaN}(i).
-\item \emph{Nested single-orbit loci at $N=4$.} Specializing
-Definition~\ref{def:omegaN}(ii)--(iv) to $N=4$ yields the strict chain
+On $K^{10}$, $\mathcal P_4(s)$ carries the $20$-dimensional torus
+$T_{10}:=T(4)$ and loci
 $\Omega(4)\subsetneq\Omega(4)^{\mathrm{peel}}\subsetneq\Omega(4)^{\mathrm{sharp}}$
-of Theorem~\ref{thm:sharp-omega4}: $\Omega(4)$ requires all $40$ diagonal and
-inverse-diagonal entries of $s_{ac},s_{bc}$ at $(t,t)$ to be nonzero;
-$\Omega(4)^{\mathrm{peel}}$ retains only the $22$ conditions not involving
-$s_{ac}$ with $c=4$ or $s_{bc}$ on $(b,c)=(3,4)$ (leaving edges
-$(0,1),(0,4),(3,4)$ unconstrained); and $\Omega(4)^{\mathrm{sharp}}$ is the
-exact set of invertible edge-supported $10$-tuples whose $\mathcal P_4$-fibre
-(among invertible edge-supported $10$-tuples) is a single $T_{10}$-orbit
-(relaxing single diagonal nonvanishing on edge $(0,2)$ to codimension-$2$
-nondegeneracy, while exhibiting cross-block coupling between edges $(0,2)$ and
-$(0,3)$).
-\item \emph{Block-diagonal shapes and coupling.} A $3\times3$ block family has
-\emph{Shape~A} if $A(x)=\left(\begin{smallmatrix}B(x)&0\\0&e(x)\end{smallmatrix}\right)$
-and \emph{Shape~A$'$} if
+(Definition~\ref{def:omegaN}, Table~\ref{tab:omegaN}, Theorem~\ref{thm:sharp-omega4}).
+\item A $3\times3$ family has \emph{Shape~A} if
+$A(x)=\left(\begin{smallmatrix}B(x)&0\\0&e(x)\end{smallmatrix}\right)$ and
+\emph{Shape~A$'$} if
 $A(x)=\left(\begin{smallmatrix}a(x)&0\\0&B(x)\end{smallmatrix}\right)$
-($B(x)\in\Mat_2(K)$, $a(x),e(x)\in K$). A Shape~A local map $(x,y,z,t)\mapsto(u,v,w,r)$
-is \emph{inert} if the fourth block is unchanged ($B(r)=B(t)$), and
-\emph{genuinely four-label-coupled} when outputs depend nontrivially across the
-block-diagonal split.
+($B(x)\in\Mat_2(K)$). A Shape~A map $(x,y,z,t)\mapsto(u,v,w,r)$ is \emph{inert}
+if $B(r)=B(t)$, and \emph{genuinely four-label-coupled} when outputs depend
+nontrivially across the block split.
 \end{enumerate}
 \end{definition}
 
 Suspending Theorem~\ref{thm:birational} into Shape~A via
 $\left(\begin{smallmatrix}b+c&b&0\\c&d&0\\0&0&1\end{smallmatrix}\right)$ on
-$\mathbb A^3$ gives a birational local map $(x,y,z,t)\mapsto(R(x,y,z),t)$
-failing the four-simplex equation generically, with an inert fourth label
-(echoing~\cite{KR2024}; for a quantum pentagonal-algebra route to $N=4$,
-see~\cite{Sergeev2024}). The following theorems determine when genuine
-four-label coupling is possible.
+$\mathbb A^3$ yields a birational map $(x,y,z,t)\mapsto(R(x,y,z),t)$ failing
+the four-simplex equation with an inert fourth label (cf.~\cite{KR2024}, and
+\cite{Sergeev2024} for a pentagonal-algebra route to $N=4$). The next four
+theorems delimit genuine four-label coupling.
 
 \begin{theorem}[Structural obstructions at $N=4$]\label{thm:n4-obstructions}
 Let $A:\mathbb A^n\to\Mat_3(K)$ be a polynomial family over an infinite field $K$.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item \emph{Corner vanishing:} generic local outputs force the $(6,1)$ entry
-of the input product to vanish identically, and generic local inputs force the
-$(1,6)$ entry of the output product to vanish identically. When $A_{31}=0$
-(resp.\ $A_{13}=0$), a second entry in $\{A_{33},A_{11},A_{21},A_{32}\}$
-(resp.\ $\{A_{33},A_{11},A_{12},A_{23}\}$) vanishes identically.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
+\item \emph{Corner vanishing:} generic outputs (resp.\ inputs) force entry
+$(6,1)$ of the input product (resp.\ $(1,6)$ of the output product) to vanish
+identically; when $A_{31}=0$ (resp.\ $A_{13}=0$), a second entry in
+$\{A_{33},A_{11},A_{21},A_{32}\}$ (resp.\ $\{A_{33},A_{11},A_{12},A_{23}\}$)
+vanishes identically.
 \item \emph{Syzygy collapse:} on
-$\left(\begin{smallmatrix}a&0&0\\b&c&d\\0&0&e\end{smallmatrix}\right)$, every
-output product obeys $M_{43}M_{55}=M_{45}M_{53}$, obstructing generic local
-outputs whenever $X_{23}Z_{21}T_{22}Y_{33}\ne Y_{23}Z_{22}T_{21}X_{33}$.
+$\left(\begin{smallmatrix}a&0&0\\b&c&d\\0&0&e\end{smallmatrix}\right)$, output
+products obey $M_{43}M_{55}=M_{45}M_{53}$, obstructing generic outputs whenever
+$X_{23}Z_{21}T_{22}Y_{33}\ne Y_{23}Z_{22}T_{21}X_{33}$.
 \item \emph{Block-diagonal decoupling:} for Shape~A (resp.\ Shape~A$'$),
-\eqref{eq:local-4simplex} implies the $3\times3$ local Yang--Baxter equation on
-$B$ in slots $(1,2,3)$ (resp.\ $(2,3,4)$); whenever $B$ has unique local
-outputs, $(u,v,w)$ is independent of $t$ (resp.\ $(v,w,r)$ of $x$).
+\eqref{eq:local-4simplex} forces~\eqref{eq:matrix-local} on $B$ in slots
+$(1,2,3)$ (resp.\ $(2,3,4)$); under unique outputs for $B$, $(u,v,w)$ is
+independent of $t$ (resp.\ $(v,w,r)$ of $x$).
 \item \emph{Non-inert birational Shape~A family:}
 $A(a,c)=\left(\begin{smallmatrix}a&0&0\\c&a+1&0\\0&0&a+2\end{smallmatrix}\right)$
-on $\mathbb A^2$ is two-sided birational, genuinely couples $r$ to $x,y$ via
-$r=(t_1,t_2(x_1+2)/(y_1+2))$, and satisfies the four-simplex equation off
-$a\in\{0,-1,-2\}$.
+on $\mathbb A^2$ is birational, couples $r=(t_1,t_2(x_1+2)/(y_1+2))$, and
+satisfies the four-simplex equation off $a\in\{0,-1,-2\}$.
 \end{enumerate}
 \end{theorem}
 
 \begin{theorem}[Coupled one-sided failure at $N=4$]\label{thm:n4-coupled-onesided}
-Over every field $K$ of characteristic zero,
+Over every characteristic-zero field $K$,
 $A(c,d)=\left(\begin{smallmatrix}1&0&0\\c&d&0\\0&0&c+1\end{smallmatrix}\right)$
-on $\mathbb A^2$ has $\det A=d(c+1)$, a generically unique rational local
-output (with all eight blocks invertible), genuine bidirectional four-label
-coupling ($t$ changes $v,w$; each of $x,y,z$ changes $r$), and fails the
-four-simplex equation on a nonempty open subset of $\mathbb A^{20}$ (at the
-all-ones state, slot~$5$ differs in its first coordinate: $\tfrac{21}{5}\ne4$).
-Its outputs obey a nontrivial polynomial constraint, so it is strictly one-sided.
+on $\mathbb A^2$ ($\det A=d(c+1)$) has a generically unique invertible rational
+output, genuine bidirectional four-label coupling ($t$ moves $v,w$; $x,y,z$
+move $r$), strictly one-sided outputs (obeying a polynomial constraint), and
+fails the four-simplex equation generically (at the all-ones state, slot~$5$
+has first coordinate $\tfrac{21}{5}\ne4$).
 \end{theorem}
 
 \begin{theorem}[Two-sided four-simplex families and coupled failure]\label{thm:n4-op6}
 \leavevmode
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
 \item \emph{Unconditional two-sided zero-pattern classification:} over any
-infinite field $K$ and $n\ge1$, every generically invertible polynomial family
+infinite field $K$ ($n\ge1$), every generically invertible polynomial family
 $A:\mathbb A^n\to\Mat_3(K)$ with generic local outputs and inputs is constant,
-Shape~A, or Shape~A$'$, with no prior corner vanishing assumed.
-\item \emph{Coupled two-sided birational non-shared counterexample:} allowing
+Shape~A, or Shape~A$'$ (no prior corner vanishing assumed).
+\item \emph{Coupled birational entwining counterexample:} allowing
 edge-dependent (entwining, cf.~\cite{Kassotakis2024}) linear $3\times3$ blocks
-with $(3,3)$-entries $f_\alpha\in\{1,c,d,c+d\}$ yields a family that is
-two-sided birational at all five vertices, genuinely four-label-coupled at
-vertices $1,3,4$, and fails the four-simplex equation whenever $2,3\ne0$ via
-a nontrivial $g\in T_{10}$.
+with $(3,3)$-entries $f_\alpha\in\{1,c,d,c+d\}$ gives a family birational at
+all five vertices, genuinely coupled at vertices $1,3,4$, and failing the
+four-simplex equation whenever $2,3\ne0$ via nontrivial $g\in T_{10}$.
 \end{enumerate}
 \end{theorem}
-In contrast with the four correspondence classes $\mathrm{A}$--$\mathrm{D}$ of
-Chirkov and Konstantinou-Rizos~\cite[Theorem~1]{CK2024}, imposing
-single-valued two-sided polynomial solvability collapses all non-constant
-invertible families to Shapes~A and~A$'$.
-
-For \emph{shared} Shape~A families $L=(B,e)$ (symmetrically Shape~A$'$ via
-antitransposition), \eqref{eq:local-4simplex} splits into the local
-Yang--Baxter equation on $B$ together with the scalar coupling relations
-\[
- B(r)=\diag\bigl(e(u)^{-1},e(v)^{-1}\bigr)\,B(t)\,\diag\bigl(e(x),e(y)\bigr),
- \qquad e(w)e(r)=e(z)e(t),
-\]
-explaining the inertness phenomenon of~\cite{KR2024}:
+Thus single-valued two-sided polynomial solvability collapses non-constant
+invertible families to Shapes~A and~A$'$ (contrast classes $\mathrm{A}$--$\mathrm{D}$
+of~\cite[Theorem~1]{CK2024}). For \emph{shared} Shape~A families $L=(B,e)$
+(symmetrically Shape~A$'$ via antitransposition), \eqref{eq:local-4simplex}
+splits into~\eqref{eq:matrix-local} on $B$ together with
+$B(r)=\diag(e(u)^{-1},e(v)^{-1})\,B(t)\,\diag(e(x),e(y))$ and
+$e(w)e(r)=e(z)e(t)$, explaining the inertness phenomenon of~\cite{KR2024}:
 \begin{theorem}[Structure of shared Shape~A lifts at $N=4$]\label{thm:n4-shapeA-verdict}
 \leavevmode
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=1pt]
-\item \emph{Conserved-$e$ cocycle equivalence:} over any field $K$, if $e$ is
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=0pt,topsep=2pt]
+\item \emph{Conserved-$e$ cocycle equivalence:} over any field, if $e$ is
 conserved on all four slots and $R_B$ is equivariant under a commutative group
-action (e.g.\ diagonal conjugation), then the Shape~A lift satisfies the
-four-simplex equation \emph{if and only if} $R_B$ satisfies the tetrahedron
-equation on the base six-state. In particular, every conserved-$a$
-lower-triangular lift
+action (e.g.\ diagonal conjugation), the lift satisfies the four-simplex
+equation iff $R_B$ is a tetrahedron map; in particular,
 $\left(\begin{smallmatrix}a&0&0\\c&g(a)&0\\0&0&h(a)\end{smallmatrix}\right)$
-satisfies the four-simplex equation off $a\,g(a)\,h(a)=0$.
-\item \emph{Inertness over failing birational $2\times2$ bases:} over any
-infinite field $K$, every failing birational $2\times2$ base family is
-left-right diagonally rigid
-($M\mapsto\diag(e_u^{-1},e_v^{-1})\,M\,\diag(e_x,e_y)$ forces $e_x=e_y$,
-$e_u=e_v$), forcing $e$ to be constant and the fourth slot to be inert
-($B(r)=B(t)$) in every Shape~A lift. This holds unconditionally across all
-arbitrary-degree Class~$B_4$ cones, all arbitrary-degree Class~$B_1$
-three-folds, and all eight hyperplane surface polytopes up to symmetry.
-\item \emph{Positive-dimensional local fibres:} when the base $2\times2$ family
-$B$ itself has positive-dimensional local fibres, no polynomial scalar $e$
-produces a coupled two-sided birational failure (verified in Lean~4 across all
-canonical fibre classes, symmetrically for Shape~A$'$ via antitransposition).
-Specifically, over an algebraically closed field of characteristic zero, no
-polynomial $e$ yields generically unique outputs on the $3$-dimensional-fibre
-subgroups ($\GL_2$, Borel, diagonal, antidiagonal) or on normalized full blocks
-$B=\left(\begin{smallmatrix}1&b\\c&d\end{smallmatrix}\right)$ (where the local
-equation forces $e=f(\det B)$ over any infinite field), nor two-sided
-birationality on normalized triangular blocks ($a=1$); over any infinite field
-with $2\ne0$, no monomial antidiagonal curve
-$\left(\begin{smallmatrix}0&t&0\\t^k&0&0\\0&0&t^m\end{smallmatrix}\right)$
-($k,m\in\mathbb Z$) has generically unique outputs; and on the
-$1$-dimensional-fibre classes ($\{d=1\}$ lower-triangular, $\mathrm{SL}_2$,
-$\{\det B=a\}$, $\{\det B=d\}$), generically unique outputs force zero backward
-coupling $t\to(u,v,w)$ (sharp, as conserved-$e$ two-sided birational lifts
-exist and satisfy the four-simplex equation by~(i)).
+satisfies it off $a\,g(a)\,h(a)=0$.
+\item \emph{Inertness over failing birational bases:} over any infinite field,
+every failing birational $2\times2$ base (all arbitrary-degree Class~$B_4$ and
+Class~$B_1$ three-folds and all eight hyperplane polytopes up to symmetry) is
+left-right diagonally rigid, forcing constant $e$ and inert $B(r)=B(t)$.
+\item \emph{Positive-dimensional fibres:} across all canonical
+positive-dimensional fibre classes for $B$ (Table~\ref{tab:n4-fibres},
+symmetrically for Shape~A$'$), no polynomial $e$ yields a coupled birational
+failure.
 \item \emph{Sharp rational boundary:} over every characteristic-zero field,
-$A(c,d)=\left(\begin{smallmatrix}1&0&0\\c&d&0\\0&0&(c+d)^{-1}\end{smallmatrix}\right)$
-has exact generic forward uniqueness, genuine bidirectional four-label
-coupling, failure of reverse uniqueness, and failure of the four-simplex
-equation on an explicit regular ten-state.
+$\left(\begin{smallmatrix}1&0&0\\c&d&0\\0&0&(c+d)^{-1}\end{smallmatrix}\right)$
+has generic forward uniqueness, genuine bidirectional coupling, non-unique
+inputs, and fails the four-simplex equation on an explicit regular ten-state.
 \end{enumerate}
 \end{theorem}
+\begin{table}[ht]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.16\textwidth}>{\raggedright\arraybackslash}p{.34\textwidth}>{\raggedright\arraybackslash}p{.44\textwidth}@{}}
+\toprule
+Base fibre dim. & Canonical $2\times2$ base class $B$ & Obstruction for polynomial $e$ (Thm.~\ref{thm:n4-shapeA-verdict}(iii))\\
+\midrule
+$3$ ($\operatorname{char}=0$, $\overline K$) & $\GL_2$, Borel, diagonal, antidiagonal & No polynomial $e$ gives generically unique outputs\\[1pt]
+$3$ (infinite $K$) & Normalized full $\left(\begin{smallmatrix}1&b\\c&d\end{smallmatrix}\right)$; triangular ($a=1$) & Forces $e=f(\det B)$ (no uniqueness); no two-sided birationality for $a=1$\\[1pt]
+Curves ($2\ne0$) & Monomial antidiagonal $\left(\begin{smallmatrix}0&t\\t^k&0\end{smallmatrix}\right)$, $e=t^m$ & No $(k,m)\in\mathbb Z^2$ gives generically unique outputs\\[1pt]
+$1$ ($\operatorname{char}=0$, $\overline K$) & $\{d=1\}$ lower-tri., $\mathrm{SL}_2$, $\{\det B=a\}$, $\{\det B=d\}$ & Generic outputs force zero backward coupling $t\to(u,v,w)$ (sharp by~(i))\\
+\bottomrule
+\end{tabular}
+\caption{Positive-dimensional local fibre obstructions for shared Shape~A lifts at $N=4$.}
+\label{tab:n4-fibres}
+\end{table}
 
 \section{Open problems}\label{sec:open}
 \begin{enumerate}[leftmargin=*,itemsep=1pt]
@@ -2189,7 +1823,7 @@ The author thanks Ammar Husain for helpful discussions.
 
 {\small
 \begin{thebibliography}{99}
-\setlength{\itemsep}{0.5pt plus 0.5pt}
+\setlength{\itemsep}{0pt plus 0.5pt}
 \setlength{\parskip}{0pt}
 
 \bibitem{BardakovEtAl2024}
